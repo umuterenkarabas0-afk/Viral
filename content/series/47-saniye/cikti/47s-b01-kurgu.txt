@@ -1,0 +1,35 @@
+47 Saniye — Bölüm 1: Yabancı · 79.7 sn
+======================================
+
+Zaman kodları videodaki saniyedir (dk:sn). GÖRÜNTÜ satırları, o görüntünün başlaması gereken anı gösterir.
+
+00:00.00              ▸ GÖRÜNTÜ: İlk 2 saniye — Hastane banyosu. Buğulu ayna. Bir el buğuyu siler: aynada dağınık sakallı, yorgun bir yabancı. Arkada kalp monitörünün bip sesi.
+00:00.00                 ♪ monitor
+00:00.00                 ♪ braam
+00:00.10 – 00:01.48   ANLATICI: Aynadaki adam ben değildim.
+00:01.48              ▸ GÖRÜNTÜ: Adam yüzüne dokunur; yansıma da dokunur. Kamera sol eline iner: parmağında bir alyans.
+00:01.48                 ♪ monitor
+00:02.40 – 00:09.47   ANLATICI: Parmağımda bir alyans vardı. Ben hiç evlenmedim. Parmaklarım sigaradan sararmıştı.
+00:09.47              ▸ GÖRÜNTÜ: Kapı aralanır, bir hemşire başını uzatır.
+00:09.47                 ♪ door
+00:10.09 – 00:14.47   HEMŞİRE: Murat Bey? Kalbiniz kırk yedi saniye durdu. Çok şanslısınız.
+00:11.75                 ♪ braam
+00:14.89 – 00:28.37   ANLATICI: Bana Murat diyordu. Oysa benim adım Kerem Yaman. Kırk iki yaşında bir komiserim. Son hatırladığım şey, kırmızıda geçip üstüme gelen sarı bir taksiydi.
+00:27.80                 ♪ carcrash
+00:28.37              ▸ GÖRÜNTÜ: Odaya yorgun bir kadın girer. Eteğine yapışmış sekiz yaşında bir kız.
+00:28.37                 ♪ footsteps
+00:29.19 – 00:30.94   ZEYNEP: Defne, babana geçmiş olsun de.
+00:30.94              ▸ GÖRÜNTÜ: Defne tek kelime etmez, annesinin arkasına saklanır.
+00:31.86 – 00:42.14   ANLATICI: Küçük kız annesinin arkasına saklandı. Eteğini o kadar sıkı tutuyordu ki parmak boğumları beyazlamıştı. Benden korkuyordu.
+00:42.56 – 00:47.28   ZEYNEP: Kanında alkol çıkmış, Murat. Taksiyle bir polisin arabasına çarpmışsın. Adam yoğun bakımda.
+00:47.70                 ♪ heartbeat
+00:47.70 – 00:50.51   ANLATICI: Taksi. Sarı taksi.
+00:51.01 – 00:54.51   ANLATICI: Ağzımı açtım. Çıkan ses benim değildi.
+00:54.93 – 00:56.18   KEREM (Murat'ın sesiyle): Ben... sizi tanımıyorum.
+00:56.60 – 00:58.44   ZEYNEP: Keşke ben de seni hiç tanımasaydım.
+00:58.44              ▸ GÖRÜNTÜ: Koridordaki televizyon. Haber bandı: KAZADA YARALANAN KOMİSER YOĞUN BAKIMDA. Ekranda Kerem'in kendi fotoğrafı.
+00:58.44                 ♪ newsting
+00:59.26 – 01:06.05   ANLATICI: Koridordaki televizyonda kendi fotoğrafımı gördüm. Rozetimle çekilmiş, gülümseyen bir fotoğraf.
+01:06.47 – 01:09.49   SPİKER: ...Komiser Kerem Yaman'ın hayati tehlikesi sürüyor.
+01:09.49              ▸ GÖRÜNTÜ: Son 3 saniye — Yakın plan: Murat'ın yüzünde Kerem'in dehşeti.
+01:10.11 – 01:17.11   ANLATICI: Bana çarpan adamın bedeninde uyanmıştım. Peki benim bedenimde... kim vardı?

@@ -1,0 +1,1091 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Aynadaki adam ben değildim.",
+   "start": 0.1,
+   "end": 1.482,
+   "display_words": [
+    "Aynadaki",
+    "adam",
+    "ben",
+    "değildim."
+   ],
+   "word_spans": [
+    [
+     0.1,
+     0.5640000000000001
+    ],
+    [
+     0.599,
+     0.8079999999999999
+    ],
+    [
+     0.866,
+     1.0290000000000001
+    ],
+    [
+     1.075,
+     1.482
+    ]
+   ],
+   "fx": null,
+   "hook": true,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.988,
+   "attempt": 0
+  },
+  {
+   "i": 1,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Parmağımda bir alyans vardı. Ben hiç evlenmedim. Parmaklarım sigaradan sararmıştı.",
+   "start": 2.402,
+   "end": 9.472000000000001,
+   "display_words": [
+    "Parmağımda",
+    "bir",
+    "alyans",
+    "vardı.",
+    "Ben",
+    "hiç",
+    "evlenmedim.",
+    "Parmaklarım",
+    "sigaradan",
+    "sararmıştı."
+   ],
+   "word_spans": [
+    [
+     2.402,
+     3.1100000000000003
+    ],
+    [
+     3.18,
+     3.354
+    ],
+    [
+     3.4240000000000004,
+     3.83
+    ],
+    [
+     3.911,
+     4.329000000000001
+    ],
+    [
+     5.142,
+     5.328
+    ],
+    [
+     5.386,
+     5.572
+    ],
+    [
+     5.6530000000000005,
+     6.257
+    ],
+    [
+     7.383,
+     8.091000000000001
+    ],
+    [
+     8.172,
+     8.776
+    ],
+    [
+     8.846,
+     9.472000000000001
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 2,
+   "who": "HEMŞİRE",
+   "role": "hemsire",
+   "text": "Murat Bey? Kalbiniz kırk yedi saniye durdu. Çok şanslısınız.",
+   "start": 10.092,
+   "end": 14.472000000000001,
+   "display_words": [
+    "Murat",
+    "Bey?",
+    "Kalbiniz",
+    "kırk",
+    "yedi",
+    "saniye",
+    "durdu.",
+    "Çok",
+    "şanslısınız."
+   ],
+   "word_spans": [
+    [
+     10.092,
+     10.475000000000001
+    ],
+    [
+     10.556000000000001,
+     10.823
+    ],
+    [
+     11.16,
+     11.671000000000001
+    ],
+    [
+     11.752,
+     11.973
+    ],
+    [
+     12.031,
+     12.193000000000001
+    ],
+    [
+     12.24,
+     12.600000000000001
+    ],
+    [
+     12.646,
+     12.994
+    ],
+    [
+     13.122,
+     13.331
+    ],
+    [
+     13.378,
+     14.086
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "o9DOmAyPjfFu8AfoFAnM",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 3,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Bana Murat diyordu. Oysa benim adım Kerem Yaman. Kırk iki yaşında bir komiserim. Son hatırladığım şey, kırmızıda geçip üstüme gelen sarı bir taksiydi.",
+   "start": 14.892000000000001,
+   "end": 28.371000000000002,
+   "display_words": [
+    "Bana",
+    "Murat",
+    "diyordu.",
+    "Oysa",
+    "benim",
+    "adım",
+    "Kerem",
+    "Yaman.",
+    "Kırk",
+    "iki",
+    "yaşında",
+    "bir",
+    "komiserim.",
+    "Son",
+    "hatırladığım",
+    "şey,",
+    "kırmızıda",
+    "geçip",
+    "üstüme",
+    "gelen",
+    "sarı",
+    "bir",
+    "taksiydi."
+   ],
+   "word_spans": [
+    [
+     14.892000000000001,
+     15.240000000000002
+    ],
+    [
+     15.322000000000001,
+     15.647000000000002
+    ],
+    [
+     15.705000000000002,
+     16.204
+    ],
+    [
+     17.469,
+     17.887
+    ],
+    [
+     17.98,
+     18.236
+    ],
+    [
+     18.282,
+     18.549
+    ],
+    [
+     18.735,
+     19.130000000000003
+    ],
+    [
+     19.211000000000002,
+     19.548000000000002
+    ],
+    [
+     20.848000000000003,
+     21.185000000000002
+    ],
+    [
+     21.312,
+     21.545
+    ],
+    [
+     21.568,
+     21.928
+    ],
+    [
+     21.986,
+     22.113
+    ],
+    [
+     22.183,
+     22.706000000000003
+    ],
+    [
+     24.041,
+     24.366
+    ],
+    [
+     24.424,
+     25.039
+    ],
+    [
+     25.132,
+     25.445
+    ],
+    [
+     25.794,
+     26.281
+    ],
+    [
+     26.339,
+     26.653
+    ],
+    [
+     26.723,
+     27.036
+    ],
+    [
+     27.082,
+     27.326
+    ],
+    [
+     27.396,
+     27.617
+    ],
+    [
+     27.651000000000003,
+     27.756
+    ],
+    [
+     27.802,
+     28.371000000000002
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 4,
+   "who": "ZEYNEP",
+   "role": "zeynep",
+   "text": "Defne, babana geçmiş olsun de.",
+   "start": 29.191000000000003,
+   "end": 30.944000000000003,
+   "display_words": [
+    "Defne,",
+    "babana",
+    "geçmiş",
+    "olsun",
+    "de."
+   ],
+   "word_spans": [
+    [
+     29.191000000000003,
+     29.702
+    ],
+    [
+     29.818,
+     30.12
+    ],
+    [
+     30.166000000000004,
+     30.456000000000003
+    ],
+    [
+     30.538000000000004,
+     30.758000000000003
+    ],
+    [
+     30.805000000000003,
+     30.944000000000003
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "g8f0cja80b2A5Qs9FNMI",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 5,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Küçük kız annesinin arkasına saklandı. Eteğini o kadar sıkı tutuyordu ki parmak boğumları beyazlamıştı. Benden korkuyordu.",
+   "start": 31.864000000000004,
+   "end": 42.139,
+   "display_words": [
+    "Küçük",
+    "kız",
+    "annesinin",
+    "arkasına",
+    "saklandı.",
+    "Eteğini",
+    "o",
+    "kadar",
+    "sıkı",
+    "tutuyordu",
+    "ki",
+    "parmak",
+    "boğumları",
+    "beyazlamıştı.",
+    "Benden",
+    "korkuyordu."
+   ],
+   "word_spans": [
+    [
+     31.864000000000004,
+     32.25900000000001
+    ],
+    [
+     32.282000000000004,
+     32.49100000000001
+    ],
+    [
+     32.572,
+     33.048
+    ],
+    [
+     33.118,
+     33.547000000000004
+    ],
+    [
+     33.605000000000004,
+     34.232000000000006
+    ],
+    [
+     35.533,
+     36.078
+    ],
+    [
+     36.148,
+     36.19500000000001
+    ],
+    [
+     36.264,
+     36.531000000000006
+    ],
+    [
+     36.589000000000006,
+     36.798
+    ],
+    [
+     36.833000000000006,
+     37.33200000000001
+    ],
+    [
+     37.379000000000005,
+     37.623000000000005
+    ],
+    [
+     37.80800000000001,
+     38.249
+    ],
+    [
+     38.319,
+     38.760000000000005
+    ],
+    [
+     38.807,
+     39.550000000000004
+    ],
+    [
+     40.85000000000001,
+     41.32600000000001
+    ],
+    [
+     41.407000000000004,
+     42.139
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 6,
+   "who": "ZEYNEP",
+   "role": "zeynep",
+   "text": "Kanında alkol çıkmış, Murat. Taksiyle bir polisin arabasına çarpmışsın. Adam yoğun bakımda.",
+   "start": 42.559000000000005,
+   "end": 47.284000000000006,
+   "display_words": [
+    "Kanında",
+    "alkol",
+    "çıkmış,",
+    "Murat.",
+    "Taksiyle",
+    "bir",
+    "polisin",
+    "arabasına",
+    "çarpmışsın.",
+    "Adam",
+    "yoğun",
+    "bakımda."
+   ],
+   "word_spans": [
+    [
+     42.559000000000005,
+     42.977000000000004
+    ],
+    [
+     43.00000000000001,
+     43.24400000000001
+    ],
+    [
+     43.279,
+     43.581
+    ],
+    [
+     43.650000000000006,
+     43.999
+    ],
+    [
+     44.103,
+     44.544000000000004
+    ],
+    [
+     44.57900000000001,
+     44.69500000000001
+    ],
+    [
+     44.742000000000004,
+     45.06700000000001
+    ],
+    [
+     45.11300000000001,
+     45.473000000000006
+    ],
+    [
+     45.531000000000006,
+     46.08800000000001
+    ],
+    [
+     46.21600000000001,
+     46.51800000000001
+    ],
+    [
+     46.599000000000004,
+     46.785000000000004
+    ],
+    [
+     46.831,
+     47.284000000000006
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "g8f0cja80b2A5Qs9FNMI",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 7,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Taksi. Sarı taksi.",
+   "start": 47.70400000000001,
+   "end": 50.51400000000001,
+   "display_words": [
+    "Taksi.",
+    "Sarı",
+    "taksi."
+   ],
+   "word_spans": [
+    [
+     47.70400000000001,
+     48.33100000000001
+    ],
+    [
+     49.63100000000001,
+     49.96800000000001
+    ],
+    [
+     50.01400000000001,
+     50.51400000000001
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 8,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Ağzımı açtım. Çıkan ses benim değildi.",
+   "start": 51.01400000000001,
+   "end": 54.50900000000001,
+   "display_words": [
+    "Ağzımı",
+    "açtım.",
+    "Çıkan",
+    "ses",
+    "benim",
+    "değildi."
+   ],
+   "word_spans": [
+    [
+     51.01400000000001,
+     51.49000000000001
+    ],
+    [
+     51.53600000000001,
+     51.94300000000001
+    ],
+    [
+     53.08100000000001,
+     53.38200000000001
+    ],
+    [
+     53.46400000000001,
+     53.66100000000001
+    ],
+    [
+     53.74200000000001,
+     53.98600000000001
+    ],
+    [
+     54.06700000000001,
+     54.50900000000001
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 9,
+   "who": "KEREM",
+   "role": "murat",
+   "text": "Ben... sizi tanımıyorum.",
+   "start": 54.92900000000001,
+   "end": 56.17900000000001,
+   "display_words": [
+    "Ben...",
+    "sizi",
+    "tanımıyorum."
+   ],
+   "word_spans": [
+    [
+     54.92900000000001,
+     55.150000000000006
+    ],
+    [
+     55.42800000000001,
+     55.61400000000001
+    ],
+    [
+     55.66000000000001,
+     56.06700000000001
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": "KEREM (Murat'ın sesiyle)",
+   "voice_id": "7NsHHn1WozBtRQHAEAjL",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 10,
+   "who": "ZEYNEP",
+   "role": "zeynep",
+   "text": "Keşke ben de seni hiç tanımasaydım.",
+   "start": 56.59900000000001,
+   "end": 58.439000000000014,
+   "display_words": [
+    "Keşke",
+    "ben",
+    "de",
+    "seni",
+    "hiç",
+    "tanımasaydım."
+   ],
+   "word_spans": [
+    [
+     56.59900000000001,
+     56.94700000000001
+    ],
+    [
+     56.994000000000014,
+     57.12100000000001
+    ],
+    [
+     57.16800000000001,
+     57.22600000000001
+    ],
+    [
+     57.26100000000001,
+     57.42300000000001
+    ],
+    [
+     57.44700000000001,
+     57.56300000000001
+    ],
+    [
+     57.63200000000001,
+     58.27100000000001
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "g8f0cja80b2A5Qs9FNMI",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 11,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Koridordaki televizyonda kendi fotoğrafımı gördüm. Rozetimle çekilmiş, gülümseyen bir fotoğraf.",
+   "start": 59.259000000000015,
+   "end": 66.04900000000002,
+   "display_words": [
+    "Koridordaki",
+    "televizyonda",
+    "kendi",
+    "fotoğrafımı",
+    "gördüm.",
+    "Rozetimle",
+    "çekilmiş,",
+    "gülümseyen",
+    "bir",
+    "fotoğraf."
+   ],
+   "word_spans": [
+    [
+     59.259000000000015,
+     59.94400000000002
+    ],
+    [
+     59.97900000000001,
+     60.69900000000001
+    ],
+    [
+     60.780000000000015,
+     61.10500000000002
+    ],
+    [
+     61.15100000000002,
+     61.69700000000002
+    ],
+    [
+     61.75500000000002,
+     62.103000000000016
+    ],
+    [
+     63.23000000000002,
+     63.799000000000014
+    ],
+    [
+     63.84500000000001,
+     64.41400000000002
+    ],
+    [
+     64.76200000000001,
+     65.31900000000002
+    ],
+    [
+     65.38900000000001,
+     65.51700000000001
+    ],
+    [
+     65.56300000000002,
+     66.03900000000002
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 12,
+   "who": "SPİKER",
+   "role": "spiker",
+   "text": "...Komiser Kerem Yaman'ın hayati tehlikesi sürüyor.",
+   "start": 66.46900000000002,
+   "end": 69.48800000000003,
+   "display_words": [
+    "...Komiser",
+    "Kerem",
+    "Yaman'ın",
+    "hayati",
+    "tehlikesi",
+    "sürüyor."
+   ],
+   "word_spans": [
+    [
+     66.46900000000002,
+     67.01500000000003
+    ],
+    [
+     67.09600000000002,
+     67.37500000000003
+    ],
+    [
+     67.44400000000002,
+     67.79300000000002
+    ],
+    [
+     67.86200000000002,
+     68.33800000000002
+    ],
+    [
+     68.39600000000003,
+     68.94200000000002
+    ],
+    [
+     68.97700000000002,
+     69.48800000000003
+    ]
+   ],
+   "fx": "tv",
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Q2IX97JeHBY3vNGzgM5s",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 13,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Bana çarpan adamın bedeninde uyanmıştım. Peki benim bedenimde... kim vardı?",
+   "start": 70.10800000000003,
+   "end": 77.10900000000004,
+   "display_words": [
+    "Bana",
+    "çarpan",
+    "adamın",
+    "bedeninde",
+    "uyanmıştım.",
+    "Peki",
+    "benim",
+    "bedenimde...",
+    "kim",
+    "vardı?"
+   ],
+   "word_spans": [
+    [
+     70.10800000000003,
+     70.37500000000003
+    ],
+    [
+     70.44500000000004,
+     70.78100000000003
+    ],
+    [
+     70.82800000000003,
+     71.10600000000004
+    ],
+    [
+     71.15300000000003,
+     71.58200000000004
+    ],
+    [
+     71.60600000000004,
+     72.23300000000003
+    ],
+    [
+     73.53300000000003,
+     73.88100000000003
+    ],
+    [
+     73.96300000000004,
+     74.25300000000003
+    ],
+    [
+     74.31100000000004,
+     74.99600000000004
+    ],
+    [
+     76.34300000000003,
+     76.62100000000004
+    ],
+    [
+     76.69100000000003,
+     77.10900000000004
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": true,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  }
+ ],
+ "notes": [
+  {
+   "t": 0.0,
+   "text": "İlk 2 saniye — Hastane banyosu. Buğulu ayna. Bir el buğuyu siler: aynada dağınık sakallı, yorgun bir yabancı. Arkada kalp monitörünün bip sesi."
+  },
+  {
+   "t": 1.482,
+   "text": "Adam yüzüne dokunur; yansıma da dokunur. Kamera sol eline iner: parmağında bir alyans."
+  },
+  {
+   "t": 9.472000000000001,
+   "text": "Kapı aralanır, bir hemşire başını uzatır."
+  },
+  {
+   "t": 28.371000000000002,
+   "text": "Odaya yorgun bir kadın girer. Eteğine yapışmış sekiz yaşında bir kız."
+  },
+  {
+   "t": 30.944000000000003,
+   "text": "Defne tek kelime etmez, annesinin arkasına saklanır."
+  },
+  {
+   "t": 58.439000000000014,
+   "text": "Koridordaki televizyon. Haber bandı: KAZADA YARALANAN KOMİSER YOĞUN BAKIMDA. Ekranda Kerem'in kendi fotoğrafı."
+  },
+  {
+   "t": 69.48800000000003,
+   "text": "Son 3 saniye — Yakın plan: Murat'ın yüzünde Kerem'in dehşeti."
+  }
+ ],
+ "sfx": [
+  {
+   "gain": 0.8,
+   "type": "monitor",
+   "count": 3,
+   "t": 0.0
+  },
+  {
+   "gain": 0.5,
+   "type": "braam",
+   "t": 0.0
+  },
+  {
+   "type": "monitor",
+   "count": 2,
+   "gain": 0.5,
+   "t": 1.482
+  },
+  {
+   "type": "door",
+   "t": 9.472000000000001
+  },
+  {
+   "type": "braam",
+   "word": "kırk",
+   "gain": 0.45,
+   "t": 11.752
+  },
+  {
+   "type": "carcrash",
+   "word": "taksiydi",
+   "gain": 0.55,
+   "t": 27.802
+  },
+  {
+   "type": "footsteps",
+   "t": 28.371000000000002
+  },
+  {
+   "type": "heartbeat",
+   "count": 3,
+   "gain": 0.6,
+   "t": 47.70400000000001
+  },
+  {
+   "type": "newsting",
+   "t": 58.439000000000014
+  }
+ ],
+ "duration": 79.709,
+ "end_sfx": true,
+ "report": {
+  "n": 1,
+  "title": "Yabancı",
+  "tag": "47s-b01",
+  "youtube_title": "Aynadaki adam ben değildim | 47 Saniye #1",
+  "duration": 79.709,
+  "lines": 14,
+  "hook": {
+   "text": "Aynadaki adam ben değildim.",
+   "start": 0.1,
+   "first_sentence_end": 1.48,
+   "end": 1.48,
+   "speed": 0.988,
+   "ok": true
+  },
+  "chars": 895,
+  "qa": {
+   "1": {
+    "wer": 0.0,
+    "heard": "Aynadaki adam ben değildim.",
+    "bad": false,
+    "attempt": 0
+   },
+   "2": {
+    "wer": 0.0,
+    "heard": "Parmağımda bir alyans vardı. Ben hiç evlenmedim. Parmaklarım sigaradan sararmıştı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "3": {
+    "wer": 0.0,
+    "heard": "Murat Bey, kalbiniz kırk yedi saniye durdu. Çok şanslısınız.",
+    "bad": false,
+    "attempt": 0
+   },
+   "4": {
+    "wer": 0.0,
+    "heard": "Bana Murat diyordu. Oysa benim adım Kerem Yaman. Kırk iki yaşında bir komiserim. Son hatırladığım şey kırmızıda geçip üstüme gelen sarı bir taksiydi.",
+    "bad": false,
+    "attempt": 0
+   },
+   "5": {
+    "wer": 0.0,
+    "heard": "Defne, babana geçmiş olsun de.",
+    "bad": false,
+    "attempt": 0
+   },
+   "6": {
+    "wer": 0.0,
+    "heard": "Küçük kız annesinin arkasına saklandı. Eteğini o kadar sıkı tutuyordu ki parmak boğumları beyazlamıştı. Benden korkuyordu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "7": {
+    "wer": 0.0,
+    "heard": "Kanında alkol çıkmış Murat. Taksiyle bir polisin arabasına çarpmışsın. Adam yoğun bakımda.",
+    "bad": false,
+    "attempt": 0
+   },
+   "8": {
+    "wer": 0.0,
+    "heard": "Taksi. Sarı taksi.",
+    "bad": false,
+    "attempt": 0
+   },
+   "9": {
+    "wer": 0.0,
+    "heard": "Ağzımı açtım. Çıkan ses benim değildi.",
+    "bad": false,
+    "attempt": 0
+   },
+   "10": {
+    "wer": 0.0,
+    "heard": "Ben sizi tanımıyorum.",
+    "bad": false,
+    "attempt": 0
+   },
+   "11": {
+    "wer": 0.0,
+    "heard": "Keşke ben de seni hiç tanımasaydım.",
+    "bad": false,
+    "attempt": 0
+   },
+   "12": {
+    "wer": 0.0,
+    "heard": "Koridordaki televizyonda kendi fotoğrafımı gördüm. Rozetimle çekilmiş, gülümseyen bir fotoğraf.",
+    "bad": false,
+    "attempt": 0
+   },
+   "13": {
+    "wer": 0.0,
+    "heard": "Komiser Kerem Yaman'ın hayati tehlikesi sürüyor.",
+    "bad": false,
+    "attempt": 0
+   },
+   "14": {
+    "wer": 0.0,
+    "heard": "Bana çarpan adamın bedeninde uyanmıştım. Peki benim bedenimde kim vardı?",
+    "bad": false,
+    "attempt": 0
+   }
+  },
+  "wer_mean": 0.0,
+  "roles": [
+   "hemsire",
+   "kerem",
+   "murat",
+   "spiker",
+   "zeynep"
+  ]
+ }
+}

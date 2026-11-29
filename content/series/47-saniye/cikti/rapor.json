@@ -1,0 +1,243 @@
+{
+  "episodes": [
+    {
+      "n": 1,
+      "title": "Yabancı",
+      "tag": "47s-b01",
+      "youtube_title": "Aynadaki adam ben değildim | 47 Saniye #1",
+      "duration": 79.709,
+      "lines": 14,
+      "hook": {
+        "text": "Aynadaki adam ben değildim.",
+        "start": 0.1,
+        "first_sentence_end": 1.48,
+        "end": 1.48,
+        "speed": 0.988,
+        "ok": true
+      },
+      "chars": 895,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Aynadaki adam ben değildim.",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Parmağımda bir alyans vardı. Ben hiç evlenmedim. Parmaklarım sigaradan sararmıştı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "Murat Bey, kalbiniz kırk yedi saniye durdu. Çok şanslısınız.",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "Bana Murat diyordu. Oysa benim adım Kerem Yaman. Kırk iki yaşında bir komiserim. Son hatırladığım şey kırmızıda geçip üstüme gelen sarı bir taksiydi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "Defne, babana geçmiş olsun de.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "Küçük kız annesinin arkasına saklandı. Eteğini o kadar sıkı tutuyordu ki parmak boğumları beyazlamıştı. Benden korkuyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "Kanında alkol çıkmış Murat. Taksiyle bir polisin arabasına çarpmışsın. Adam yoğun bakımda.",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.0,
+          "heard": "Taksi. Sarı taksi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "9": {
+          "wer": 0.0,
+          "heard": "Ağzımı açtım. Çıkan ses benim değildi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "10": {
+          "wer": 0.0,
+          "heard": "Ben sizi tanımıyorum.",
+          "bad": false,
+          "attempt": 0
+        },
+        "11": {
+          "wer": 0.0,
+          "heard": "Keşke ben de seni hiç tanımasaydım.",
+          "bad": false,
+          "attempt": 0
+        },
+        "12": {
+          "wer": 0.0,
+          "heard": "Koridordaki televizyonda kendi fotoğrafımı gördüm. Rozetimle çekilmiş, gülümseyen bir fotoğraf.",
+          "bad": false,
+          "attempt": 0
+        },
+        "13": {
+          "wer": 0.0,
+          "heard": "Komiser Kerem Yaman'ın hayati tehlikesi sürüyor.",
+          "bad": false,
+          "attempt": 0
+        },
+        "14": {
+          "wer": 0.0,
+          "heard": "Bana çarpan adamın bedeninde uyanmıştım. Peki benim bedenimde kim vardı?",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "hemsire",
+        "kerem",
+        "murat",
+        "spiker",
+        "zeynep"
+      ]
+    }
+  ],
+  "voices": {
+    "kerem": {
+      "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+      "name": "Celil-Documentary Narrator – Deep Male",
+      "account_name": "47S Kerem - Celil-Documentary Narrator –",
+      "source": "library",
+      "library_voice_id": "Zpbxhg6LG47cY8y5BJrf",
+      "public_owner_id": "09677f050136abbac3d65d2e8ba7739d7ee9bf3e20765d78bf1256ad1204ed75",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/5af0a84acfd747cd93fbdffe8005ed0b/voices/Zpbxhg6LG47cY8y5BJrf/MovEbfE83Jdx8wr3TQro.mp3",
+      "age": "middle_aged",
+      "accent": "istanbul",
+      "description": "Deep to mid-range Turkish male voice with a calm yet emotionally intense tone. Ideal for documentaries, dramatic storytelling, historical narratives, and introspective monologues. Strong presence, con"
+    },
+    "murat": {
+      "voice_id": "7NsHHn1WozBtRQHAEAjL",
+      "name": "Atlas - Global Human Expression",
+      "account_name": "47S Murat - Atlas - Global Human Express",
+      "source": "library",
+      "library_voice_id": "7NsHHn1WozBtRQHAEAjL",
+      "public_owner_id": "3c5f8ec5e254c2b5c218004fd69e258afd3afcd5a454c10b35558677050270c8",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/bd6a6321e92640508e2b718a1b5e23a8/voices/7NsHHn1WozBtRQHAEAjL/uo3DDZYfMUqSubklhvmo.mp3",
+      "age": "middle_aged",
+      "accent": "istanbul",
+      "description": "Atlas - So Human, It’ll Leave You Speechless!\r\nDiscover the voice that feels alive. Adaptable, expressive, and perfect for all languages."
+    },
+    "rustem": {
+      "voice_id": "BDqe1qZiwPi7xspRxTgh",
+      "name": "Roderich - Crude & Ruthless",
+      "account_name": "47S Rustem - Roderich - Crude & Ruthless",
+      "source": "library",
+      "library_voice_id": "BDqe1qZiwPi7xspRxTgh",
+      "public_owner_id": "84170eba2e50e0df575fca41c02e69d51200016cc292e0f433bb2b37cea28126",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/b28cc4a9d0384cf9857840644b429281/voices/BDqe1qZiwPi7xspRxTgh/QoLoROIqj9n0yJjIZ816.mp3",
+      "age": "old",
+      "accent": "standard",
+      "description": "Deep, gritty, gravelly villain voice with a rough, cynical tone and lawless attitude. Try periods … for laughing. Perfect for online games, real-time applications and non-player characters (NPC) like "
+    },
+    "ayla": {
+      "voice_id": "Hvrobr8BhLPfiaSv2cHi",
+      "name": "Gamze Özdemir - Turkish Female Narrator ",
+      "account_name": "47S Ayla - Gamze Özdemir - Turkish Femal",
+      "source": "library",
+      "library_voice_id": "Hvrobr8BhLPfiaSv2cHi",
+      "public_owner_id": "4003729bd2c71989e34c8e2c5c713147deb493c36497880f332e3fa841f2418a",
+      "preview_url": "https://api.us.elevenlabs.io/v1/voices/Hvrobr8BhLPfiaSv2cHi/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiaUZrTThOaGNQUGNXcFhZYmFORk9ib1VEUUhXMiIsImZpbGVuYW1lIjoiSFJqcXBDaGdvS3BsVGJqUGN3UDAubXAzIiwidGltZXN0YW1wIjoxNzk1OTM1NjAwMDAwMDAwfQ%3D%3D",
+      "age": "middle_aged",
+      "accent": "istanbul",
+      "description": "A warm and expressive Turkish female voice with natural emotion and cinematic depth.\r\nHer tone carries both strength and sensitivity - perfect for storytelling, lifestyle commercials, documentaries, a"
+    },
+    "zeynep": {
+      "voice_id": "g8f0cja80b2A5Qs9FNMI",
+      "name": "Sevimcan Kayayurt - Clear and Steady",
+      "account_name": "47S Zeynep - Sevimcan Kayayurt - Clear a",
+      "source": "library",
+      "library_voice_id": "g8f0cja80b2A5Qs9FNMI",
+      "public_owner_id": "8523380bd39e65b3a658550caad4bee8d773033df36fcba870f2f3084cc8c531",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/ubjpA2QHjzZmcu1uiZnxtLyzW1x2/voices/g8f0cja80b2A5Qs9FNMI/uhYyC9X7NYPP4X54BbDo.mp3",
+      "age": "young",
+      "accent": "standard",
+      "description": "This voice carries a warm and inviting tone, evoking a sense of trust and comfort in listeners. It has a slightly rich texture in the mid-range frequencies, making it both clear and captivating. The p"
+    },
+    "defne": {
+      "voice_id": "EeQEodFZVtBkjtgK3HBc",
+      "name": "Piku - Expressive Kid Character",
+      "account_name": "47S Defne - Piku - Expressive Kid Charac",
+      "source": "library",
+      "library_voice_id": "EeQEodFZVtBkjtgK3HBc",
+      "public_owner_id": "7398804d9eaf2f463899a907587c33a390591775784f87857b6d0e1e4e3e66f6",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/EeQEodFZVtBkjtgK3HBc/hMAP6LoA4398mWo70lu0.mp3",
+      "age": "young",
+      "accent": "indian",
+      "description": "Innocent, animated, and naturally dramatic — Piku brings childlike energy to every line, reacting with genuine surprise, excitement, or worry depending on the scene. His playful, spirited delivery sou"
+    },
+    "spiker": {
+      "voice_id": "Q2IX97JeHBY3vNGzgM5s",
+      "name": "Cavit - TV Presenter",
+      "account_name": "47S Spiker - Cavit - TV Presenter",
+      "source": "library",
+      "library_voice_id": "Q2IX97JeHBY3vNGzgM5s",
+      "public_owner_id": "a28ab06fdab535f13936bb656cf22f7710ef9ccc6e8ae33601d46c244cbcdf36",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/3SempQUVNybapzzpvGeaambEnow2/voices/Q2IX97JeHBY3vNGzgM5s/1c81cYRZp66gyNYLSXqq.mp3",
+      "age": "middle_aged",
+      "accent": "istanbul",
+      "description": "A middle-aged Turkish male voice with a calm and composed tone, perfect for news broadcasting. An excellent choice for official announcements, corporate communications, and documentary narration, offe"
+    },
+    "hemsire": {
+      "voice_id": "o9DOmAyPjfFu8AfoFAnM",
+      "name": "Nazlı Yeni - Friendly, Sympathetic",
+      "account_name": "47S Hemsire - Nazlı Yeni - Friendly, Sym",
+      "source": "library",
+      "library_voice_id": "o9DOmAyPjfFu8AfoFAnM",
+      "public_owner_id": "7c072be0a20904bf77404e14d233998a8923689f4d44a1034075b033b49c53fd",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/eOinIa6bQ3RyRO00414URu0GzIO2/voices/o9DOmAyPjfFu8AfoFAnM/MbPRZ9I06qSrabGMuSk5.mp3",
+      "age": "young",
+      "accent": "istanbul",
+      "description": "Warm, articulate female narrator with a friendly, cheerful tone and clear diction. Natural conversational flow, emotionally expressive yet controlled, suitable for commercials, documentaries, social m"
+    },
+    "memur": {
+      "voice_id": "jkClpoYm4F8SPiN3X41b",
+      "name": "Deniz - Clear and Netural",
+      "account_name": "47S Memur - Deniz - Clear and Netural",
+      "source": "library",
+      "library_voice_id": "jkClpoYm4F8SPiN3X41b",
+      "public_owner_id": "db0fd73003e4aa4dde1a73662cfe1688c139eb60fb5a93cb484d1a89f6c87597",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/33846d14423743e3bfc74ed6d004d3b0/voices/jkClpoYm4F8SPiN3X41b/f2f690c4-8079-476a-a9dd-ab4628d10e70.mp3",
+      "age": "young",
+      "accent": "central",
+      "description": "Male, young, energetic, with a deep and fluent voice tone. This voice is professionally utilized in news and documentary narration, embodying a style that conveys reliability and dynamism. It stands o"
+    },
+    "doktor": {
+      "voice_id": "5HEFEBb9WCCpCdgZE77B",
+      "name": "Eyüp Tulûhan Etker - Deep and Rich",
+      "account_name": "47S Doktor - Eyüp Tulûhan Etker - Deep a",
+      "source": "library",
+      "library_voice_id": "5HEFEBb9WCCpCdgZE77B",
+      "public_owner_id": "1e850733983d8e681bf90910420b2370ca41c57af6b5c524190d33a3c4ad4a62",
+      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/FibWGmPfQHYTecREycrLuh3rsJB2/voices/5HEFEBb9WCCpCdgZE77B/SctAHUtIQzvmJBXIXaAq.mp3",
+      "age": "middle_aged",
+      "accent": "istanbul",
+      "description": "This voice provides a natural and fluent Turkish speech experience with a native accent. It features a strong, clear, and well-articulated tone, making it ideal for commercials, news, documentaries, a"
+    }
+  },
+  "credits": {
+    "tier": "starter",
+    "remaining": 25210,
+    "limit": 30009,
+    "used_this_run": 380
+  }
+}
