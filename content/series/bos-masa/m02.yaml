@@ -58,7 +58,7 @@ scenes:
       - { type: stamp, text: "1996", at_word: "Poyraz", dur: 1.8 }
 
   - id: wreck
-    say: "Tekne kayalara bindi. Babamı ve Kemal'i deniz aldı. Biz üç kişi, fenerin ışığına yüzdük."
+    say: "Tekne kayalara bindi. Babanı ve Kemal'i deniz aldı. Biz üç kişi, fenerin ışığına yüzdük."
     set: lighthouse
     time: storm
     filter: flashback
