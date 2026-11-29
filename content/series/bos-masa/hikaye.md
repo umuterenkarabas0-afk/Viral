@@ -70,7 +70,7 @@ taşıyan şey.
 | 8 | Bütün kahvehane dedeme döndü. Ama dedem şaşırmadı bile. | Geniş planda yavaş `orbit`: bütün başlar Hamdi'ye dönük. Hamdi kıpırdamıyor. |
 | 9 | Sadece fısıldadı: Otuz yıl sürdü. Devamı ikinci bölümde. | Hamdi'nin yüzüne çok yakın plan, ışık sönüyor. "DEVAMI BÖLÜM 2 · Mektuplar" kartı. |
 
-**Kelime sayısı:** 101 · **Süre:** 150 kelime/dk ile ~40 sn. Türkçe anlatıcı hızında (~130 kelime/dk) ~47 sn.
+**Kelime sayısı:** 97 · **Süre:** 150 kelime/dk ile ~39 sn. Türkçe anlatıcı hızında (~130 kelime/dk) ~45 sn.
 
 **Kapanış çağrısı (tek):** Bölüm sonu kartında "Takip et".
 
