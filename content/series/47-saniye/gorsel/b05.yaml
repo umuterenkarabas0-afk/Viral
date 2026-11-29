@@ -1,0 +1,16 @@
+# Bölüm 5 — Saklanan Şişe
+shots:
+  - { at: 0, loc: trafik, chars: [murat], move: hook, p: "Handheld over-the-shoulder shot: MURAT running breathless between gridlocked yellow taxis on a crowded avenue." }
+  - { at: L2, loc: trafik, chars: [murat], move: pan_right, p: "Wide shot of the gridlocked avenue: MURAT weaving desperately between honking cars." }
+  - { at: N2, loc: trafik, chars: [murat], move: push_in, p: "MURAT clings to a lamppost, bent over, coughing, sweat running down his face." }
+  - { at: "L3:Ya", loc: trafik, chars: [murat], move: push_in, p: "Close-up of MURAT running, face twisted with fear, the city a blur behind him." }
+  - { at: N3, loc: okul, chars: [defne], move: drift, p: "At the school gate DEFNE in her yellow raincoat holds a big colorful lollipop, looking up innocently." }
+  - { at: L5, loc: okul, chars: [defne], move: push_in, focus: [0.5, 0.6], p: "Close-up of the bright lollipop in DEFNE's small hand." }
+  - { at: "L5:Tayfun", loc: okul, chars: [tayfun], move: push_in, p: "Memory flash: TAYFUN, the huge bald man, crouches near the school gate offering candy, his face in cold shadow." }
+  - { at: N4, loc: okul, chars: [murat, defne], move: drift, p: "MURAT kneels on the pavement with his arms open; DEFNE takes a careful step back, wary." }
+  - { at: "L6:Ama", loc: sokak, chars: [murat, defne], move: push_in, focus: [0.5, 0.6], p: "Close-up: DEFNE's small hand briefly holding the tip of MURAT's finger as they cross a street." }
+  - { at: N5, loc: ev_banyo, chars: [murat], move: drift, p: "3 a.m.: MURAT walks like a sleepwalker into the dark bathroom, sweating." }
+  - { at: "L7:Terliyordum", loc: ev_banyo, chars: [murat], move: push_in, p: "Close-up of MURAT sweating, eyes wild, fighting his own body's craving." }
+  - { at: "L7:Ayaklarım", loc: ev_banyo, chars: [murat], move: pan_down, p: "MURAT pulls the washing machine away from the wall; a bottle is taped to its back." }
+  - { at: N6, loc: ev_banyo, chars: [murat], move: push_in, focus: [0.5, 0.55], p: "Close-up of trembling hands twisting open the bottle cap." }
+  - { at: N7, loc: ev_banyo, chars: [defne], wear: { defne: "wearing pajamas, no raincoat" }, move: push_in, p: "In the doorway DEFNE in pajamas stands at the edge of the light, staring with sad, knowing eyes." }

@@ -1,0 +1,14 @@
+# Bölüm 7 — Merdiven (Murat artık Kerem'in bedeninde: ekranda KEREM'in yüzü, hasta önlüğüyle)
+shots:
+  - { at: 0, loc: hastane_merdiven, chars: [kerem], wear: { kerem: "wearing a hospital gown and a hospital wristband, no jacket" }, move: hook, p: "In a hospital fire-escape stairwell, a man in a hospital gown lights a cigarette, the flame illuminating his face: it is KEREM." }
+  - { at: L2, loc: hastane_merdiven, chars: [murat_tiras, kerem], wear: { kerem: "wearing a hospital gown, smoking" }, move: drift, p: "MURAT stands frozen at the top of the stairs, staring down at KEREM in a hospital gown who is smoking on the landing below." }
+  - { at: N2, loc: araba_ici, chars: [rustem], move: push_in, p: "Evening flashback: RÜSTEM on a phone call in his car, prayer beads in his other hand, calm and cold." }
+  - { at: L4, move: drift, p: "Night: two men in dark coats wait in a black car outside the glowing entrance of an Istanbul hospital." }
+  - { at: "L4:Kendi", loc: hastane_koridor, move: push_in, p: "A uniformed police officer stands guard outside a hospital room door in a quiet night corridor." }
+  - { at: N3, loc: hastane_merdiven, chars: [kerem], wear: { kerem: "wearing a hospital gown" }, move: crash_in, p: "KEREM in a hospital gown drops his cigarette and backs away in fear against the railing." }
+  - { at: L6, loc: hastane_merdiven, chars: [murat_tiras, kerem], wear: { kerem: "wearing a hospital gown" }, move: drift, p: "Two-shot on the stairwell: MURAT and KEREM in a hospital gown face each other, like a man facing his own reflection." }
+  - { at: L9, loc: hastane_merdiven, chars: [kerem, murat_tiras], wear: { kerem: "wearing a hospital gown" }, move: push_in, p: "KEREM in a hospital gown grabs MURAT's collar, desperate, pleading, tears in his eyes." }
+  - { at: L10, loc: hastane_merdiven, chars: [murat_tiras], move: push_in, p: "Close-up of MURAT, calm and stern." }
+  - { at: L11, loc: hastane_merdiven, chars: [kerem], wear: { kerem: "wearing a hospital gown" }, move: push_in, p: "Close-up of KEREM's face showing shame, looking away." }
+  - { at: N4, loc: hastane_merdiven, chars: [tayfun], move: pan_up, p: "View down through the stairwell railings: TAYFUN climbing the stairs, his bald head under the flickering light." }
+  - { at: N5, loc: hastane_merdiven, chars: [tayfun], move: push_in, focus: [0.5, 0.55], p: "Extreme close-up: a medical syringe glints in TAYFUN's huge hand under the red emergency light." }

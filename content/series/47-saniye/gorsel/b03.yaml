@@ -1,0 +1,15 @@
+# Bölüm 3 — Tespih
+shots:
+  - { at: 0, loc: sokak, chars: [murat, tayfun], move: hook, p: "A huge hand grabs MURAT by the back of the neck as he steps out of an old apartment building, shoving him toward the open rear door of a black luxury car; TAYFUN looms behind him." }
+  - { at: L2, loc: sokak, chars: [tayfun, murat], move: drift, p: "Wide shot of the narrow street: TAYFUN, the huge bald man in a black leather jacket, pushes MURAT into the back of the black car." }
+  - { at: N2, loc: ev_mutfak, chars: [murat], move: push_in, p: "Morning flashback with muted colors: MURAT's trembling hands pour bottles of rakı down the kitchen sink." }
+  - { at: L4, loc: ev_mutfak, chars: [zeynep], move: pull_out, p: "ZEYNEP stands in the kitchen doorway with her arms crossed, unimpressed, tired eyes that have seen this before." }
+  - { at: N3, loc: araba_ici, chars: [rustem, murat, tayfun], move: drift, p: "The back seat of the black car: RÜSTEM sits calmly with amber prayer beads in his hand, MURAT sits tense beside him, TAYFUN's bulk fills the far door." }
+  - { at: "L6:Rüstem", loc: araba_ici, chars: [rustem], move: push_in, p: "Close-up of RÜSTEM's calm, cold face in the car's shadows, a faint half-smile." }
+  - { at: "L6:İki", loc: araba_ici, chars: [murat], move: push_in, p: "Close-up of MURAT's eyes narrowing with recognition and cold fury." }
+  - { at: L7, loc: araba_ici, chars: [rustem], move: drift, focus: [0.5, 0.6], p: "Close-up of RÜSTEM's hand slowly turning amber prayer beads, his face softly out of focus above." }
+  - { at: N4, loc: araba_ici, chars: [rustem, defne], wear: { defne: "only as a small photo on the phone screen, standing at a school gate" }, move: push_in, p: "RÜSTEM holds out a smartphone toward the camera; on its screen a photo of DEFNE in her yellow raincoat at a school gate." }
+  - { at: "L9:Yoksa", loc: araba_ici, chars: [murat], move: push_in, p: "Close-up of MURAT, horrified, the color drained from his face." }
+  - { at: L10, loc: araba_ici, chars: [rustem], move: push_in, focus: [0.5, 0.55], p: "Extreme close-up of amber prayer beads clicking between RÜSTEM's fingers like a ticking clock." }
+  - { at: N5, loc: sokak, chars: [tayfun, murat], move: crash_in, p: "The black car door swings open and TAYFUN shoves MURAT out onto the wet sidewalk." }
+  - { at: N6, loc: sokak, chars: [murat], move: push_in, p: "MURAT stands alone on the empty wet sidewalk facing the camera, shaken; the black car's red taillights recede behind him." }

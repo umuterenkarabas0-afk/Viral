@@ -1,0 +1,17 @@
+# Bölüm 6 — Söz (Gün 4: tıraş montajından sonra Murat'ın bedeni tıraşlı)
+shots:
+  - { at: 0, loc: ev_mutfak, chars: [murat, defne], wear: { defne: "wearing pajamas, no raincoat" }, move: hook, p: "Dark kitchen: in the foreground a trembling hand holds an open bottle; in the doorway behind, DEFNE in pajamas watches silently." }
+  - { at: L2, loc: ev_mutfak, chars: [murat], move: push_in, p: "Close-up of MURAT's face, sweating, struggling against the craving." }
+  - { at: N2, loc: ev_mutfak, chars: [murat, defne], wear: { defne: "wearing pajamas, no raincoat" }, move: drift, p: "MURAT pours the bottle into the sink while DEFNE watches from the doorway." }
+  - { at: L4, loc: ev_mutfak, chars: [defne], wear: { defne: "wearing pajamas, no raincoat" }, move: push_in, p: "DEFNE in pajamas, arms folded, a disbelieving look far too old for her age." }
+  - { at: N3, move: push_in, p: "Desaturated flashback, 1990s: a small boy sits up in bed as the bedroom door is flung open; the long shadow of a drunk man fills the doorway." }
+  - { at: "L6:O", move: push_in, p: "Close-up of a man's knuckles gently knocking on a wooden door, warm light around the frame." }
+  - { at: "L6:Hiç", loc: ev_mutfak, chars: [murat], move: push_in, p: "Close-up of MURAT, eyes glistening with an old childhood pain." }
+  - { at: N4, loc: ev_mutfak, chars: [murat, defne], wear: { defne: "wearing pajamas, no raincoat" }, move: drift, p: "MURAT shivers on the kitchen floor; DEFNE gently drapes her small blanket over his shoulders." }
+  - { at: N5, loc: ev_salon, chars: [murat_tiras], move: drift, p: "Morning montage: MURAT, now clean-shaven, sits on the sofa deleting betting apps from his phone one by one." }
+  - { at: "L8:Tıraş", loc: ev_banyo, chars: [murat_tiras], move: push_in, p: "MURAT, freshly shaven, looks at himself in the bathroom mirror with a razor in his hand, a new man." }
+  - { at: "L8:Defne'nin", loc: sokak, chars: [murat_tiras], move: drift, p: "MURAT kneels on the street fixing the chain of a small pink bicycle with greasy, skilled hands." }
+  - { at: N6, loc: sokak, chars: [defne], move: pan_right, p: "DEFNE in her yellow raincoat rides her pink bicycle and smiles for the first time." }
+  - { at: N7, loc: ev_salon, chars: [zeynep], move: push_in, p: "ZEYNEP in the doorway with her arms crossed, suspicious, studying him." }
+  - { at: N8, loc: ev_salon, chars: [murat_tiras], move: push_in, p: "MURAT's phone lights up with a breaking-news notification, nothing readable, its glow on his hand." }
+  - { at: N9, loc: ev_salon, chars: [murat_tiras], move: push_in, p: "MURAT frozen, staring at the phone screen, the light on his stunned face." }

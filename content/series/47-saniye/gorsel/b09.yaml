@@ -1,0 +1,15 @@
+# Bölüm 9 — Kuzguncuk
+shots:
+  - { at: 0, loc: sorgu_odasi, chars: [murat_tiras, ayla], move: hook, p: "Handcuffed MURAT leans across the table and whispers one word; AYLA's face turns pale." }
+  - { at: L2, loc: sorgu_odasi, chars: [ayla], move: drift, p: "AYLA across the table, cold, arms crossed, seeing only a drunk who hurt her partner." }
+  - { at: L4, loc: sorgu_odasi, chars: [murat_tiras], move: push_in, p: "Handcuffed MURAT leans forward, intense, urgent." }
+  - { at: L5, loc: sorgu_odasi, chars: [murat_tiras], move: push_in, focus: [0.5, 0.45], p: "Extreme close-up of MURAT's lips whispering a single word." }
+  - { at: L7, loc: sorgu_odasi, chars: [ayla], move: push_in, p: "AYLA stands up, shocked and angry, eyes wide." }
+  - { at: L8, loc: sorgu_odasi, chars: [ayla], move: push_in, p: "AYLA's eyes filling with tears, her right hand trembling on the table." }
+  - { at: N3, loc: hastane_oda, chars: [ayla, kerem], wear: { kerem: "wearing a hospital gown, lying in the hospital bed" }, move: drift, p: "AYLA leans over KEREM lying in the hospital bed and whispers to him." }
+  - { at: L11, loc: hastane_oda, chars: [kerem], wear: { kerem: "wearing a hospital gown, lying in bed" }, move: push_in, p: "KEREM in the hospital bed looks up blankly, confused, not recognizing her." }
+  - { at: N4, loc: hastane_oda, chars: [ayla], move: pan_down, focus: [0.5, 0.6], p: "Close-up: AYLA's right hand starts to tremble at her side." }
+  - { at: N5, loc: sorgu_odasi, chars: [ayla, murat_tiras], move: drift, p: "AYLA returns to the interrogation room with red eyes and lays a lab report on the table in front of MURAT." }
+  - { at: L13, loc: sorgu_odasi, chars: [ayla], move: push_in, p: "AYLA looks at MURAT and for the first time recognizes her partner inside him; a tear rolls down her cheek." }
+  - { at: N6, loc: sorgu_odasi, chars: [ayla], move: push_in, p: "AYLA on her phone, her face suddenly changing to alarm." }
+  - { at: N7, loc: sorgu_odasi, chars: [murat_tiras], move: push_in, p: "MURAT rises from the chair, determined, knowing exactly where to go." }
