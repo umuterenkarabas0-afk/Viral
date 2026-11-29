@@ -71,5 +71,6 @@ Abartı sıfatları. Etkiyi sıfatla değil, ayrıntıyla yarat.
 
 ## Skill'ler için not
 
-`hookscore.py` İngilizce sözcük kalıplarıyla puanlıyor (you, why, lose…). Türkçe hook'larda
-puanlar düşük ve yanıltıcı çıkar; puanı karar için değil, sadece kaba bir işaret olarak kullan.
+`hookscore.py` Türkçe hook'ları Türkçe kalıplarla puanlar (kök eşleme, 7-20 kelime bandı, `match_tr`
+formülleri; hikâye için "Soğuk Açılış" ve "Düzeltme" formülleri eklendi). Kalıplar elle seçildi, gerçek
+izlenme verisiyle doğrulanmadı: puanı karar için değil, "bir daha bak" işareti olarak kullan.

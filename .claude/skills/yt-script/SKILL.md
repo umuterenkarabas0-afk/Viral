@@ -1,7 +1,7 @@
 ---
 name: yt-script
 description: >-
-  Write a YouTube video script from a raw idea - hook options off 21
+  Write a YouTube video script from a raw idea - hook options off 23
   formulas, scored, then the full spoken script with the retention beats
   marked. Use whenever the user wants a video script, a hook, an opening
   line, "what should I say", "write my next video", or is about to record
@@ -34,7 +34,7 @@ python3 hookscore.py --hook "one line"      # score a single one
 **The first 15 seconds is the whole job.** It does three things or the video leaks: confirm the
 click the title promised, open a question the viewer cannot close, and prove the payoff exists.
 
-1. **Hook.** Write FIVE against [the 21 formulas](hooks.json), run them through `hookscore.py`,
+1. **Hook.** Write FIVE against [the 23 formulas](hooks.json) (Turkish hooks are matched with `match_tr`), run them through `hookscore.py`,
    keep the top two, and show the user both with their scores. Never hand over one hook.
 2. **The turn** (0:15-0:45). Say what the video is going to do, in one sentence, and start doing it.
    No channel intro, no "before we get started", no subscribe pitch. Those are the single most

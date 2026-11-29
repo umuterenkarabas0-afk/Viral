@@ -1,5 +1,5 @@
 {
- "version": "1.0",
+ "version": "1.1-tr",
  "note": "21 hook formulas for YouTube. A YouTube hook is the first 15 seconds and it does three jobs: confirm the click the title promised, raise a question the viewer cannot close, and prove the payoff exists. A hook that only does the third is a summary and it leaks. Every formula here carries the shape, a worked example, the failure mode, and the patterns hookscore.py classifies transcribed speech against.",
  "rules": [
   "Confirm the title in the first sentence. A hook that ignores its own title is why people leave at 0:08.",
@@ -19,6 +19,12 @@
     "\\b\\d+(\\.\\d+)?\\s?%",
     "\\b\\d+ (out of|in) \\d+\\b",
     "\\b\\d{2,}(,\\d{3})+\\b"
+   ],
+   "match_tr": [
+    "\\byüzde\\s?\\w+",
+    "%\\s?\\d+",
+    "\\b\\w+\\s(kişiden|insandan)\\s\\w+",
+    "\\b\\w+(da|de|ta|te) bir\\b"
    ]
   },
   {
@@ -31,6 +37,11 @@
     "\\bthis (channel|guy|creator|account)\\b",
     "\\bwent from .* to\\b",
     "\\bin (a|one|two|three|\\d+) (week|month|year)s?\\b"
+   ],
+   "match_tr": [
+    "\\bbu (kanal|adam|kadın|çocuk|hesap)\\b",
+    "\\b\\w+(dan|den|tan|ten)\\s.*\\b\\w+(ya|ye|a|e)\\s(çıktı|çıkardı|ulaştı)\\b",
+    "\\b(\\d+|bir|iki|üç) (hafta|ay|yıl)(da|ta)\\b"
    ]
   },
   {
@@ -43,6 +54,12 @@
     "\\byou('re| are) (probably |still )?(doing|making)\\b",
     "\\bthe (mistake|reason) (everyone|most people|nobody)\\b",
     "\\bstop (doing )?\\b"
+   ],
+   "match_tr": [
+    "\\b(muhtemelen|hâlâ|hala)\\b.*\\b\\w+(yorsun|yorsunuz)\\b",
+    "\\bherkesin yaptığı (hata|yanlış)\\b",
+    "\\b(hata|yanlış) yapıyor\\w*",
+    "\\bbırak\\b"
    ]
   },
   {
@@ -55,6 +72,11 @@
     "\\beveryone (says|thinks|tells you)\\b",
     "\\bis (actually )?wrong\\b",
     "\\bnobody (tells|talks about)\\b"
+   ],
+   "match_tr": [
+    "\\bherkes\\b.*\\b(der|söyler|sanır|düşünür)\\b",
+    "\\b(aslında )?yanlış\\b",
+    "\\bkimse(nin)? (söyle|anlat|bahset)\\w*"
    ]
   },
   {
@@ -67,6 +89,11 @@
     "\\bI('m| am) going to show you\\b",
     "\\bhere('s| is) (the|exactly)\\b",
     "\\bon screen\\b"
+   ],
+   "match_tr": [
+    "\\b(size|sana) göster\\w*",
+    "\\bişte (tam|o|bu)\\b",
+    "\\bekranda\\b"
    ]
   },
   {
@@ -78,6 +105,10 @@
    "match": [
     "\\bthe (best|worst|fastest|easiest|only)\\b",
     "\\bnumber one\\b"
+   ],
+   "match_tr": [
+    "\\ben (iyi|kötü|hızlı|kolay|tehlikeli|zehirli|garip|tuhaf|eski|derin|büyük|küçük)\\w*",
+    "\\b(tek|bir numara|birinci)\\b"
    ]
   },
   {
@@ -90,6 +121,13 @@
     "\\bin (the next )?\\d+ (seconds|minutes|hours)\\b",
     "\\bby the end of this video\\b",
     "\\bunder \\d+\\b"
+   ],
+   "match_tr": [
+    "\\b(\\d+|bir|iki|üç|beş|on) (saniye|dakika|saat)(de|da|te|ta|\\b)",
+    "\\bbu videonun sonunda\\b",
+    "\\b\\w+ (dakikadan|saniyeden) kısa\\b",
+    "\\bsaat \\w+",
+    "\\b(sabahın|gecenin) \\w+"
    ]
   },
   {
@@ -102,6 +140,12 @@
     "\\bI (tried|spent|tested|let|gave)\\b",
     "\\bfor \\d+ (days|weeks|months)\\b",
     "\\bso you don'?t have to\\b"
+   ],
+   "match_tr": [
+    "\\b\\w+(dım|dim|dum|düm|tım|tim|tum|tüm)\\b.*\\b(denedim|harcadım|test ettim)\\b",
+    "\\b(denedim|harcadım|test ettim)\\b",
+    "\\b(\\d+|\\w+) (gün|hafta|ay) boyunca\\b",
+    "\\bsen uğraşma diye\\b"
    ]
   },
   {
@@ -113,6 +157,11 @@
    "match": [
     "^(why|how|what|when|should|can|do|does|is)\\b",
     "\\?\\s*$"
+   ],
+   "match_tr": [
+    "^(neden|niye|nasıl|ne|hangi|kim|peki)\\b",
+    "\\?\\s*$",
+    "\\b(mı|mi|mu|mü|mısın|misin|musun|müsün)\\b"
    ]
   },
   {
@@ -125,6 +174,11 @@
     "\\bbefore\\b.*\\bafter\\b",
     "\\bthis was\\b.*\\bthis is\\b",
     "\\bused to\\b"
+   ],
+   "match_tr": [
+    "\\b(önce|eskiden)\\b.*\\b(sonra|şimdi|artık)\\b",
+    "\\bbu (eskiden|önceden)\\b.*\\bbu (şimdi|artık)\\b",
+    "\\beskiden\\b"
    ]
   },
   {
@@ -138,6 +192,10 @@
     "\\bteardown\\b",
     "\\banalys(ed|ed|is|e)\\b",
     "\\bI pulled\\b"
+   ],
+   "match_tr": [
+    "\\b(parçala|söküp|didik|inceledi|inceledim|analiz)\\w*",
+    "\\bperde arkası\\b"
    ]
   },
   {
@@ -150,6 +208,11 @@
     "\\b\\w+ (plus|\\+) \\w+\\b",
     "\\bcombine\\b",
     "\\btogether\\b"
+   ],
+   "match_tr": [
+    "\\b\\w+ (ile|artı|\\+) \\w+\\b",
+    "\\bbirleştir\\w*",
+    "\\bbir arada\\b"
    ]
   },
   {
@@ -163,6 +226,12 @@
     "\\bdon'?t (upload|post|publish|start)\\b",
     "\\bbefore you\\b",
     "\\bstop\\b"
+   ],
+   "match_tr": [
+    "\\bsakın\\b",
+    "\\b(yükleme|paylaşma|başlama|açma|yapma|dokunma|bakma|oynama|söyleme)\\b",
+    "\\b\\w+(madan|meden) önce\\b",
+    "\\bdikkat\\b"
    ]
   },
   {
@@ -174,6 +243,11 @@
    "match": [
     "^\\d+ \\w+",
     "\\b(here are|these are) \\d+\\b"
+   ],
+   "match_tr": [
+    "^(\\d+|on|beş|üç|yedi|dört|altı|sekiz|dokuz|iki)\\s\\w+",
+    "\\bişte\\s.*\\b(\\d+|on|beş|üç|yedi)\\s\\w+",
+    "\\b(onuncu|dokuzuncu|beşinci) sırada\\b"
    ]
   },
   {
@@ -187,6 +261,12 @@
     "\\bscreenshot\\b",
     "\\bproof\\b",
     "\\breceipts?\\b"
+   ],
+   "match_tr": [
+    "\\bbu (benim|o|onun)\\b",
+    "\\bekran görüntüsü\\b",
+    "\\b(kanıt|belge|fiş|dekont)\\w*",
+    "\\b(kupon|not|mektup|mesaj|fotoğraf)\\w*"
    ]
   },
   {
@@ -199,6 +279,12 @@
     "\\b(nobody|almost nobody|most people) (knows?|opens?|uses?)\\b",
     "\\bhidden\\b",
     "\\bburied\\b"
+   ],
+   "match_tr": [
+    "\\b(kimse|neredeyse kimse|çoğu kişi) (bilmez|bilmiyor|açmaz|kullanmaz|fark etmez)\\w*",
+    "\\bgizli\\w*",
+    "\\bsakla\\w*",
+    "\\bsır\\w*"
    ]
   },
   {
@@ -212,6 +298,13 @@
     "\\bnever\\b",
     "\\bin one\\b",
     "\\bzero\\b"
+   ],
+   "match_tr": [
+    "\\b\\w+(sız|siz|suz|süz)\\b",
+    "\\b(asla|hiç|hiçbir)\\b",
+    "\\btek (bir )?(seferde|hamlede|günde)\\b",
+    "\\bsıfır\\b",
+    "\\bnasıl olabilir\\w*"
    ]
   },
   {
@@ -225,6 +318,11 @@
     "\\bversus\\b",
     "\\bwhich (one )?(is|wins)\\b",
     "\\bsame .* (three|two) ways\\b"
+   ],
+   "match_tr": [
+    "\\b(vs\\.?|karşı)\\b",
+    "\\bhangisi\\b",
+    "\\b(iki|üç) (farklı )?yol\\w*"
    ]
   },
   {
@@ -237,6 +335,11 @@
     "\\bevery (video|post) .* starts\\b",
     "\\bit all (starts|started)\\b",
     "\\bthe (real )?reason\\b"
+   ],
+   "match_tr": [
+    "\\bher şey\\b.*\\bbaşladı\\b",
+    "\\b(asıl|gerçek) (sebep|neden)\\w*",
+    "\\bnereden (geldi|çıktı)\\b"
    ]
   },
   {
@@ -250,6 +353,12 @@
     "\\bis changing\\b",
     "\\bno longer\\b",
     "\\bas of\\b"
+   ],
+   "match_tr": [
+    "\\b(bu|gelecek|önümüzdeki) (hafta|ay|yıl)\\b",
+    "\\bdeğişiyor\\b",
+    "\\bartık (yok|olmayacak)\\b",
+    "\\b\\w+ itibarıyla\\b"
    ]
   },
   {
@@ -262,6 +371,46 @@
     "^if you\\b",
     "\\bfor (anyone|everyone|people) who\\b",
     "\\byou specifically\\b"
+   ],
+   "match_tr": [
+    "^(eğer )?\\w+(san|sen|ysan|ysen)\\b",
+    "\\b(herkes|kim) için\\b",
+    "\\btam (da )?sen\\b",
+    "\\bsana (sesleniyorum|söylüyorum)\\b"
+   ]
+  },
+  {
+   "id": "the-cold-open",
+   "name": "Soğuk Açılış (Cold Open)",
+   "shape": "Yer ve saat, fiilsiz; ardından o sıradan anın içine tek tuhaf ayrıntı düşer. Hikâye/dizi formatı için.",
+   "example": "Karadeniz, sabahın beşi. Rıza Reis kırk yıldır aynı sularda ağ atıyor. Ama o sabah ağda bir şişe vardı.",
+   "fails_when": "Tuhaf ayrıntı ikinci cümlede gelmezse sadece manzara anlatılmış olur ve izleyici kayar.",
+   "match": [
+    "^[A-Z][\\w']+, (at )?(dawn|midnight|\\d)",
+    "\\bbut that (morning|night|day)\\b"
+   ],
+   "match_tr": [
+    "^[\\wçğıöşüÇĞİÖŞÜ']+, (sabahın|gecenin|akşamın|öğlen)\\b",
+    "^[\\wçğıöşüÇĞİÖŞÜ']+, saat\\b",
+    "\\bama o (sabah|gece|akşam|gün)\\b"
+   ]
+  },
+  {
+   "id": "the-correction",
+   "name": "Düzeltme (The Correction)",
+   "shape": "Sıradan görünen bir cümle kur, hemen ardından onu tek kelimeyle düzelt ve bütün anlamı ters çevir.",
+   "example": "Babamı bir yıl önce gömdük. Daha doğrusu, boş bir tabutu.",
+   "fails_when": "Düzeltme ilk cümleyi gerçekten tersine çevirmiyorsa sadece ek bilgi olur.",
+   "match": [
+    "\\bor rather\\b",
+    "\\bat least,? that'?s what\\b",
+    "\\bexcept\\b"
+   ],
+   "match_tr": [
+    "\\bdaha doğrusu\\b",
+    "\\byani,? (aslında|öyle sanıyordum)\\b",
+    "\\böyle sanıyordu\\w*",
+    "\\bmeğer\\b"
    ]
   }
  ]

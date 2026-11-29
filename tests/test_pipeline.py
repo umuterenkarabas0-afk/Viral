@@ -119,6 +119,14 @@ class StoryTests(unittest.TestCase):
         self.assertTrue(any("at_word" in e for e in errs))
         self.assertTrue(any("cliff" in e for e in errs))
 
+    def test_series_writer_rejects_fact_scene(self):
+        from viral.series_writer import fact_scene_errors
+        ok = {"scenes": [{"say": "Bilgisayar kapandı.", "mood": "tension"}, {"say": "Devamı ikinci bölümde.", "gfx": [{"type": "cliff"}]}]}
+        self.assertEqual(fact_scene_errors(ok), [])
+        bad = {"scenes": [{"say": "Bilgi: on dört milyonda bir.", "mood": "fact", "gfx": [{"type": "fact"}]}]}
+        errs = fact_scene_errors(bad)
+        self.assertEqual(len(errs), 3)
+
     def test_elevenlabs_alignment_words(self):
         from viral.tts import _word_times_from_alignment
         text = "Rıza'nın elleri titredi. Çünkü — o yazı!"

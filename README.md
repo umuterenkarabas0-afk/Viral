@@ -6,7 +6,7 @@ Merak uyandıran **Türkçe bilgi videolarını** (YouTube Shorts · Instagram R
 
 | Format | Örnek | Süre |
 |---|---|---|
-| **Mini dizi (story)** — 3D animasyonlu, bölüm sonu merak kancalı hikâye + her bölümde gerçek bir bilgi | [`content/series/balikci-kuponu/`](content/series/balikci-kuponu) — *Balıkçının Kuponu* (8 bölüm) | ~45 sn |
+| **Mini dizi (story)** — 3D animasyonlu, bölüm sonu merak kancalı hikâye (ayrı bilgi sahnesi yok) | [`content/series/balikci-kuponu/`](content/series/balikci-kuponu) — *Balıkçının Kuponu* (8 bölüm) | ~45 sn |
 | Geri sayım (countdown) — "en ilginç 10 …" | [`content/scripts/akdeniz-baliklari.yaml`](content/scripts/akdeniz-baliklari.yaml) | ~60 sn |
 
 ## Mini dizi formatı (story)

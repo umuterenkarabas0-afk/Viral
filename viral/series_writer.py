@@ -1,7 +1,7 @@
 """Claude ile otomatik mini dizi yazımı (hikâye formatı).
 
-1) Dizi incelemesi (bible): başlık, karakterler (3D parametreleriyle), bölüm bölüm olay örgüsü + her bölümün
-   gerçek "bilgi" kancası.
+1) Dizi incelemesi (bible): başlık, karakterler (3D parametreleriyle), bölüm bölüm olay örgüsü + bölüm sonu
+   merak kancası. Ayrı bir "Bilgi:" sahnesi yoktur; hikâye kendi başına taşır (.claude/youtube/voice.md).
 2) Her bölüm için senaryo YAML'ı (content/series/balikci-kuponu/b01.yaml birebir format örneğidir).
 3) Bölümler üretim kuyruğuna (content/topics.yaml) sırayla eklenir; GitHub Actions her çalıştırmada sıradakini üretir.
 
@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 from pathlib import Path
 
 import yaml
@@ -22,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 EXAMPLE_DIR = ROOT / "content" / "series" / "balikci-kuponu"
 
 SYSTEM = f"""Sen viral Türkçe kısa video (YouTube Shorts / Reels / TikTok) mini dizileri yazan bir senaristsin.
-Her bölüm ~45 saniyelik, 3D animasyonlu, merak uyandıran bir hikâye + içine gömülü GERÇEK bir bilgi içerir.
+Her bölüm ~45 saniyelik, 3D animasyonlu, merak uyandıran bir hikâyedir; bölüm sonu merak kancasıyla biter.
 Çıktın otomatik bir 3D animasyon motoruna doğrudan gider.
 
 KURALLAR
@@ -30,13 +31,17 @@ KURALLAR
   ya da {{gösterilen|okunan}} işaretiyle ver.
 - Her bölüm 6-8 sahne, toplam 75-95 kelime (≈45 sn). İlk sahne 3 saniyede kanca atar; son sahne mutlaka bir
   merak kancasıyla biter ve "Devamı N. bölümde." der (final bölümde devam yok).
-- Her bölümde tam bir "Bilgi:" sahnesi (set: void, gfx: fact) olur. Bilgi DOĞRU, iyi bilinen ve doğrulanabilir olmalı;
-  emin olmadığın sayıyı yazma, gerekirse "yaklaşık" de. Hikâye kurgudur ama bilgi gerçektir.
+- "Bilgi:" sahnesi YOK: "Bilgi:" diye başlayan anlatım, gfx tipi 'fact' ve mood 'fact' kullanılmaz. Örnek bölümdeki
+  bilgi sahnesini kopyalama; o sahnenin yerine hikâyeyi ilerleten bir sahne yaz. Hikâye kurgudur ve kurgu olarak
+  anlatılır; gerçek bir olay gibi sunulmaz, gerçek istatistik ya da kaynak uydurulmaz.
+- Abartı sıfatları yok: inanılmaz, şok edici, akıl almaz, efsane, çılgın, muhteşem, mükemmel. Etkiyi somut ayrıntı
+  (saat, yer, nesne, isim) yaratır. Kanal tanıtımı, "selam arkadaşlar", abone ol çağrısı yok. Argo/küfür yok.
+- Ton: gerilimli, sakin anlatıcı. Kısa cümleler, ünlem çok az.
 - Gerçek kişi, marka logosu ya da gerçek bir şirketin taklidi yok; kurumlar/takımlar kurgusal olsun.
 - İşaretleme: *vurgu*, !tehlike!, {{gösterilen|okunan}}. Sahne başına en fazla 1-2 vurgu.
 - Motorun çizebildiği setler: {', '.join(sorted(STORY_SETS))}. (deck = teknenin güvertesi; lighthouse = fener adası:
   shot.target 'lighthouse' ise dış, değilse fenerin içi; void = infografik boşluğu.)
-- Zaman: dawn | day | dusk | night | storm. Ruh hâli (mood, müziği belirler): calm | tension | reveal | fact | triumph | cliff.
+- Zaman: dawn | day | dusk | night | storm. Ruh hâli (mood, müziği belirler): calm | tension | reveal | triumph | cliff.
 - Oyuncular (actors) yalnızca cast'teki id'ler; pozlar: stand | haul | hold | read | shock | kneel | sit | walk | cheer | look | point.
 - Kullanılabilir nesneler (props): boat, net, bottle_in_net, net_pile, fish_pile, bottle, coupon_unroll, coupon_back, coupon_hand,
   gulls, lighthouse_far, lighthouse_on, bottle_drift, village, confetti, kiosk, coupon_counter, tv, tables, tea, lamp,
@@ -44,7 +49,7 @@ KURALLAR
 - Çekim hedefleri (shot.target): boat, riza (veya başka oyuncu id'si), face, hands, net, bottle, coupon, note, lighthouse, gulls,
   village, tv, room, kiosk, door, table, photo, notebook, grid, cork. shot.type: establish | push | pull | orbit | closeup | low | over | track.
   from/to: {{yaw, pitch, dist}} (dist, hedefin kadraj ölçüsünün çarpanıdır; 0.5 = yakın, 1 = orta, 3+ = geniş).
-- gfx tipleri: {', '.join(sorted(STORY_GFX))}. at_word, o sahnenin say metninde geçen bir kelimenin başı olmalı.
+- gfx tipleri: {', '.join(sorted(STORY_GFX - {"fact"}))}. at_word, o sahnenin say metninde geçen bir kelimenin başı olmalı.
 - cues: flash | shake | heartbeat | knock (at_word ile).
 - seo: çekici başlık (emoji olabilir), 1-2 cümle açıklama, 8-10 hashtag.
 
@@ -81,8 +86,8 @@ BIBLE_SCHEMA = {
             "required": ["id", "name", "age", "skin", "hair", "beard", "mustache", "cap", "coat", "sweater", "pants", "glasses", "tie"],
             "additionalProperties": False}},
         "episodes": {"type": "array", "items": {"type": "object", "properties": {
-            "n": {"type": "integer"}, "title": {"type": "string"}, "plot": {"type": "string"}, "fact": {"type": "string"},
-            "cliffhanger": {"type": "string"}}, "required": ["n", "title", "plot", "fact", "cliffhanger"], "additionalProperties": False}},
+            "n": {"type": "integer"}, "title": {"type": "string"}, "plot": {"type": "string"},
+            "cliffhanger": {"type": "string"}}, "required": ["n", "title", "plot", "cliffhanger"], "additionalProperties": False}},
     },
     "required": ["id", "title", "premise", "cast", "episodes"],
     "additionalProperties": False,
@@ -93,11 +98,26 @@ def write_bible(client, model: str, premise: str, episodes: int) -> dict:
     ex = (EXAMPLE_DIR / "series.yaml").read_text(encoding="utf-8")
     text = _stream(client, model, [{"role": "user", "content": (
         f"Şu fikirden {episodes} bölümlük bir mini dizi incelemesi (bible) yaz: {premise}\n"
-        "Her bölüm bir öncekinin merak kancasından devam etsin, final tatmin edici bir çözüm sunsun. Her bölüm için gerçek, "
-        "doğrulanabilir ve hikâyeyle bağlantılı bir bilgi seç. Karakter renkleri hex olsun. Ana karakterin id'si 'riza' "
+        "Her bölüm bir öncekinin merak kancasından devam etsin, final tatmin edici bir çözüm sunsun. Bölümlere ayrı bir "
+        "bilgi eklenmez. Karakter renkleri hex olsun. Ana karakterin id'si 'riza' "
         "olmak zorunda değil ama ascii/küçük harf olmalı.\n\nÖrnek dizi tanımı:\n" + ex)}],
         effort="high", fmt={"type": "json_schema", "schema": BIBLE_SCHEMA}, max_tokens=32000)
     return json.loads(text)
+
+
+def fact_scene_errors(data: dict) -> list[str]:
+    """Kanal sesi (voice.md): bölümlerde ayrı bir "Bilgi:" sahnesi olmaz."""
+    errs = []
+    for i, sc in enumerate(data.get("scenes") or []):
+        if not isinstance(sc, dict):
+            continue
+        if re.match(r"\s*[*!]?\s*bilgi\s*:", str(sc.get("say", "")), re.I):
+            errs.append(f"scenes[{i}].say: 'Bilgi:' sahnesi kullanma; yerine hikâyeyi ilerleten bir sahne yaz")
+        if sc.get("mood") == "fact":
+            errs.append(f"scenes[{i}].mood: 'fact' kullanma (calm | tension | reveal | triumph | cliff)")
+        if any(isinstance(g, dict) and g.get("type") == "fact" for g in (sc.get("gfx") or [])):
+            errs.append(f"scenes[{i}].gfx: 'fact' (BİLGİ kartı) kullanma")
+    return errs
 
 
 def write_episode(client, model: str, bible: dict, n: int, out_dir: Path) -> Path:
@@ -110,7 +130,8 @@ def write_episode(client, model: str, bible: dict, n: int, out_dir: Path) -> Pat
         f"Şimdi {n}. bölümün ({ep['title']}) senaryo YAML'ını yaz. id: {bible['id']}-b{n:02d}. "
         f"series: {{ id: {bible['id']}, title: \"{bible['title']}\", episode: {n}, total: {total}, next_title: "
         f"{json.dumps(nxt['title'], ensure_ascii=False) if nxt else 'null'} }}. cast_ref: series.yaml.\n"
-        "Aşağıdaki örnek bölümün formatını birebir izle (alanlar, işaretleme, gfx/shot yapısı); içeriği kopyalama.\n\n"
+        "Aşağıdaki örnek bölümün formatını birebir izle (alanlar, işaretleme, gfx/shot yapısı); içeriği kopyalama. "
+        "Örnekteki 'Bilgi:' sahnesini (id: fact) ATLA; bu kanalda bilgi sahnesi yok.\n\n"
         f"--- ÖRNEK BÖLÜM ---\n{example}\n--- ÖRNEK SONU ---"
     )
     messages = [{"role": "user", "content": user}]
@@ -127,6 +148,7 @@ def write_episode(client, model: str, bible: dict, n: int, out_dir: Path) -> Pat
                     for a in (sc.get("actors") or {}):
                         if a not in ids:
                             errs.append(f"scenes[{i}].actors: '{a}' cast'te yok")
+                errs += fact_scene_errors(data)
                 if n == total and any(g.get("type") == "cliff" for sc in data.get("scenes", [])[-1:] for g in sc.get("gfx", []) or []):
                     pass  # finalde de kapanış kartı kullanılabilir
         except yaml.YAMLError as e:
@@ -157,7 +179,7 @@ def write_series(premise: str, episodes: int = 8, *, queue: str | None = "conten
     out_dir.mkdir(parents=True, exist_ok=True)
     cast = {c.pop("id"): c for c in bible["cast"]}
     series = {"id": bible["id"], "title": bible["title"], "premise": bible["premise"],
-              "episodes": [{"n": e["n"], "file": f"b{e['n']:02d}.yaml", "title": e["title"], "plot": e["plot"], "fact": e["fact"]} for e in bible["episodes"]],
+              "episodes": [{"n": e["n"], "file": f"b{e['n']:02d}.yaml", "title": e["title"], "plot": e["plot"]} for e in bible["episodes"]],
               "cast": cast}
     (out_dir / "series.yaml").write_text(yaml.safe_dump(series, allow_unicode=True, sort_keys=False, width=160), encoding="utf-8")
     bible["cast"] = [{"id": k, **v} for k, v in cast.items()]
@@ -192,7 +214,7 @@ def propose_series(n: int = 3, exclude: list[str] | None = None, *, model: str |
     client = _client()
     text = _stream(client, model or DEFAULT_MODEL, [{"role": "user", "content": (
         f"Merak uyandıran, 8 bölümlük Türkçe mini dizi için {n} özgün olay örgüsü fikri öner. Her biri tek cümle olsun; "
-        "deniz, liman köyü, fener, kahvehane, ev gibi mekânlarda geçebilsin ve her bölüme gerçek bir bilgi gömülebilsin. "
+        "deniz, liman köyü, fener, kahvehane, ev gibi mekânlarda geçebilsin ve her bölüm güçlü bir merak kancasıyla bitebilsin. "
         "Daha önce yapılanları tekrarlama:\n" + "\n".join(f"- {e}" for e in (exclude or [])))}],
         effort="medium", fmt={"type": "json_schema", "schema": {"type": "object", "properties": {"ideas": {"type": "array", "items": {"type": "string"}}},
                                                                    "required": ["ideas"], "additionalProperties": False}}, max_tokens=8000)
