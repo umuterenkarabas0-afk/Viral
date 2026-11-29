@@ -1,0 +1,4 @@
+# 2. sezon kancası
+shots:
+  - { at: 0, loc: kerem_daire, chars: [kerem], move: hook, p: "Night: KEREM's phone lights up on the table with an incoming call, his face turning toward it in the dark." }
+  - { at: "L1:acilde", loc: acil, move: push_in, p: "In a dark emergency room a man in a hospital bed suddenly opens his eyes wide, terrified, not knowing who he is." }

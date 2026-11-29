@@ -1,0 +1,15 @@
+# Bölüm 10 — Kapıdaki Yüz (KEREM = Kerem'in bedeni, içinde Murat; hastaneden kaçmış)
+shots:
+  - { at: 0, loc: apartman_merdiven, chars: [kerem], wear: { kerem: "a dark coat thrown over hospital clothes, a hospital wristband on his wrist" }, move: hook, p: "Seen from the last step of the stairwell: a man at an open apartment door turns his head toward the camera; it is KEREM, a hospital wristband on his wrist." }
+  - { at: L2, loc: apartman_merdiven, chars: [murat_tiras], move: push_in, p: "MURAT on the stairs, out of breath, staring up in disbelief." }
+  - { at: N2, loc: apartman_merdiven, chars: [murat_tiras], move: pan_up, p: "Short flashback: MURAT runs up the worn marble stairs two steps at a time, looking up toward a noise from above." }
+  - { at: "L3:Kapıyı", loc: ev_kapi, chars: [kerem], wear: { kerem: "a dark coat over hospital clothes, a hospital wristband" }, move: crash_in, p: "KEREM pounds on the apartment door with his fist, desperate." }
+  - { at: N3, loc: ev_kapi, chars: [zeynep], move: push_in, p: "ZEYNEP opens the door, startled and confused, in her apron." }
+  - { at: L5, loc: ev_kapi, chars: [kerem, zeynep], wear: { kerem: "a dark coat over hospital clothes" }, move: drift, p: "KEREM pleads with ZEYNEP at the doorway; she steps back, frightened by this stranger." }
+  - { at: L7, loc: ev_kapi, chars: [kerem], wear: { kerem: "a dark coat over hospital clothes" }, move: push_in, p: "Close-up of KEREM speaking softly, eyes full of tears, remembering a secret." }
+  - { at: N4, loc: ev_kapi, chars: [zeynep], move: push_in, p: "ZEYNEP's hand flies to her mouth, eyes wide with shock." }
+  - { at: L10, loc: ev_kapi, chars: [kerem], wear: { kerem: "a dark coat over hospital clothes" }, move: push_in, focus: [0.5, 0.42], p: "Extreme close-up of KEREM's eyes, begging." }
+  - { at: N5, loc: apartman_merdiven, chars: [zeynep, kerem, murat_tiras], wear: { kerem: "a dark coat over hospital clothes" }, move: drift, p: "Wide shot: ZEYNEP in the doorway looks from KEREM at her door to MURAT standing at the top of the stairs, caught between them." }
+  - { at: N6, loc: ev_koridor, chars: [defne], move: push_in, p: "At the far end of the hallway DEFNE stands with crayons in her hand, having heard everything." }
+  - { at: "L13:Elindeki", loc: ev_koridor, chars: [defne], move: pan_down, focus: [0.5, 0.65], p: "Close-up: colored crayons slipping from DEFNE's small hand and falling to the floor." }
+  - { at: N7, loc: ev_kapi, chars: [zeynep], move: push_in, p: "Close-up of ZEYNEP's trembling face, tears welling, looking from one man to the other." }

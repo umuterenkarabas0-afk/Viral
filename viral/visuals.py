@@ -239,6 +239,7 @@ MOVES = {
     "static": ((1.05, 0, 0), (1.06, 0, 0)),
     "hook": ((1.20, 0, 0), (1.04, 0, 0)),
     "crash_in": ((1.0, 0, 0), (1.25, 0, 0)),
+    "tight": ((1.30, 0, 0), (1.38, 0, 0)),
 }
 SHAKE = {"slam": 0.9, "punch": 1.0, "carcrash": 1.6, "gunshot": 1.4, "doorbang": 1.0, "pound": 0.7, "slap": 0.6,
          "impact": 1.0, "floodlight": 0.6, "screech": 0.5, "scatter": 0.3, "cuffs": 0.3}
@@ -401,7 +402,35 @@ def plan_episode(gal: Gallery, sdir: Path, n: int, tl: dict) -> tuple[list[dict]
         shots.append(s)
     shots.sort(key=lambda s: s["t"])
     shots[0]["t"] = 0.0
-    return shots
+    dur = tl["duration"]
+    # çok kısa çekim kalmasın (≥1,1 sn)
+    for i in range(1, len(shots)):
+        if shots[i]["t"] - shots[i - 1]["t"] < 1.1:
+            nxt = shots[i + 1]["t"] if i + 1 < len(shots) else dur
+            shots[i]["t"] = max(shots[i]["t"], min(shots[i - 1]["t"] + 1.1, nxt - 0.9))
+    # uzun çekimleri aynı çizimden farklı kadrajlara böl (kelime başında kesme; kredi harcamaz)
+    words = sorted(w[0] for ln in tl["lines"] for w in ln["word_spans"])
+    alt = [("tight", (0.5, 0.40)), ("drift", (0.42, 0.5)), ("tight", (0.55, 0.45))]
+    out = []
+    for i, sh in enumerate(shots):
+        out.append(sh)
+        end = shots[i + 1]["t"] if i + 1 < len(shots) else dur
+        d = end - sh["t"]
+        if d <= 7.0 or sh.get("no_split"):
+            continue
+        parts = max(2, round(d / 4.8))
+        prev_t = sh["t"]
+        for j in range(1, parts):
+            target = sh["t"] + d * j / parts
+            cands = [w for w in words if prev_t + 2.0 < w < end - 2.0]
+            if not cands:
+                break
+            tc = min(cands, key=lambda w: abs(w - target)) - 0.04
+            mv, fc = alt[(j - 1) % len(alt)]
+            out.append({"t": tc, "name": f"{sh['name']}-k{j}", "reuse": sh.get("reuse") or sh["name"], "move": mv, "focus": list(fc),
+                        "cut": True, "sub": True, "path": sh["path"]})
+            prev_t = tc
+    return out
 
 
 def shot_jobs(gal: Gallery, shots: list[dict]):

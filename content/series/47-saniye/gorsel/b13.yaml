@@ -1,0 +1,19 @@
+# Bölüm 13 — Namlu
+shots:
+  - { at: 0, loc: tersane, chars: [kerem], wear: { kerem: "navy-blue jacket" }, move: hook, p: "Over-the-shoulder: a hand holds a pistol aimed at KEREM, who stands calmly in the fog facing the barrel." }
+  - { at: L2, loc: tersane, chars: [murat_tiras], move: push_in, p: "MURAT holds the pistol with both hands, sweating, torn." }
+  - { at: "L2:Rüstem", loc: tersane, chars: [rustem], move: drift, p: "RÜSTEM watches from a step behind, hands clean, turning his prayer beads." }
+  - { at: N2, loc: tersane, chars: [kerem], wear: { kerem: "navy-blue jacket" }, move: push_in, p: "KEREM looks straight at the camera without moving, whispering." }
+  - { at: N3, loc: tersane, chars: [defne, tayfun], move: push_in, p: "DEFNE breaks free for a moment and cries out, TAYFUN's huge hand on her shoulder." }
+  - { at: L5, loc: tersane, chars: [murat_tiras, kerem], wear: { kerem: "navy-blue jacket" }, move: drift, p: "MURAT and KEREM both turn toward the girl at the same moment." }
+  - { at: N4, loc: tersane, chars: [murat_tiras], move: push_in, p: "MURAT takes a deep breath, eyes closing for a second." }
+  - { at: L7, loc: tersane, chars: [rustem], move: push_in, p: "RÜSTEM frowns, suddenly suspicious." }
+  - { at: N5, loc: tersane, move: crash_in, p: "Blinding police floodlights switch on across the foggy shipyard, silhouettes of armed officers behind them." }
+  - { at: L9, loc: tersane, chars: [ayla], move: push_in, p: "AYLA shouts into a megaphone in the floodlights, her badge raised." }
+  - { at: N6, loc: tersane, chars: [tayfun], move: push_in, p: "TAYFUN swings his pistol toward the little girl." }
+  - { at: N7, loc: tersane, chars: [kerem, defne], wear: { kerem: "navy-blue jacket" }, move: crash_in, p: "KEREM throws himself in front of DEFNE, shielding her with his body, a muzzle flash in the fog." }
+  - { at: L11, loc: tersane, chars: [murat_tiras], move: push_in, p: "MURAT fires, his hands perfectly steady for the first time, smoke drifting from the barrel." }
+  - { at: N8, loc: tersane, chars: [kerem, defne], wear: { kerem: "navy-blue jacket, lying on the wet ground clutching his chest" }, move: drift, p: "KEREM lies on the wet ground clutching his chest; DEFNE kneels beside him, holding his face." }
+  - { at: L14, loc: tersane, chars: [defne], move: push_in, p: "Close-up of DEFNE crying, calling him father." }
+  - { at: N9, loc: tersane, move: push_in, p: "A black luxury car spins its wheels in a puddle, headlights flaring through the fog." }
+  - { at: N10, loc: tersane, move: crash_in, p: "Two blinding headlights rush straight toward the camera through the fog." }
