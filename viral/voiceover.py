@@ -190,16 +190,28 @@ def apply_fx(a: np.ndarray, fx: str | None, model: str) -> np.ndarray:
     raise KeyError(f"bilinmeyen ses filtresi: {fx}")
 
 
-def pitch_shift(a: np.ndarray, semitones: float) -> np.ndarray:
-    """Süreyi değiştirmeden perde kaydırma (ffmpeg rubberband; formant da kayar → daha genç tını)."""
+def retime(a: np.ndarray, tempo: float = 1.0, semitones: float = 0.0) -> np.ndarray:
+    """ffmpeg rubberband: tempo (perde korunur) ve/veya perde (süre korunur; formant da kayar → daha genç tını).
+
+    Yeniden seslendirme (kredi) gerektirmeden temponun ince ayarı için."""
+    opts = [f"tempo={tempo:.5f}"] if abs(tempo - 1) > 1e-3 else []
+    if abs(semitones) > 1e-3:
+        opts += [f"pitch={2 ** (semitones / 12):.5f}", "formant=shifted"]
+    if not opts:
+        return a
     r = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "pipe:0",
-                        "-af", f"rubberband=pitch={2 ** (semitones / 12):.5f}:transients=smooth:formant=shifted",
+                        "-af", "rubberband=" + ":".join(opts + ["transients=smooth", "pitchq=quality"]),
                         "-f", "f32le", "-ar", str(SR), "-ac", "1", "pipe:1"], input=a.astype(np.float32).tobytes(), capture_output=True)
     if r.returncode != 0 or not r.stdout:
-        log(f"  perde kaydırma yapılamadı (rubberband yok?): {r.stderr.decode()[:160]}")
+        log(f"  tempo/perde ayarı yapılamadı (rubberband yok?): {r.stderr.decode()[:160]}")
         return a
     y = np.frombuffer(r.stdout, np.float32).astype(np.float64)
-    return y[: len(a)] if len(y) >= len(a) else np.concatenate([y, np.zeros(len(a) - len(y))])
+    n = int(round(len(a) / tempo))
+    return y[:n] if len(y) >= n else np.concatenate([y, np.zeros(n - len(y))])
+
+
+def pitch_shift(a: np.ndarray, semitones: float) -> np.ndarray:
+    return retime(a, 1.0, semitones)
 
 
 # ----------------------------------------------------------------- satır üretimi
@@ -243,11 +255,16 @@ def make_clip(engine: Engine, series: dict, ep: dict, idx: int, attempt: int = 0
         clip[:fade] *= np.linspace(0, 1, fade)
         clip[-fade:] *= np.linspace(1, 0, fade)
     spans = [(max(0.0, x - a0), max(0.0, y - a0)) for x, y in spans]
-    st = float((series["roles"].get(role) or {}).get("pitch") or 0)
-    if st and engine.kind == "elevenlabs":
-        clip = pitch_shift(clip, st)
+    speech_end = e - a0
+    spec = series["roles"].get(role) or {}
+    st = float(spec.get("pitch") or 0) if engine.kind == "elevenlabs" else 0.0
+    tempo = float(ln.get("tempo") or spec.get("tempo") or series.get("tempo") or 1.0) if engine.kind != "none" else 1.0
+    if abs(tempo - 1) > 1e-3 or st:
+        clip = retime(clip, tempo, st)
+        spans = [(x / tempo, y / tempo) for x, y in spans]
+        speech_end /= tempo
     clip = apply_fx(clip, ln.get("fx"), model)
-    return Clip(clip, spans, e - a0, engine.voice_id(role), model, speed, attempt, len(text))
+    return Clip(clip, spans, speech_end, engine.voice_id(role), model, speed, attempt, len(text))
 
 
 def first_sentence_end(ln: dict, clip: Clip) -> float:
@@ -316,7 +333,7 @@ def layout(series: dict, ep: dict, clips: dict[int, Clip]) -> dict:
             else:
                 g = it.get("gap")
                 if g is None:
-                    g = 0.12 if note_gap else (0.28 if it["who"] == prev_who else 0.42)
+                    g = 0.12 if note_gap else (0.24 if it["who"] == prev_who else 0.36)
                 start = t + float(g)
             spans = [(start + a, start + b) for a, b in c.spans]
             ln = {"i": k, "who": it["who"], "role": role_of(series, ep, it["who"]), "text": it["say"], "start": start,

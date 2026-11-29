@@ -10,7 +10,8 @@
 id: 47-saniye
 title: "47 Saniye"
 model: eleven_multilingual_v2
-speed: 0.96            # dramatik okuma (hikâye: saniyede ~5 hece)
+speed: 0.96            # ElevenLabs okuma hızı (dramatik)
+tempo: 1.06            # üretilen sesin perdesi korunarak hızlandırılması (kredisiz ince ayar; bölüm ~70–75 sn)
 loudness: -14          # YouTube Shorts / Reels standardı (LUFS)
 hook:
   first_word_at: 0.10  # kanca cümlesi ilk karede başlar: logo, giriş, sessizlik yok
@@ -60,6 +61,7 @@ roles:
     avoid: [child, kid, cartoon, young, energetic, excited, advert, asmr, funny]
     settings: { stability: 0.58, similarity_boost: 0.82, style: 0.26 }
     speed: 0.92
+    tempo: 1.0           # Rüstem acele etmez
   ayla:
     label: "Ayla Sert (39) — komiser yardımcısı"
     gender: female
