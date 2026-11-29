@@ -1,0 +1,142 @@
+# Boş Masa — Bölüm 3: Seyir Defteri
+id: bos-masa-m03
+format: story
+title: "Seyir Defteri"
+language: tr-TR
+target_duration: 51
+bpm: 72
+series: { id: bos-masa, title: "Boş Masa", episode: 3, total: 6, next_title: "Yalancı Şahit", style: minimal }
+voice: { engine: elevenlabs, name: NNn9dv8zq2kUo7d3JSGG, speaking_rate: 1.0, settings: { stability: 0.38, similarity_boost: 0.8, style: 0.45 } }  # Derya — Türkçe anlatıcı
+theme: { accent: "#FFC94A", accent2: "#9FD8FF", danger: "#FF3B4E" }
+world:
+  boat: "NUR"
+  sea_boat: "NUR"
+  letter: ["Hamdi,", "vaktim az.", "Torununa", "doğruyu söyle."]
+  letter_date: "İzmir, 21 Kasım"
+  letter_sign: "— Kemal"
+  logbook_page: "14 Kasım 1996"
+  logbook_key: 5
+  logbook:
+    - ["22.30", "Poyraz, dokuz kuvvetinde."]
+    - ["23.50", "NUR teknesi limandan çıktı."]
+    - ["01.30", "Tekne kayalıkta. Işık tuttum."]
+    - ["02.10", "Üç kişi kurtarıldı."]
+    - ["02.15", "Ali ve Kemal kayıp."]
+    - ["02.40", "Dümende Ali vardı."]
+cast_ref: series.yaml
+
+scenes:
+  - id: hook
+    say: "Otuz yıllık mektupların sonuncusu benden bahsediyordu. Peki ölü sandığımız adam benden ne istiyor?"
+    set: home
+    time: night
+    lights: dim
+    props: [letter, letters]
+    shot: { type: push, target: letter, from: { yaw: 0.08, pitch: 1.22, dist: 1.9 }, to: { yaw: 0.02, pitch: 1.18, dist: 1.4 } }
+    mood: tension
+    cover: true
+    cover_at: 0.3
+    gfx:
+      - { type: hook, text: "Ölü sandığımız adam *30 yıl mektup yazmış.*", instant: true, at: 0, dur: 3.6 }
+
+  - id: silent
+    say: "Dedem tek kelime etmedi. Ben de o geceyi gören son kişiye gittim."
+    set: coffeehouse
+    time: night
+    lights: dim
+    props: [closed, bm]
+    actors: { hamdi: { pose: confess, spot: counter }, nur: { pose: stand, spot: counterFront } }
+    shot: { type: over, target: hamdi.face, from: { yaw: 0.5, pitch: 0.06, dist: 2.7 }, to: { yaw: 0.42, pitch: 0.04, dist: 2.3 } }
+    mood: tension
+    transition: rise
+
+  - id: fener
+    say: "Kayalık Feneri. Bekçisi Yakup Dede seksen altı yaşında, hâlâ orada yaşıyor."
+    set: lighthouse
+    time: dusk
+    shot: { type: establish, target: lighthouse, from: { yaw: 0.35, pitch: 0.06, dist: 1.3 }, to: { yaw: 0.22, pitch: 0.04, dist: 1.0 } }
+    mood: calm
+    transition: zoom
+    gfx:
+      - { type: chapter, text: "KAYALIK FENERİ", at_word: "Kayalık", dur: 2.8 }
+
+  - id: yakup
+    say: "Rafından tozlu bir defter indirdi: On dört Kasım, {1996|bin dokuz yüz doksan altı}."
+    set: lighthouse
+    time: night
+    props: [logbook]
+    actors: { yakup: { pose: sit, spot: ilyasSit }, nur: { pose: stand, spot: riza } }
+    shot: { type: push, target: yakup.face, from: { yaw: 0.45, pitch: 0.05, dist: 2.3 }, to: { yaw: 0.3, pitch: 0.03, dist: 1.75 } }
+    mood: calm
+    transition: whip
+    cues: [ { type: rustle, at_word: "defter" } ]
+    gfx:
+      - { type: label, text: "Yakup Dede", anchor: "yakup.head", at_word: "Rafından", dur: 2.4 }
+
+  - id: entries
+    say: "O gece saat saat yazmış: Poyraz, dokuz kuvvetinde. Bir buçukta, tekne kayalıkta."
+    set: lighthouse
+    time: night
+    props: [logbook]
+    shot: { type: closeup, target: logbook, from: { yaw: 0.0, pitch: 1.25, dist: 1.5 }, to: { yaw: 0.02, pitch: 1.2, dist: 1.15 } }
+    mood: tension
+    transition: zoom
+
+  - id: three
+    say: "Üç kişi kurtarılmış. Babamla Kemal kayıp."
+    set: lighthouse
+    time: storm
+    filter: flashback
+    shot: { type: push, target: lighthouse, from: { yaw: -0.35, pitch: 0.08, dist: 0.95 }, to: { yaw: -0.25, pitch: 0.06, dist: 0.8 } }
+    mood: tension
+    transition: whip
+    cues: [ { type: splash, at_word: "kurtarılmış" } ]
+
+  - id: finger
+    say: "Sonra parmağıyla son satırı gösterdi."
+    set: lighthouse
+    time: night
+    props: [logbook]
+    actors: { yakup: { pose: point, spot: ilyas } }
+    shot: { type: push, target: yakup, from: { yaw: -0.55, pitch: 0.1, dist: 1.25 }, to: { yaw: -0.42, pitch: 0.08, dist: 1.0 } }
+    mood: tension
+    transition: rise
+
+  - id: key
+    say: "Kurtulanların ilk sözü: Dümende Ali vardı."
+    set: lighthouse
+    time: night
+    props: [logbook]
+    shot: { type: closeup, target: logbook_key, from: { yaw: 0.0, pitch: 1.2, dist: 3.0 }, to: { yaw: 0.0, pitch: 1.18, dist: 2.15 } }
+    mood: reveal
+    transition: zoom
+    cues: [ { type: heartbeat, at_word: "Dümende", dur: 2.4 } ]
+
+  - id: nur
+    say: "Ali benim babamdı."
+    set: lighthouse
+    time: night
+    props: [logbook]
+    actors: { nur: { pose: look, spot: riza } }
+    shot: { type: closeup, target: nur.face, from: { yaw: 0.2, pitch: 0.0, dist: 1.6 }, to: { yaw: 0.1, pitch: 0.0, dist: 1.15 } }
+    mood: reveal
+    transition: whip
+
+  - id: cliff
+    say: "Babamı öldüren bir adam yoktu. O gece dümende, babam vardı. Devamı dördüncü bölümde."
+    set: sea
+    time: storm
+    filter: flashback
+    props: [boat]
+    actors: { ali: { pose: stand, spot: deck } }
+    shot: { type: push, target: ali.face, from: { yaw: 0.35, pitch: 0.05, dist: 2.4 }, to: { yaw: 0.2, pitch: 0.03, dist: 1.6 } }
+    mood: cliff
+    transition: zoom
+    cues: [ { type: flash, at_word: "dümende" } ]
+    gfx:
+      - { type: next, kicker: "Devamı yarın", title: "4. Bölüm: Yalancı Şahit", cta: "Takip et", at_word: "Devamı" }
+
+seo:
+  title: "Fener bekçisinin defterinde tek bir satır 📖 | Boş Masa #3"
+  description: "Otuz yıldır babamı öldürdüğü söylenen adamın masasına çay konuyor. Fenerdeki defter bambaşka bir şey yazıyor. (Kurgu dizi) Sence köy neden yalan söyledi? 👇"
+  hashtags: ["#boşmasa", "#minidizi", "#hikaye", "#gizem", "#karadeniz", "#fener", "#shorts", "#keşfet"]

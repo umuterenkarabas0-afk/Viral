@@ -1,0 +1,143 @@
+# Boş Masa — Bölüm 2: Mektuplar
+id: bos-masa-m02
+format: story
+title: "Mektuplar"
+language: tr-TR
+target_duration: 55
+bpm: 72
+series: { id: bos-masa, title: "Boş Masa", episode: 2, total: 6, next_title: "Seyir Defteri", style: minimal }
+voice: { engine: elevenlabs, name: NNn9dv8zq2kUo7d3JSGG, speaking_rate: 1.0, settings: { stability: 0.38, similarity_boost: 0.8, style: 0.45 } }  # Derya — Türkçe anlatıcı
+theme: { accent: "#FFC94A", accent2: "#9FD8FF", danger: "#FF3B4E" }
+world:
+  boat: "NUR"
+  sea_boat: "NUR"
+  letter: ["Hamdi,", "vaktim az.", "Torununa", "doğruyu söyle."]
+  letter_date: "İzmir, 21 Kasım"
+  letter_sign: "— Kemal"
+cast_ref: series.yaml
+
+scenes:
+  - id: hook
+    say: "Bütün hayatım boyunca babamın katilini ölü sandım. Dedem ise her şeyi biliyormuş. Peki ne biliyordu?"
+    set: coffeehouse
+    time: dusk
+    lights: dim
+    props: [closed, bm]
+    actors: { hamdi: { pose: confess, spot: counter } }
+    shot: { type: push, target: hamdi.face, from: { yaw: 0.25, pitch: 0.05, dist: 2.2 }, to: { yaw: 0.12, pitch: 0.03, dist: 1.45 } }
+    mood: tension
+    cover: true
+    cover_at: 0.3
+    gfx:
+      - { type: hook, text: "Babamın katili *yaşıyormuş.*", instant: true, at: 0, dur: 3.4 }
+
+  - id: rustem
+    say: "O akşam Rüstem Kaptan'ın yanına gittim. O fırtınadan sağ dönen üç kişiden biriydi."
+    set: coffeehouse
+    time: night
+    props: [tea, bm]
+    actors: { rustem: { pose: sittalk, spot: center }, nur: { pose: stand, spot: centerStand } }
+    shot: { type: push, target: rustem.face, from: { yaw: 0.45, pitch: 0.06, dist: 2.5 }, to: { yaw: 0.3, pitch: 0.04, dist: 1.9 } }
+    mood: calm
+    transition: rise
+    gfx:
+      - { type: label, text: "Rüstem Kaptan", anchor: "rustem.head", at_word: "Rüstem", dur: 2.6 }
+
+  - id: helm
+    say: "Anlattı: Poyraz dokuz kuvvetindeydi. Kemal Reis dümendeydi, kayalığı görmedi."
+    set: sea
+    time: storm
+    filter: flashback
+    props: [boat]
+    actors: { kemal_genc: { pose: stand, spot: deck } }
+    shot: { type: push, target: kemal_genc, from: { yaw: -0.55, pitch: 0.14, dist: 1.45 }, to: { yaw: -0.4, pitch: 0.1, dist: 1.1 } }
+    mood: tension
+    transition: zoom
+    cues: [ { type: flash, at_word: "kayalığı" } ]
+    gfx:
+      - { type: stamp, text: "1996", at_word: "Poyraz", dur: 1.8 }
+
+  - id: wreck
+    say: "Tekne kayalara bindi. Babamı ve Kemal'i deniz aldı. Biz üç kişi, fenerin ışığına yüzdük."
+    set: lighthouse
+    time: storm
+    filter: flashback
+    shot: { type: establish, target: lighthouse, from: { yaw: 0.25, pitch: 0.06, dist: 1.25 }, to: { yaw: 0.15, pitch: 0.04, dist: 0.95 } }
+    mood: tension
+    transition: whip
+    cues: [ { type: crash, at_word: "bindi" }, { type: shake, at_word: "bindi", dur: 0.5, amount: 0.7 }, { type: splash, at_word: "deniz" } ]
+
+  - id: home
+    say: "Sonra eve gittim. Dedemin odası kilitli değildi."
+    set: home
+    time: night
+    lights: dim
+    props: [letters]
+    shot: { type: push, target: table, from: { yaw: 0.85, pitch: 0.35, dist: 2.4 }, to: { yaw: 0.6, pitch: 0.3, dist: 1.8 } }
+    mood: tension
+    transition: zoom
+    cues: [ { type: creak, at_word: "odası" } ]
+
+  - id: letters
+    say: "Çekmecesinde bir deste mektup buldum. Hepsi İzmir'den. Hepsi Kemal'den."
+    set: home
+    time: night
+    lights: dim
+    props: [letters]
+    shot: { type: push, target: letters, from: { yaw: 0.25, pitch: 0.75, dist: 1.5 }, to: { yaw: 0.12, pitch: 0.7, dist: 1.1 } }
+    mood: reveal
+    transition: rise
+    cues: [ { type: rustle, at_word: "deste" } ]
+    gfx:
+      - { type: stamp, text: "İZMİR", at_word: "İzmir'den", dur: 1.8 }
+
+  - id: read
+    say: "Otuz yıl boyunca yazmış. Dedem her birini açmış, okumuş, saklamış."
+    set: home
+    time: night
+    lights: dim
+    props: [letters]
+    actors: { nur: { pose: read, spot: rizaStand, holds: letter } }
+    shot: { type: push, target: nur.face, from: { yaw: 0.4, pitch: 0.02, dist: 2.1 }, to: { yaw: 0.28, pitch: 0.0, dist: 1.55 } }
+    mood: calm
+    transition: whip
+    cues: [ { type: rustle, at_word: "açmış" } ]
+
+  - id: last
+    say: "En üstteki mektup bir hafta önce yazılmıştı."
+    set: home
+    time: night
+    lights: dim
+    props: [letter, letters]
+    shot: { type: push, target: letter, from: { yaw: 0.0, pitch: 1.25, dist: 1.95 }, to: { yaw: 0.04, pitch: 1.2, dist: 1.5 } }
+    mood: tension
+    transition: zoom
+    cues: [ { type: rustle, at_word: "mektup" } ]
+
+  - id: text
+    say: "Hamdi, vaktim az. Torununa doğruyu söyle."
+    set: home
+    time: night
+    lights: dim
+    props: [letter, letters]
+    shot: { type: closeup, target: letter, from: { yaw: 0.03, pitch: 1.2, dist: 1.5 }, to: { yaw: 0.0, pitch: 1.18, dist: 1.25 } }
+    mood: reveal
+    cues: [ { type: heartbeat, at_word: "Torununa", dur: 2.2 } ]
+
+  - id: cliff
+    say: "Torunu bendim. Devamı üçüncü bölümde."
+    set: home
+    time: night
+    lights: dim
+    props: [letters]
+    actors: { nur: { pose: look, spot: rizaStand } }
+    shot: { type: closeup, target: nur.face, from: { yaw: 0.12, pitch: 0.0, dist: 1.35 }, to: { yaw: 0.05, pitch: 0.0, dist: 0.9 } }
+    mood: cliff
+    transition: zoom
+    gfx:
+      - { type: next, kicker: "Devamı yarın", title: "3. Bölüm: Seyir Defteri", cta: "Takip et", at_word: "Devamı" }
+
+seo:
+  title: "Babamın katili yaşıyormuş… ve dedem biliyormuş ✉️ | Boş Masa #2"
+  description: "Dedemin çekmecesinde otuz yıllık bir deste mektup buldum. Hepsi babamı öldüren adamdan. (Kurgu dizi) Sence 'doğru' ne? 👇"
+  hashtags: ["#boşmasa", "#minidizi", "#hikaye", "#gizem", "#karadeniz", "#mektup", "#shorts", "#keşfet"]

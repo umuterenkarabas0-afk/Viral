@@ -364,7 +364,9 @@ export class StoryOverlay {
     n.style.opacity = 1;
     const x = clamp(a.x, 90, 990), y = clamp(a.y, 420, 1180);
     const left = x > 540;
-    const lx = left ? x - 230 : x + 230, ly = y - 170;
+    const lw = n._lab.offsetWidth || 380;
+    // etiket ekran dışına taşmasın (sağa/sola açılırken kenarda dur)
+    const lx = left ? Math.max(x - 230, 36 + lw) : Math.min(x + 230, 1044 - lw), ly = y - 170;
     const d = ease.outCubic(clamp(k0 / 0.4));
     const mx = lerp(x, lx, d), my = lerp(y, ly, d);
     n._svg.style.opacity = 1 - outK;

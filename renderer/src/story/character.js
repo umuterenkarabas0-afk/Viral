@@ -234,6 +234,36 @@ export class Character {
         P.hipL = -1.5; P.knL = 1.5; P.hipR = -1.5; P.knR = 1.5;
         P.shL = [-0.6, 0, -0.05]; P.shR = [-0.6, 0, -0.05]; P.elL = -0.75; P.elR = -0.75;
         break;
+      case 'sitlook': case 'sitdrink': case 'sitsad': case 'sittalk': {
+        P.hipsY = -0.44; P.spine = [0.08 + breathe, 0, 0]; P.head = [0.1, 0, 0];
+        P.hipL = -1.5; P.knL = 1.5; P.hipR = -1.5; P.knR = 1.5;
+        P.shL = [-0.6, 0, -0.05]; P.shR = [-0.6, 0, -0.05]; P.elL = -0.75; P.elR = -0.75;
+        if (name === 'sitlook') {
+          const y = (this.lookYaw || 0) * smoothstep(0, 0.9, k);
+          P.head = [0.04, y * 0.65, 0]; P.spine = [0.05 + breathe, y * 0.35, 0]; P.brows = 0.55 * smoothstep(0, 0.9, k); P.eyes = 1 + 0.15 * smoothstep(0, 0.9, k);
+        } else if (name === 'sitdrink') {
+          const lift = smoothstep(0.2, 1.4, k) * (0.85 + 0.15 * Math.sin(ph * 1.1));
+          P.shR = [-0.55 - 0.55 * lift, 0, -0.1 - 0.75 * lift]; P.elR = -0.8 - 1.25 * lift; P.head = [0.12 - 0.2 * lift, 0, 0];
+        } else if (name === 'sitsad') {
+          P.spine = [0.36 + breathe * 0.5, 0, 0]; P.head = [0.55, 0, 0];
+          P.shL = [-0.95, 0, -0.22]; P.shR = [-0.95, 0, -0.22]; P.elL = -1.25; P.elR = -1.25; P.brows = 0.9; P.mouth = 0.05; P.eyes = 0.8;
+        } else {
+          P.shR = [-0.85 + 0.12 * Math.sin(ph * 2.2), 0, 0.1]; P.elR = -1.0 + 0.2 * Math.sin(ph * 3.1);
+          P.mouth = 0.15 + 0.25 * Math.abs(Math.sin(ph * 7)); P.head = [0.02, 0.08 * Math.sin(ph * 0.8), 0];
+        }
+        break;
+      }
+      case 'carry':
+        P.shR = [-0.5, 0, 0.12]; P.elR = -1.1; P.head = [0.1, 0, 0]; P.spine = [0.05 + breathe, 0, 0];
+        break;
+      case 'confess':
+        P.spine = [0.12 + breathe, 0, 0]; P.head = [0.32, 0, 0]; P.shL = [-0.35, 0, -0.35]; P.shR = [-0.35, 0, -0.35]; P.elL = -0.95; P.elR = -0.95;
+        P.brows = 0.9; P.eyes = 0.85; P.mouth = 0.12;
+        break;
+      case 'talk':
+        P.shR = [-0.7 + 0.15 * Math.sin(ph * 2.0), 0, 0.15]; P.elR = -0.9 + 0.2 * Math.sin(ph * 2.9);
+        P.mouth = 0.15 + 0.3 * Math.abs(Math.sin(ph * 6.5)); P.head = [0.0, 0.1 * Math.sin(ph * 0.7), 0]; P.brows = 0.3;
+        break;
       case 'walk': {
         const c = ph * 2 * Math.PI * 0.85;
         P.hipsY = -0.015 + 0.025 * Math.abs(Math.sin(c));

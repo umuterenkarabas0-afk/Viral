@@ -396,10 +396,20 @@ def render_ambience(timeline) -> np.ndarray:
             if tm == "night":
                 x += crickets(L) * 0.4
         elif st == "coffeehouse":
-            x += babble(L, 12, si) * 0.9 + room_tone(L) * 0.6
-            x += stadium(L) * 0.25
-            for k in range(int(L // 1.6)):
-                add_at(x, pan(S.sfx_tick(rng.uniform(3500, 5200), 0.08) * 0.8, rng.uniform(-0.6, 0.6)), rng.uniform(0, L), 0.5)  # çay kaşığı
+            props = s.get("props") or []
+            if "closed" in props or s.get("hush"):
+                # kapalı kahvehane / herkes sustu: oda tonu, duvar saati, dışarıda deniz
+                x += room_tone(L) * 0.7 + clock_ticks(L) * (0.5 if s.get("hush") else 0.8)
+                x += lp(waves(L, 0.35, si), 700) * (0.25 if "closed" in props else 0.12)
+                if "closed" in props and tm in ("dawn", "day"):
+                    for k in range(max(1, int(L // 3.0))):
+                        add_at(x, pan(lp(gull_call(si * 5 + k), 2500), rng.uniform(-0.8, 0.8)), rng.uniform(0, max(0.1, L - 1.2)), 0.18)
+            else:
+                x += babble(L, 12, si) * 0.9 + room_tone(L) * 0.6
+                if "tv_off" not in props:
+                    x += stadium(L) * 0.25
+                for k in range(int(L // 1.6)):
+                    add_at(x, pan(S.sfx_tick(rng.uniform(3500, 5200), 0.08) * 0.8, rng.uniform(-0.6, 0.6)), rng.uniform(0, L), 0.5)  # çay kaşığı
         elif st == "kiosk":
             x += room_tone(L) * 0.8 + babble(L, 3, si) * 0.2 + waves(L, 0.25, si)
         elif st == "home":
@@ -587,6 +597,36 @@ def crash():
     return reverb(soft_clip(wood + thud + splash, 1.4), 0.4, 2.0, 3000)
 
 
+def shatter(seed=0):
+    """Tepsi yere düşer: metal tepsinin çınlaması + kırılan ince belli bardaklar + tok vuruş."""
+    rng = np.random.default_rng(seed)
+    n = _n(2.4); t = _t(n)
+    tray = np.zeros(n)
+    for f, a, d in ((410, 0.5, 3.2), (1130, 0.35, 4.5), (1985, 0.25, 6.5), (2870, 0.18, 8.5), (3990, 0.12, 11.0)):
+        tray += np.sin(2 * np.pi * f * rng.uniform(0.99, 1.01) * t + rng.uniform(0, 6)) * np.exp(-t * d) * a
+    tray *= 1 + 0.35 * np.sin(2 * np.pi * 6.5 * t) * np.exp(-t * 2)
+    glass = hp(white(n), 4500) * np.exp(-t * 28) * 0.5
+    for _ in range(34):
+        t0 = rng.uniform(0.0, 1.0) ** 2 * 0.6
+        f = rng.uniform(2800, 9000)
+        i0 = int(t0 * SR); L = _n(0.09)
+        if i0 + L < n:
+            tt = _t(L)
+            glass[i0:i0 + L] += np.sin(2 * np.pi * f * tt) * np.exp(-tt * 55) * rng.uniform(0.08, 0.3)
+    thud = np.sin(2 * np.pi * np.cumsum(55 + 90 * np.exp(-t * 25)) / SR) * np.exp(-t * 12) * 0.7
+    return reverb(soft_clip(tray * 0.45 + glass + thud, 1.2), 0.3, 1.6)
+
+
+def pour(dur=1.6, seed=0):
+    """Demlikten bardağa çay: dolan bardağın yükselen perdesi."""
+    n = _n(dur); t = _t(n)
+    noise = bp(white(n), 700, 4200)
+    gurgle = 1 + 0.6 * np.sin(2 * np.pi * (9 + 5 * np.sin(2 * np.pi * 1.3 * t)) * t)
+    env = np.minimum(1, t / 0.08) * np.minimum(1, (dur - t) / 0.25)
+    rise = sweep_bp(noise, 900, 2600, 1.4)
+    return reverb(rise * gurgle * env * 0.35, 0.2, 1.2)
+
+
 def fluorescent_hum(dur):
     n = _n(dur); t = _t(n)
     x = np.sin(2 * np.pi * 100 * t) * 0.03 + np.sin(2 * np.pi * 200 * t) * 0.015 + bp(white(n), 3000, 8000) * 0.004
@@ -698,6 +738,17 @@ def render_sfx(timeline) -> np.ndarray:
             add_at(out, S.sfx_impact(1.4, 1.6), t, 0.7)
         elif ty == "splash":
             add_at(out, S.sfx_splash(), t, 0.9)
+        elif ty == "shatter":
+            add_at(out, shatter(int(t * 10)), t, 1.0)
+            add_at(out, S.sfx_impact(1.0, 1.4), t, 0.45)
+        elif ty == "pour":
+            add_at(out, pour(c.get("dur", 1.6), int(t)), t, 0.8)
+        elif ty == "rustle":
+            add_at(out, stereo(paper_rustle(c.get("dur", 0.9), int(t))), t, 0.8)
+        elif ty == "clink":
+            add_at(out, glass_clink(int(t * 10)), t, 0.8)
+        elif ty == "chair":
+            add_at(out, stereo(bp(brown(_n(0.45)), 150, 1400) * np.exp(-_t(_n(0.45)) * 3) * 0.6), t, 0.7)
     return out[: _n(dur)]
 
 

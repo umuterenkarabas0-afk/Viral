@@ -1,0 +1,23 @@
+# Boş Masa — 6 bölümlük mini dizi (kurgu)
+id: bos-masa
+title: "Boş Masa"
+premise: "Karadeniz'de bir liman kahvehanesinde otuz yıldır kimsenin oturmadığı bir masa var. Kahveci Hamdi, her sabah o masaya, oğlunu öldürdüğü söylenen adam için çay koyuyor. Bir sabah o masaya bir yabancı oturuyor."
+episodes:
+  - { n: 1, file: m01.yaml, title: "Boş Masa" }
+  - { n: 2, file: m02.yaml, title: "Mektuplar" }
+  - { n: 3, file: m03.yaml, title: "Seyir Defteri" }
+  - { n: 4, file: m04.yaml, title: "Yalancı Şahit" }
+  - { n: 5, file: m05.yaml, title: "Borç" }
+  - { n: 6, file: m06.yaml, title: "İki Çay" }
+cast:
+  nur:         { name: "Nur", age: 29, female: true, hairStyle: long, skin: "#e6bb9c", hair: "#3a2216", beard: false, mustache: false, cap: null, coat: "#56664a", sweater: "#e8dcc8", pants: "#3a4660", boots: "#2a2a2a", lips: "#b5525a" }
+  hamdi:       { name: "Hamdi", age: 78, skin: "#c99272", hair: "#f2efe8", beard: false, mustache: true, glasses: true, cap: null, coat: null, sweater: "#6b4a2a", pants: "#2b2a28", boots: "#1d1a18" }
+  bora:        { name: "Bora", age: 27, skin: "#d6a482", hair: "#1c1612", beard: true, mustache: false, cap: null, coat: "#1d2d44", sweater: "#c8c2b6", pants: "#2a2d33", boots: "#1a1a1a" }
+  kemal:       { name: "Kemal Reis", age: 63, skin: "#b98563", hair: "#c9c4bc", beard: true, mustache: true, cap: "#2b3a55", coat: "#2d332e", sweater: "#7a3a2a", pants: "#2b2a28" }
+  rustem:      { name: "Rüstem Kaptan", age: 64, skin: "#c48a68", hair: "#9a958e", beard: false, mustache: true, cap: "#1a2a44", coat: "#2f3b4a", sweater: "#4a4a4a", pants: "#2a2d33" }
+  yakup:       { name: "Fenerci Yakup", age: 86, skin: "#d0a07a", hair: "#ffffff", beard: true, mustache: true, glasses: true, cap: null, coat: null, sweater: "#3d5a3a", pants: "#2a2a2a" }
+  # 1996 (geriye dönüşler)
+  ali:         { name: "Ali (1996)", age: 29, skin: "#d2a07c", hair: "#241812", beard: false, mustache: true, cap: null, coat: "#f2b705", sweater: "#24344f", pants: "#2c2f36" }
+  kemal_genc:  { name: "Kemal (1996)", age: 33, skin: "#b98563", hair: "#2a1e16", beard: true, mustache: true, cap: "#2b3a55", coat: "#e0a404", sweater: "#7a3a2a", pants: "#2b2a28" }
+  hamdi_genc:  { name: "Hamdi (1996)", age: 48, skin: "#c99272", hair: "#4a423a", beard: false, mustache: true, glasses: false, cap: null, coat: "#4a3a2a", sweater: "#6b4a2a", pants: "#2b2a28" }
+  rustem_genc: { name: "Rüstem (1996)", age: 34, skin: "#c48a68", hair: "#2a2420", beard: false, mustache: true, cap: "#1a2a44", coat: "#f2b705", sweater: "#4a4a4a", pants: "#2a2d33" }

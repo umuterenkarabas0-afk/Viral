@@ -136,7 +136,7 @@ def build_timeline(script: dict[str, Any], clips: list[VoiceClip], *, bpm: float
                                     "at": round((w["s"] - 0.05) if w else v_start + 2.0, 3)}
         elif seg.kind == "scene":
             for k in ("set", "time", "shot", "actors", "props", "mood", "weather", "cover", "cover_at", "music",
-                      "filter", "lights", "door", "porch", "phone_lit", "transition"):
+                      "filter", "lights", "door", "porch", "phone_lit", "transition", "look", "hush"):
                 if d.get(k) is not None:
                     seg_rec[k] = d[k]
             gfx = []

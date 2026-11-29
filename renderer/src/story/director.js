@@ -5,6 +5,8 @@ import { World } from './world.js';
 import { Character } from './character.js';
 import { SeaSet, HarborSet, LighthouseInSet, KioskSet, CoffeehouseSet, HomeSet, VoidSet } from './sets.js';
 import { DepotSet, ShopSet, FactorySet } from './sets2.js';
+import * as Q3 from './props3.js';
+import { makeTeaGlass } from './props.js';
 import { Post } from '../post.js';
 import { StoryOverlay } from './overlay.js';
 import { clamp, lerp, ease, noise3, smoothstep, hashString, mulberry32 } from '../util.js';
@@ -42,13 +44,17 @@ export class StoryDirector {
 
     // setler
     this.sets = {
-      sea: new SeaSet(this.world), harbor: new HarborSet(this.world, mkExtra, { boatName: this.tl.world?.boat }), lighthouse_in: new LighthouseInSet(),
-      kiosk: new KioskSet(), coffeehouse: new CoffeehouseSet(mkExtra), home: new HomeSet(), void: new VoidSet(),
+      sea: new SeaSet(this.world, { boatName: this.tl.world?.sea_boat }), harbor: new HarborSet(this.world, mkExtra, { boatName: this.tl.world?.boat }), lighthouse_in: new LighthouseInSet(this.tl.world || {}),
+      kiosk: new KioskSet(), coffeehouse: new CoffeehouseSet(mkExtra), home: new HomeSet(this.tl.world || {}), void: new VoidSet(),
       depot: new DepotSet(), shop: new ShopSet(), factory: new FactorySet(),
     };
     // el feneri (depoda Selim ve adamları)
     this.flashlights = [];
     for (const s of Object.values(this.sets)) this.scene.add(s.group);
+    // elde taşınan nesneler (askılı tepsi, çay bardağı, mektup)
+    this.held = { tray: Q3.makeTray(1), tray2: Q3.makeTray(2), tray0: Q3.makeTray(0), tea: makeTeaGlass(),
+      letter: Q3.makeFlatPaper(this.sets.home.letterTex, 0.21, 0.28) };
+    for (const o of Object.values(this.held)) { o.visible = false; this.scene.add(o); }
 
     // ortam haritaları (cam/metal yansımaları için)
     const pm = new THREE.PMREMGenerator(r);
@@ -159,7 +165,9 @@ export class StoryDirector {
       c.group.visible = true; c.pose = a.pose || 'stand';
       c.setLook({ hood: a.hood, phone: !!a.phone, screen: a.screen ?? 0.9 });
       c.holdsWatch = a.holds === 'watch';
+      c.holds = a.holds || null;
       c.walk = a.walk || null;
+      c.offset = a.offset || [0, 0, 0];
       if (a.light === 'flashlight') this._flashlight(c);
       set.actors[id] = c;
     }
@@ -173,6 +181,20 @@ export class StoryDirector {
       sea.coupon.group.rotation.set(back ? Math.PI / 2 : -Math.PI / 2, 0, 0);
     }
     this.seg = seg;
+  }
+
+  _updateHeld() {
+    for (const o of Object.values(this.held)) o.visible = false;
+    for (const c of Object.values(this.set.actors || {})) {
+      const h = c.holds && this.held[c.holds];
+      if (!h) continue;
+      h.visible = true;
+      const q = new THREE.Quaternion(); c.group.getWorldQuaternion(q);
+      const f = V(0, 0, 1).applyQuaternion(q), yaw = Math.atan2(f.x, f.z);
+      if (c.holds === 'tea') { h.position.copy(c.anchor('handR')).add(V(f.x * 0.035, -0.035, f.z * 0.035)); h.rotation.set(0, yaw, 0); }
+      else if (c.holds === 'letter') { h.position.copy(c.anchor('hands')).add(V(0, 0.07, 0)); h.lookAt(c.anchor('face')); h.rotateX(0.25); }
+      else { h.position.copy(c.anchor('handR')).add(V(0, -(h.userData.handleTop || 0.15) - 0.015, 0)); h.rotation.set(0, yaw, 0); }
+    }
   }
 
   _flashlight(c) {
@@ -247,11 +269,12 @@ export class StoryDirector {
     }
     this.world.lightning = light;
     const phoneLit = this._phoneLit(seg, t);
-    set.update(t, this.world, { tv: tvState, lt, phoneLit, lights: seg.lights, door: seg.door, porch: seg.porch });
+    set.update(t, this.world, { tv: tvState, lt, phoneLit, lights: seg.lights, door: seg.door, porch: seg.porch, look: seg.look });
+    this._updateHeld();
     // oyuncuların telefon ekranı bildirim anında parlar
     for (const c of Object.values(set.actors || {})) if (c.phone.visible) c.phoneLight.intensity = 0.5 + 1.2 * phoneLit;
     // yürüyen oyuncular
-    for (const c of Object.values(set.actors || {})) if (c.walk) { const [dx, dz] = c.walk; c.group.position.set(dx * lt, 0, dz * lt); }
+    for (const c of Object.values(set.actors || {})) if (c.walk) { const [dx, dz] = c.walk, o = c.offset || [0, 0, 0]; c.group.position.set(o[0] + dx * lt, o[1], o[2] + dz * lt); }
 
     // kâğıt açılması
     if (set === this.sets.sea) {

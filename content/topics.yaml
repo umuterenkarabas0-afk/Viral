@@ -77,3 +77,33 @@ topics:
   status: pending
 - title: Cinsiyet değiştirebilen 7 balık
   status: pending
+- title: 'Boş Masa · Bölüm 1/6: Boş Masa'
+  status: pending
+  script: content/series/bos-masa/m01.yaml
+  series: bos-masa
+  episode: 1
+- title: 'Boş Masa · Bölüm 2/6: Mektuplar'
+  status: pending
+  script: content/series/bos-masa/m02.yaml
+  series: bos-masa
+  episode: 2
+- title: 'Boş Masa · Bölüm 3/6: Seyir Defteri'
+  status: pending
+  script: content/series/bos-masa/m03.yaml
+  series: bos-masa
+  episode: 3
+- title: 'Boş Masa · Bölüm 4/6: Yalancı Şahit'
+  status: pending
+  script: content/series/bos-masa/m04.yaml
+  series: bos-masa
+  episode: 4
+- title: 'Boş Masa · Bölüm 5/6: Borç'
+  status: pending
+  script: content/series/bos-masa/m05.yaml
+  series: bos-masa
+  episode: 5
+- title: 'Boş Masa · Bölüm 6/6: İki Çay'
+  status: pending
+  script: content/series/bos-masa/m06.yaml
+  series: bos-masa
+  episode: 6

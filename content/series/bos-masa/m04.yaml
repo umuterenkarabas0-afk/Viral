@@ -1,0 +1,117 @@
+# Boş Masa — Bölüm 4: Yalancı Şahit
+id: bos-masa-m04
+format: story
+title: "Yalancı Şahit"
+language: tr-TR
+target_duration: 51
+bpm: 72
+series: { id: bos-masa, title: "Boş Masa", episode: 4, total: 6, next_title: "Borç", style: minimal }
+voice: { engine: elevenlabs, name: NNn9dv8zq2kUo7d3JSGG, speaking_rate: 1.0, settings: { stability: 0.38, similarity_boost: 0.8, style: 0.45 } }  # Derya — Türkçe anlatıcı
+theme: { accent: "#FFC94A", accent2: "#9FD8FF", danger: "#FF3B4E" }
+world: { boat: "NUR", sea_boat: "NUR" }
+cast_ref: series.yaml
+
+scenes:
+  - id: hook
+    say: "Otuz yıl önce üç adam babam için aynı yalanı söyledi. Biri hâlâ her sabah kahvehanemizde. Peki neden?"
+    set: coffeehouse
+    time: day
+    props: [tea, bm, lone_tea]
+    actors: { rustem: { pose: sit, spot: center } }
+    shot: { type: push, target: rustem.face, from: { yaw: 0.5, pitch: 0.06, dist: 3.4 }, to: { yaw: 0.3, pitch: 0.04, dist: 1.8 } }
+    mood: tension
+    cover: true
+    cover_at: 0.3
+    gfx:
+      - { type: hook, text: "Bütün köy *30 yıldır aynı yalanı* anlatıyor.", instant: true, at: 0, dur: 3.6 }
+
+  - id: harbor
+    say: "Rüstem Kaptan'ı akşamüstü limanda buldum. Teknesinin yanında ağ örüyordu."
+    set: harbor
+    time: dusk
+    props: [gulls]
+    actors: { rustem: { pose: kneel, spot: pier2 } }
+    shot: { type: establish, target: rustem, from: { yaw: 0.5, pitch: 0.28, dist: 1.6 }, to: { yaw: 0.4, pitch: 0.22, dist: 1.3 } }
+    mood: calm
+    transition: rise
+
+  - id: photo
+    say: "Defterin fotoğrafını gösterdim. Okudu. Sonra uzun süre denize baktı."
+    set: harbor
+    time: dusk
+    props: [gulls]
+    actors: { rustem: { pose: look, spot: pier }, nur: { pose: phone, spot: pier2, phone: true, screen: 0.7 } }
+    shot: { type: push, target: rustem.face, from: { yaw: 0.35, pitch: 0.04, dist: 2.5 }, to: { yaw: 0.22, pitch: 0.02, dist: 1.85 } }
+    mood: tension
+    transition: whip
+
+  - id: morning
+    say: "Sonra anlattı: Fırtınadan sonraki sabah, bizi kahvehanede topladılar."
+    set: coffeehouse
+    time: dawn
+    filter: flashback
+    props: [tv_off, tea]
+    actors: { rustem_genc: { pose: sitsad, spot: center } }
+    shot: { type: push, target: rustem_genc, from: { yaw: 0.35, pitch: 0.12, dist: 1.6 }, to: { yaw: 0.25, pitch: 0.1, dist: 1.25 } }
+    mood: tension
+    transition: zoom
+    gfx:
+      - { type: stamp, text: "1996", at_word: "Fırtınadan", dur: 1.8 }
+
+  - id: dead
+    say: "Kemal öldü, dediler. Ölünün adına suç yazılsa, kimseye zararı olmaz."
+    set: coffeehouse
+    time: dawn
+    filter: flashback
+    props: [tv_off, tea]
+    actors: { rustem_genc: { pose: sitsad, spot: center } }
+    shot: { type: closeup, target: rustem_genc.face, from: { yaw: 0.2, pitch: -0.3, dist: 1.8 }, to: { yaw: 0.12, pitch: -0.25, dist: 1.35 } }
+    mood: tension
+    transition: whip
+
+  - id: name
+    say: "Ali'nin adı temiz kalır. Doğacak kızı, babasından utanmaz."
+    set: harbor
+    time: dusk
+    actors: { nur: { pose: look, spot: pier2 } }
+    shot: { type: closeup, target: nur.face, from: { yaw: 0.25, pitch: 0.02, dist: 1.6 }, to: { yaw: 0.15, pitch: 0.0, dist: 1.15 } }
+    mood: reveal
+    transition: zoom
+    cues: [ { type: heartbeat, at_word: "Doğacak", dur: 2.4 } ]
+
+  - id: statement
+    say: "Hepimiz ifadede aynı cümleyi söyledik: Dümende Kemal vardı."
+    set: harbor
+    time: dusk
+    actors: { rustem: { pose: confess, spot: pier } }
+    shot: { type: push, target: rustem.face, from: { yaw: -0.3, pitch: 0.06, dist: 2.0 }, to: { yaw: -0.2, pitch: 0.04, dist: 1.5 } }
+    mood: reveal
+    transition: rise
+    gfx:
+      - { type: stamp, text: "YALAN İFADE", tone: danger, at_word: "Dümende", dur: 2.2 }
+
+  - id: ask
+    say: "Peki bu fikir kimindi, diye sordum."
+    set: harbor
+    time: dusk
+    actors: { nur: { pose: stand, spot: pier2 } }
+    shot: { type: push, target: nur.face, from: { yaw: -0.3, pitch: 0.03, dist: 2.0 }, to: { yaw: -0.2, pitch: 0.02, dist: 1.6 } }
+    mood: tension
+    transition: whip
+
+  - id: cliff
+    say: "Rüstem gözlerini kaçırmadı: Deden Hamdi'nin. Devamı beşinci bölümde."
+    set: harbor
+    time: dusk
+    actors: { rustem: { pose: stand, spot: pier } }
+    shot: { type: closeup, target: rustem.face, from: { yaw: 0.08, pitch: 0.0, dist: 1.4 }, to: { yaw: 0.0, pitch: 0.0, dist: 0.95 } }
+    mood: cliff
+    transition: zoom
+    cues: [ { type: heartbeat, at_word: "Deden", dur: 2.0 } ]
+    gfx:
+      - { type: next, kicker: "Devamı yarın", title: "5. Bölüm: Borç", cta: "Takip et", at_word: "Devamı" }
+
+seo:
+  title: "Bütün köy 30 yıldır aynı yalanı anlatıyor 🤫 | Boş Masa #4"
+  description: "Fırtınadan sağ dönen adam sonunda konuştu: o gece hepsi aynı yalanı söylemiş. Peki fikir kimindi? (Kurgu dizi) 👇"
+  hashtags: ["#boşmasa", "#minidizi", "#hikaye", "#gizem", "#karadeniz", "#sır", "#shorts", "#keşfet"]

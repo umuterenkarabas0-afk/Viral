@@ -1,0 +1,137 @@
+# Boş Masa — Bölüm 5: Borç
+id: bos-masa-m05
+format: story
+title: "Borç"
+language: tr-TR
+target_duration: 58
+bpm: 70
+series: { id: bos-masa, title: "Boş Masa", episode: 5, total: 6, next_title: "İki Çay", style: minimal }
+voice: { engine: elevenlabs, name: NNn9dv8zq2kUo7d3JSGG, speaking_rate: 1.0, settings: { stability: 0.38, similarity_boost: 0.8, style: 0.45 } }  # Derya — Türkçe anlatıcı
+theme: { accent: "#FFC94A", accent2: "#9FD8FF", danger: "#FF3B4E" }
+world: { boat: "NUR", sea_boat: "NUR" }
+cast_ref: series.yaml
+
+scenes:
+  - id: hook
+    say: "Suçu ölü bir adama yıkan, benim dedemmiş. Peki dedem neden otuz yıl o adama çay koydu?"
+    set: coffeehouse
+    time: night
+    lights: dim
+    props: [closed, bm]
+    actors: { hamdi: { pose: confess, spot: counter } }
+    shot: { type: push, target: hamdi.face, from: { yaw: -0.22, pitch: 0.05, dist: 2.2 }, to: { yaw: -0.12, pitch: 0.03, dist: 1.4 } }
+    mood: tension
+    cover: true
+    cover_at: 0.3
+    gfx:
+      - { type: hook, text: "Suçu bir ölüye yıkan adam: *dedem.*", instant: true, at: 0, dur: 3.4 }
+
+  - id: sits
+    say: "Gece kahvehane kapanınca, dedem otuz yıldır ilk kez o masaya oturdu."
+    set: coffeehouse
+    time: night
+    lights: dim
+    props: [closed, lone_tea, cold]
+    actors: { hamdi: { pose: sitsad, spot: across } }
+    shot: { type: push, target: empty_table, from: { yaw: 0.8, pitch: 0.25, dist: 1.55 }, to: { yaw: 0.65, pitch: 0.2, dist: 1.2 } }
+    mood: calm
+    transition: rise
+    cues: [ { type: chair, at_word: "oturdu" } ]
+
+  - id: debt
+    say: "O kış borcumuz varmış. Senet ödenmezse, kahvehane elden gidecekmiş."
+    set: coffeehouse
+    time: night
+    lights: dim
+    props: [closed, lone_tea, cold]
+    actors: { hamdi: { pose: sitsad, spot: across } }
+    shot: { type: push, target: hamdi.face, from: { yaw: 0.4, pitch: 0.06, dist: 2.0 }, to: { yaw: 0.28, pitch: 0.04, dist: 1.5 } }
+    mood: tension
+    transition: whip
+    gfx:
+      - { type: stamp, text: "SENET", tone: danger, at_word: "Senet", dur: 1.8 }
+
+  - id: storm
+    say: "Poyraz geliyordu. Kemal, çıkmayalım, dedi. Dedem dinlemedi."
+    set: harbor
+    time: storm
+    filter: flashback
+    props: [boat]
+    actors: { hamdi_genc: { pose: point, spot: pier }, kemal_genc: { pose: stand, spot: pier2 }, ali: { pose: stand, spot: boatside } }
+    shot: { type: push, target: hamdi_genc, from: { yaw: 0.75, pitch: 0.12, dist: 1.45 }, to: { yaw: 0.6, pitch: 0.1, dist: 1.15 } }
+    mood: tension
+    transition: zoom
+    cues: [ { type: flash, at_word: "dinlemedi" } ]
+    gfx:
+      - { type: stamp, text: "1996", at_word: "Poyraz", dur: 1.6 }
+
+  - id: boat
+    say: "Tekneyi babama verdi. Teknenin adı Nur'du. Ben doğmadan, adımı ona vermişler."
+    set: harbor
+    time: storm
+    filter: flashback
+    props: [boat]
+    shot: { type: push, target: boat, from: { yaw: 0.3, pitch: 0.14, dist: 0.6 }, to: { yaw: 0.22, pitch: 0.1, dist: 0.48 } }
+    mood: reveal
+    transition: whip
+    cues: [ { type: heartbeat, at_word: "Nur'du", dur: 2.4 } ]
+    gfx:
+      - { type: stamp, text: "NUR", at_word: "Nur'du", dur: 2.6 }
+
+  - id: letter
+    say: "Babam o gece dönmedi. Kemal ise aylar sonra İzmir'den yazdı: Yaşıyorum. Ama dönmeyeceğim."
+    set: home
+    time: night
+    lights: dim
+    props: [letters]
+    shot: { type: push, target: letters, from: { yaw: -0.2, pitch: 0.7, dist: 1.6 }, to: { yaw: -0.1, pitch: 0.65, dist: 1.15 } }
+    mood: reveal
+    transition: zoom
+    cues: [ { type: rustle, at_word: "İzmir'den" } ]
+    gfx:
+      - { type: quote, text: "Yaşıyorum.", at_word: "Yaşıyorum", dur: 2.4 }
+
+  - id: why
+    say: "Dönseydi, gerçek ortaya çıkacaktı. Kemal bunu bize yapmadı. Otuz yıl, ölü kalmayı seçti."
+    set: coffeehouse
+    time: night
+    lights: dim
+    props: [closed, lone_tea, cold]
+    actors: { hamdi: { pose: sitsad, spot: across } }
+    shot: { type: push, target: hamdi.face, from: { yaw: -0.35, pitch: 0.08, dist: 1.8 }, to: { yaw: -0.25, pitch: 0.06, dist: 1.35 } }
+    mood: reveal
+    transition: rise
+
+  - id: sorry
+    say: "Dedem başını kaldırdı: Her sabah o çay, bir özürdü."
+    set: coffeehouse
+    time: night
+    lights: dim
+    props: [closed, lone_tea, cold]
+    actors: { hamdi: { pose: sit, spot: across } }
+    shot: { type: closeup, target: hamdi.face, from: { yaw: 0.12, pitch: 0.02, dist: 1.5 }, to: { yaw: 0.06, pitch: 0.0, dist: 1.15 } }
+    mood: reveal
+    transition: whip
+    gfx:
+      - { type: quote, text: "Bir özürdü.", at_word: "özürdü", dur: 2.4 }
+
+  - id: cliff
+    say: "O an telefonum titredi. Bora'dan tek bir mesaj: Babam iskelede. Devamı son bölümde."
+    set: coffeehouse
+    time: night
+    lights: dim
+    phone_lit: 0.5
+    props: [closed, lone_tea, cold]
+    actors: { nur: { pose: phone, spot: nearEmpty, phone: true } }
+    shot: { type: closeup, target: nur.face, from: { yaw: 0.15, pitch: 0.0, dist: 1.6 }, to: { yaw: 0.08, pitch: 0.0, dist: 1.1 } }
+    mood: cliff
+    transition: zoom
+    cues: [ { type: vibrate, at_word: "titredi" } ]
+    gfx:
+      - { type: notify, from: "Bora", text: "Babam iskelede.", when: "23:48", at_word: "Bora'dan" }
+      - { type: next, kicker: "Devamı yarın", title: "Son Bölüm: İki Çay", cta: "Takip et", at_word: "Devamı" }
+
+seo:
+  title: "Dedemin otuz yıllık özrü ☕ | Boş Masa #5"
+  description: "Kahvehane kapanınca dedem ilk kez o masaya oturdu ve her şeyi anlattı. (Kurgu dizi) Sence Kemal neden hiç dönmedi? 👇"
+  hashtags: ["#boşmasa", "#minidizi", "#hikaye", "#gizem", "#karadeniz", "#itiraf", "#shorts", "#keşfet"]

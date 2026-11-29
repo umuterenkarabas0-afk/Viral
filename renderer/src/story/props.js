@@ -69,7 +69,7 @@ export function makeBoat({ name = 'RIZA REİS', hullTop = '#f4f1ea', stripe = '#
     const u = 0.78;
     nm.position.set(half(u) * s + 0.02 * s, sheer(u) - 0.3, (u - 0.5) * L - 0.1);
     nm.rotation.y = s > 0 ? Math.PI / 2 + 0.2 : -Math.PI / 2 - 0.2;
-    g.add(nm);
+    g.add(nm); (g.userData.names = g.userData.names || []).push(nm);
   }
   // kaptan köşkü
   const cab = new THREE.Group();

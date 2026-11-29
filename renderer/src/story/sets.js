@@ -5,6 +5,7 @@ import { clamp, lerp, smoothstep, noise3, mulberry32, ease } from '../util.js';
 import * as P from './props.js';
 import * as TX from './textures.js';
 import * as Q from './props2.js';
+import * as Q3 from './props3.js';
 
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 // Düz bir kâğıdın (yerel +Y = yazının üstü) dünya uzayındaki "yukarı" yönü
@@ -33,10 +34,10 @@ class BaseSet {
 
 // ------------------------------------------------------------------ DENİZ / GÜVERTE
 export class SeaSet extends BaseSet {
-  constructor(world) {
+  constructor(world, opts = {}) {
     super('sea', V(0, 0, 0));
     this.world = world;
-    const boat = (this.boat = P.makeBoat());
+    const boat = (this.boat = P.makeBoat(opts.boatName ? { name: opts.boatName } : undefined));
     this.group.add(boat);
     this.props.boat = boat; boat.userData.always = true;
     const ud = boat.userData;
@@ -221,6 +222,7 @@ export class HarborSet extends BaseSet {
       boat: { pos: () => boat.localToWorld(V(0, 1, 0)), frame: 13, yaw0: Math.PI / 2 },
       lighthouse: { pos: () => self.lh.localToWorld(V(0, 9, 0)), frame: 48, yaw0: Math.PI },
       holes: { pos: () => holes.localToWorld(V(0, 0.15, 0.35)), frame: 1.6, yaw0: -Math.PI / 2 },
+      boatname: { pos: () => boat.userData.names[1].localToWorld(V(0, 0, 0)), frame: 3.2, yaw0: -Math.PI / 2 - 0.15 },
       brokenphone: { pos: () => bph.localToWorld(V(0, 0, 0)), frame: 0.42, yaw0: 0.3 },
       crowd: { pos: () => self.group.localToWorld(V(-0.2, 2.6, -8)), frame: 4.2, yaw0: -Math.PI / 2 },
       suspect: { pos: () => (self.suspect ? self.suspect.anchor('chest') : self.group.localToWorld(V(0, 2.4, -11))), frame: 1.6, yaw0: -Math.PI / 2 + 0.4 },
@@ -262,7 +264,7 @@ function animateConfetti(im, t, c, spread = 2) {
 
 // ------------------------------------------------------------------ FENER ADASI (dış: denizdeki fener, iç: oda)
 export class LighthouseInSet extends BaseSet {
-  constructor() {
+  constructor(wo = {}) {
     super('lighthouse_in', V(5000, 0, 0), { exterior: false });
     const stone = TX.canvasTex(512, 512, (g, w, h) => {
       const r = mulberry32(2); g.fillStyle = '#6d665c'; g.fillRect(0, 0, w, h);
@@ -286,8 +288,18 @@ export class LighthouseInSet extends BaseSet {
     const stool = P.makeChair('#4a3020'); stool.position.set(-0.5, 0, -2.05); stool.rotation.y = 0.3; this.group.add(stool);
     this.spots.riza = spot(0.3, 0, 0.9, Math.PI + 0.15);
     const door = P.makeDoor(); door.position.set(0, 0, 2.5); door.rotation.y = Math.PI; this.group.add(door); door.userData.leaf.rotation.y = 1.1;
+    // Boş Masa: fenerin seyir defteri
+    const rows = wo.logbook || [['22.30', 'Poyraz, dokuz kuvvetinde.'], ['01.40', 'Tekne kayalıkta.'], ['02.40', 'Dümende Ali vardı.']];
+    const key = wo.logbook_key ?? rows.length - 1;
+    const ledger = Q3.makeLedger(Q3.logbookTexture(rows, { page: wo.logbook_page || '14 Kasım 1996', key })); ledger.position.set(-0.2, 0.81, -0.72); this.group.add(ledger); this.props.logbook = ledger;
+    const sheet = ledger.userData.sheet;
+    const keyY = 0.5 - (175 + (key % 6) * 164 - 18) / 1100, keyX = (key < 6 ? 0.29 : 0.79) - 0.5;
+    this.spots.reader = spot(-0.2, 0, -0.05, Math.PI);
     const self = this;
     this.anchors = {
+      logbook: { pos: () => sheet.localToWorld(V(-0.145, 0, 0)), frame: 0.5, yaw0: 0, paperUp: () => paperUp(sheet) },
+      ledger: { pos: () => sheet.localToWorld(V(0, 0, 0)), frame: 1.0, yaw0: 0, paperUp: () => paperUp(sheet) },
+      logbook_key: { pos: () => sheet.localToWorld(V(keyX * 0.58, keyY * 0.4, 0)), frame: 0.2, yaw0: 0, paperUp: () => paperUp(sheet) },
       door: { pos: () => self.group.localToWorld(V(0, 1.0, -1.0)), frame: 2.4, yaw0: 0 },
       table: { pos: () => self.group.localToWorld(V(0, 0.9, -1.0)), frame: 1.8, yaw0: 0 },
       ilyas: { pos: () => self._a('ilyas', 'chest', V(0, 1.4, -1.9)), frame: 2.4, yaw0: null },
@@ -357,10 +369,12 @@ export class CoffeehouseSet extends BaseSet {
     }
     const tg = new THREE.Group(); glasses.forEach((g) => tg.add(g)); this.group.add(tg); this.props.tea = tg; this.props.tables = new THREE.Object3D();
     // asılı lambalar
+    this.bulbs = [];
     for (const [x, z] of [[-2, 0], [2, 0], [0, 1.8]]) {
       const cord = new THREE.Mesh(new THREE.CylinderGeometry(0.006, 0.006, 0.6, 4), P.M('#111', 0.5)); cord.position.set(x, 2.8, z); this.group.add(cord);
       const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.07, 12, 8), P.M('#fff', 0.2, 0, { emissive: new THREE.Color('#ffc070'), emissiveIntensity: 4 })); bulb.position.set(x, 2.45, z); this.group.add(bulb);
       const pl = new THREE.PointLight('#ffb760', 1.4, 7, 1.5); pl.position.set(x, 2.4, z); this.group.add(pl);
+      this.bulbs.push({ bulb, pl });
     }
     // çerçeveler
     for (let k = 0; k < 3; k++) { const f = new THREE.Mesh(new THREE.PlaneGeometry(0.6, 0.45), P.M(['#2a4a6a', '#6a2a2a', '#2a5a3a'][k], 0.6)); f.position.set(-3.98, 1.9, -1.5 + k * 1.4); f.rotation.y = Math.PI / 2; this.group.add(f); }
@@ -375,35 +389,133 @@ export class CoffeehouseSet extends BaseSet {
     ex.forEach((e, i) => {
       const ch = makeExtra(e.c, 20 + i);
       ch.group.position.set(e.p[0], 0, e.p[1]); ch.group.rotation.y = e.ry; this.group.add(ch.group);
-      const chair = P.makeChair(); chair.position.set(e.p[0], 0, e.p[1] + 0.05); chair.rotation.y = e.ry + Math.PI; this.group.add(chair);
+      const chair = P.makeChair(); chair.position.set(e.p[0], 0, e.p[1] + 0.05); chair.rotation.y = e.ry; this.group.add(chair);
       this.extras.push(ch);
     });
-    const ch = P.makeChair(); ch.position.set(0, 0, 1.4); ch.rotation.y = 0; this.group.add(ch);
+    const ch = P.makeChair(); ch.position.set(0, 0, 1.4); ch.rotation.y = Math.PI; this.group.add(ch);
     this.confetti = P.makeConfetti(); this.group.add(this.confetti); this.props.confetti = this.confetti;
     const spot = (x, y, z, ry) => { const o = new THREE.Object3D(); o.position.set(x, y, z); o.rotation.y = ry; this.group.add(o); return o; };
     this.spots.riza = spot(0, 0, 1.38, Math.PI);
     this.spots.rizaStand = spot(0.9, 0, 2.1, Math.PI + 0.25);
+
+    // ---- Boş Masa: pencere kenarındaki masa, ocak başı tezgâh, giriş kapısı
+    const EX = 3.1, EZ = -2.05;
+    const win = (this.window = Q3.makeWindow(1.3, 1.1)); win.position.set(3.96, 1.55, EZ); win.rotation.y = -Math.PI / 2; this.group.add(win);
+    const winLight = (this.winLight = new THREE.PointLight('#ffd2a0', 0, 6, 1.4)); winLight.position.set(3.4, 1.7, EZ); this.group.add(winLight);
+    const etable = P.makeTable(0.42); etable.position.set(EX, 0, EZ); this.group.add(etable);
+    const chE = P.makeChair(); chE.position.set(EX + 0.52, 0, EZ); chE.rotation.y = -Math.PI / 2; this.group.add(chE);
+    const chA = P.makeChair(); chA.position.set(EX - 0.52, 0, EZ); chA.rotation.y = Math.PI / 2; this.group.add(chA);
+    const lone = P.makeTeaGlass(); lone.position.set(EX + 0.12, 0.77, EZ); this.group.add(lone); this.props.lone_tea = lone;
+    const two = new THREE.Group(); for (const dx of [-0.13, 0.13]) { const gl = P.makeTeaGlass(); gl.position.set(EX + dx, 0.77, EZ + 0.02); two.add(gl); } this.group.add(two); this.props.two_teas = two;
+    const st1 = (this.steam1 = Q3.makeSteam(6, 3)); st1.position.copy(lone.position); this.group.add(st1);
+    const st2 = (this.steam2 = Q3.makeSteam(9, 5)); st2.position.set(EX, 0.77, EZ + 0.02); this.group.add(st2);
+    const dropped = Q3.makeDroppedTray(); dropped.position.set(2.15, 0, -0.55); this.group.add(dropped); this.props.tray_floor = dropped;
+    const counter = (this.counter = Q3.makeCounter(TX.woodTexture('#5a3a22', 33, [1, 2]))); counter.position.set(-2.95, 0, -1.9); this.group.add(counter);
+    const door = (this.door = P.makeDoor()); door.position.set(1.2, 0, 2.94); door.rotation.y = Math.PI; this.group.add(door);
+    const doorLight = (this.doorLight = new THREE.PointLight('#cfe3ff', 0, 5, 1.5)); doorLight.position.set(1.2, 1.6, 2.4); this.group.add(doorLight);
+    this.spots.empty = spot(EX + 0.5, 0, EZ, -Math.PI / 2);         // Kemal'in sandalyesi: sırtı pencereye, yüzü odaya
+    this.spots.across = spot(EX - 0.5, 0, EZ, Math.PI / 2);          // karşısı: sırtı odaya
+    this.spots.hamdiStand = spot(2.4, 0, -0.85, Math.atan2(EX - 2.4, EZ + 0.85));
+    this.spots.nearEmpty = spot(2.55, 0, -2.35, Math.atan2(EX - 2.55, EZ + 2.35));
+    this.spots.counter = spot(-3.55, 0, -1.9, Math.PI / 2);
+    this.spots.counterFront = spot(-2.15, 0, -1.6, -Math.PI / 2 - 0.25);
+    this.spots.doorIn = spot(1.2, 0, 2.35, Math.PI);
+    this.spots.center = this.spots.riza;
+    this.spots.centerStand = this.spots.rizaStand;
+    this.spots.roomMid = spot(0.9, 0, -0.2, Math.atan2(EX - 0.9, EZ + 0.2));
+    this.spots.speech = spot(2.05, 0, -1.0, Math.atan2(-0.6 - 2.05, 1.0 + 1.0));   // masanın önünde, yüzü odaya
     const self = this;
+    const cay = counter.userData.caydanlik;
     this.anchors = {
       tv: { pos: () => tv.localToWorld(V(0, 0, 0)), frame: 1.6, yaw0: 0 },
       riza: { pos: () => self._a('riza', 'chest', V(0, 1.1, 1.4)), frame: 2.2, yaw0: null },
       face: { pos: () => self._a('riza', 'face', V(0, 1.3, 1.4)), frame: 0.6, yaw0: null },
       room: { pos: () => self.group.localToWorld(V(0, 1.4, 0)), frame: 6, yaw0: Math.PI },
+      empty_table: { pos: () => self.group.localToWorld(V(EX, 0.95, EZ)), frame: 1.5, yaw0: -Math.PI / 2 },
+      lone_tea: { pos: () => lone.localToWorld(V(0, 0.06, 0)), frame: 0.32, yaw0: -Math.PI / 2 },
+      two_teas: { pos: () => self.group.localToWorld(V(EX, 0.83, EZ + 0.02)), frame: 0.45, yaw0: -Math.PI / 2 },
+      window: { pos: () => self.group.localToWorld(V(3.9, 1.55, EZ)), frame: 2.2, yaw0: -Math.PI / 2 },
+      counter: { pos: () => cay.localToWorld(V(0, 0.2, 0)), frame: 0.9, yaw0: Math.PI / 2 },
+      caydanlik: { pos: () => cay.localToWorld(V(0, 0.18, 0)), frame: 0.42, yaw0: Math.PI / 2 + 0.3 },
+      door: { pos: () => self.group.localToWorld(V(1.2, 1.25, 2.9)), frame: 2.6, yaw0: Math.PI },
+      floor_tray: { pos: () => dropped.localToWorld(V(0, 0.08, 0)), frame: 0.9, yaw0: -Math.PI / 2 - 0.4 },
+      corner: { pos: () => self.group.localToWorld(V(2.0, 1.2, -1.2)), frame: 4.6, yaw0: -0.6 },
+      hall: { pos: () => self.group.localToWorld(V(-0.4, 1.3, 0.2)), frame: 5.6, yaw0: 0.35 },
+      // Hamdi'nin gözünden oda: müdavimlerin yüzleri kameraya döner
+      pov_hamdi: { pos: () => self.group.localToWorld(V(-0.4, 1.05, 1.0)), frame: 3.7, yaw0: Math.atan2(3.05, -2.06) },
+      // kapıdan pencereye: boş masa odanın en dibinde
+      door_view: { pos: () => self.group.localToWorld(V(EX - 0.3, 1.0, EZ + 0.2)), frame: 5.4, yaw0: Math.atan2(1.2 - EX, 2.6 - EZ) },
     };
+    this.look = null;
   }
   _a(who, part, fb) { const a = this.actors && this.actors[who]; return a ? a.anchor(part) : this.group.localToWorld(fb.clone()); }
+  setLights(mode) {
+    const k = mode === 'off' ? 0 : mode === 'dim' ? 0.25 : 1;
+    for (const { bulb, pl } of this.bulbs) { pl.intensity = 1.4 * k; bulb.material.emissiveIntensity = 4 * Math.max(0.08, k); }
+  }
   update(t, world, scene) {
-    this.extras.forEach((e, i) => e.update(t, i % 2 ? 'sit' : 'sit'));
+    const closed = this.has('closed');
+    const lt = scene?.lt || 0;
+    // bakış hedefi (müdavimler başını çevirir): sahnedeki 'look' oyuncusu ya da boş masa
+    const turn = this.has('turn');
+    let tgt = null;
+    if (turn) {
+      const a = this.actors || {};
+      if (Array.isArray(scene?.look)) tgt = this.group.localToWorld(V(...scene.look));
+      else {
+        const who = scene?.look && a[scene.look] ? a[scene.look] : a.hamdi || a.kemal || a.bora || null;
+        tgt = who ? who.anchor('head') : this.group.localToWorld(V(3.1, 1.2, -2.05));
+      }
+    }
+    const bm = this.has('bm');  // Boş Masa düzeni: boş masanın yanındaki müşteri yok
+    this.extras.forEach((e, i) => {
+      e.group.visible = !closed && !(bm && i === 1);
+      if (!turn) { e.lookYaw = 0; e.update(t, 'sit'); return; }
+      const p = e.group.getWorldPosition(V(0, 0, 0)), q = new THREE.Quaternion(); e.group.getWorldQuaternion(q);
+      const f = V(0, 0, 1).applyQuaternion(q);
+      let d = Math.atan2(tgt.x - p.x, tgt.z - p.z) - Math.atan2(f.x, f.z);
+      d = Math.atan2(Math.sin(d), Math.cos(d));
+      e.lookYaw = clamp(d, -1.5, 1.5);
+      e.update(t, 'sitlook', Math.max(0, lt - 0.15 - i * 0.18));
+    });
+    // oyuncular da (sitlook pozunda) aynı hedefe bakar
+    if (tgt) for (const c of Object.values(this.actors || {})) {
+      if (c.pose !== 'sitlook') continue;
+      const p = c.group.getWorldPosition(V(0, 0, 0)), q = new THREE.Quaternion(); c.group.getWorldQuaternion(q);
+      const f = V(0, 0, 1).applyQuaternion(q);
+      let d = Math.atan2(tgt.x - p.x, tgt.z - p.z) - Math.atan2(f.x, f.z);
+      d = Math.atan2(Math.sin(d), Math.cos(d));
+      c.lookYaw = clamp(d, -1.5, 1.5); c.update(t, 'sitlook', lt);
+    }
     const tvd = scene?.tv || {};
-    P; TX.drawTV(this.tv.userData.tex, { ...tvd, t });
-    this.tv.userData.glow.intensity = 1.2 + 0.3 * Math.sin(t * 7) + (tvd.goal || 0) * 2;
+    const tvOff = closed || this.has('tv_off');
+    if (!tvOff) TX.drawTV(this.tv.userData.tex, { ...tvd, t });
+    this.tv.children[1].visible = !tvOff;
+    this.tv.userData.glow.intensity = tvOff ? 0 : 1.2 + 0.3 * Math.sin(t * 7) + (tvd.goal || 0) * 2;
     animateConfetti(this.confetti, t, this.group.worldToLocal(this._a('riza', 'top', V(0, 2.3, 1.2))), 1.6);
+    // pencere: günün saati
+    const tn = world.timeName;
+    const wc = { dawn: '#ffc890', day: '#d8ecff', dusk: '#ff9a6a', night: '#0d1830', storm: '#2a3a52' }[tn] || '#d8ecff';
+    this.window.userData.glassM.color.set(wc);
+    this.winLight.color.set(tn === 'night' ? '#6f86c0' : tn === 'dawn' ? '#ffcf9a' : '#e8f0ff');
+    this.winLight.intensity = tn === 'night' ? 0.4 : tn === 'storm' ? 0.6 : 2.2;
+    const day = tn === 'day' || tn === 'dawn';
+    this.door.userData.hole.material.color.set(day ? '#dfeaf2' : '#060b16');
+    this.door.userData.leaf.rotation.y = -1.2 * (this.has('door_open') ? 1 : 0);
+    this.doorLight.intensity = this.has('door_open') && day ? 1.6 : 0;
+    // buhar + ocak alevi
+    this.steam1.visible = this.has('lone_tea') && !this.has('cold');
+    this.steam2.visible = this.has('two_teas');
+    Q3.animateSteam(this.steam1, t, 1);
+    Q3.animateSteam(this.steam2, t, 1.2);
+    const fl = this.counter.userData.caydanlik.userData.flame;
+    fl.material.opacity = 0.7 + 0.25 * Math.sin(t * 23) * Math.sin(t * 7.3);
   }
 }
 
 // ------------------------------------------------------------------ EV (gece)
 export class HomeSet extends BaseSet {
-  constructor() {
+  constructor(wo = {}) {
     super('home', V(4000, 0, 0), { exterior: false });
     const plaster = TX.canvasTex(256, 256, (g, w, h) => { const r = mulberry32(7); g.fillStyle = '#cdbf9f'; g.fillRect(0, 0, w, h); for (let i = 0; i < 3000; i++) { g.fillStyle = `rgba(90,70,40,${r() * 0.06})`; g.fillRect(r() * w, r() * h, 3, 3); } }, { repeat: [3, 2] });
     const room = P.makeRoom(4.6, 4.4, 2.7, { wall: '#ffffff', wallTex: plaster }); this.group.add(room);
@@ -448,8 +560,15 @@ export class HomeSet extends BaseSet {
     this.spots.porch = spot(0.95, 0, 3.25, Math.PI);
     this.spots.porchLeave = spot(0.6, 0, 3.6, 0.15);
     this.spots.doorOpen = spot(0.9, 0, 1.95, Math.PI);
+    // Boş Masa: otuz yıllık mektup destesi + son mektup
+    const pile = Q3.makeEnvelopePile(18, 5); pile.position.set(-0.32, 0.782, -0.62); pile.rotation.y = -0.3; this.group.add(pile); this.props.letters = pile;
+    const letterTex = Q3.letterTexture(wo.letter || ['Hamdi,', 'vaktim az.', 'Torununa', 'doğruyu söyle.'], { date: wo.letter_date || 'İzmir, Kasım', sign: wo.letter_sign || '— Kemal' });
+    const letter = Q3.makeFlatPaper(letterTex, 0.21, 0.28); letter.rotation.x = -Math.PI / 2; letter.rotation.z = 0.12; letter.position.set(-0.1, 0.789, -0.36); this.group.add(letter); this.props.letter = letter;
+    this.letterTex = letterTex;
     const self = this;
     this.anchors = {
+      letter: { pos: () => letter.localToWorld(V(0, 0, 0)), frame: 0.5, yaw0: 0, paperUp: () => paperUp(letter) },
+      letters: { pos: () => pile.localToWorld(V(0, 0.04, 0)), frame: 0.6, yaw0: -0.2 },
       table: { pos: () => self.group.localToWorld(V(0, 0.85, -0.5)), frame: 1.6, yaw0: 0 },
       door: { pos: () => self.group.localToWorld(V(0.9, 1.3, 2.2)), frame: 2.4, yaw0: Math.PI },
       riza: { pos: () => self._a('riza', 'chest', V(0, 1.1, 0.1)), frame: 2.2, yaw0: null },

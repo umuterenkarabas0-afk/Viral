@@ -1,0 +1,173 @@
+# Boş Masa — Bölüm 1: Boş Masa
+id: bos-masa-m01
+format: story
+title: "Boş Masa"
+language: tr-TR
+target_duration: 60
+bpm: 72
+series: { id: bos-masa, title: "Boş Masa", episode: 1, total: 6, next_title: "Mektuplar", style: minimal }
+voice: { engine: elevenlabs, name: NNn9dv8zq2kUo7d3JSGG, speaking_rate: 1.0, settings: { stability: 0.38, similarity_boost: 0.8, style: 0.45 } }  # Derya — Türkçe anlatıcı
+theme: { accent: "#FFC94A", accent2: "#9FD8FF", danger: "#FF3B4E" }
+world: { boat: "NUR", sea_boat: "NUR" }
+cast_ref: series.yaml
+
+scenes:
+  - id: hook
+    say: "Ben doğmadan babam öldü. Dedem, onu öldüren adamın çayını otuz yıldır her sabah demliyor. Neden?"
+    set: coffeehouse
+    time: dawn
+    lights: dim
+    props: [closed, lone_tea]
+    shot: { type: push, target: empty_table, from: { yaw: 0.5, pitch: 0.32, dist: 1.7 }, to: { yaw: 0.3, pitch: 0.22, dist: 1.05 } }
+    mood: tension
+    cover: true
+    cover_at: 0.3
+    gfx:
+      - { type: hook, text: "Dedem, babamın katiline *30 yıldır çay demliyor.*", instant: true, at: 0, dur: 3.6 }
+
+  - id: dawn
+    say: "Karadeniz, sabahın altısı. Dedem kahvehaneyi açmadan önce, pencere kenarındaki o masaya bir çay bırakır."
+    set: coffeehouse
+    time: dawn
+    lights: dim
+    props: [closed, lone_tea]
+    actors: { hamdi: { pose: carry, spot: hamdiStand, holds: tray0 } }
+    shot: { type: push, target: hamdi, from: { yaw: 2.55, pitch: 0.2, dist: 1.25 }, to: { yaw: 2.75, pitch: 0.16, dist: 1.0 } }
+    mood: calm
+    transition: rise
+    cues: [ { type: clink, at_word: "bırakır" } ]
+    gfx:
+      - { type: chapter, text: "KARADENİZ · 06.00", at_word: "Karadeniz", dur: 3.0 }
+
+  - id: chair
+    say: "Köyde herkes bilir: o masa Kemal Reis'indi."
+    set: coffeehouse
+    time: dawn
+    lights: dim
+    props: [closed, lone_tea]
+    shot: { type: push, target: empty_table, from: { yaw: -0.25, pitch: 0.16, dist: 1.0 }, to: { yaw: -0.1, pitch: 0.12, dist: 0.75 } }
+    mood: tension
+    transition: whip
+
+  - id: storm
+    say: "Otuz yıl önce fırtınada dümendeydi. Tekne battı, babam boğuldu. Kemal'in cesedi hiç bulunmadı."
+    set: sea
+    time: storm
+    filter: flashback
+    props: [boat, lighthouse_far]
+    actors: { kemal_genc: { pose: stand, spot: deck } }
+    shot: { type: establish, target: boat, from: { yaw: -0.6, pitch: 0.18, dist: 1.5 }, to: { yaw: -0.3, pitch: 0.1, dist: 1.0 } }
+    mood: tension
+    transition: zoom
+    cues: [ { type: flash, at_word: "dümendeydi" }, { type: crash, at_word: "battı" } ]
+    gfx:
+      - { type: stamp, text: "1996", at_word: "Otuz", dur: 2.2 }
+
+  - id: nobody
+    say: "Kimse o masaya oturmaz. Dün sabaha kadar."
+    set: coffeehouse
+    time: day
+    props: [tea, lone_tea, bm]
+    actors: { rustem: { pose: sit, spot: center } }
+    shot: { type: establish, target: door_view, from: { yaw: 0.04, pitch: 0.12, dist: 1.0 }, to: { yaw: 0.0, pitch: 0.1, dist: 0.9 } }
+    mood: calm
+    transition: zoom
+
+  - id: enter
+    say: "Kapıdan bir yabancı girdi,"
+    set: coffeehouse
+    time: day
+    props: [tea, lone_tea, bm, door_open]
+    actors: { bora: { pose: walk, spot: doorIn, walk: [0, 0.55] } }
+    shot: { type: push, target: bora, from: { yaw: 0.25, pitch: 0.06, dist: 1.9 }, to: { yaw: 0.15, pitch: 0.04, dist: 1.5 } }
+    mood: tension
+    transition: whip
+    cues: [ { type: creak, at_word: "Kapıdan" }, { type: footsteps, at_word: "yabancı", dur: 1.8 } ]
+
+  - id: drink
+    say: "doğruca o masaya oturdu ve çayı içti."
+    set: coffeehouse
+    time: day
+    props: [tea, bm]
+    actors: { bora: { pose: sitdrink, spot: empty, holds: tea } }
+    shot: { type: low, target: bora.face, from: { yaw: 0.35, pitch: -0.12, dist: 2.6 }, to: { yaw: 0.2, pitch: -0.06, dist: 2.1 } }
+    mood: tension
+    transition: whip
+    cues: [ { type: chair, at_word: "oturdu" } ]
+
+  - id: tray
+    say: "Dedemin elindeki tepsi"
+    set: coffeehouse
+    time: day
+    props: [tea, bm]
+    actors: { hamdi: { pose: carry, spot: hamdiStand, holds: tray2 }, bora: { pose: sit, spot: empty } }
+    shot: { type: push, target: hamdi, from: { yaw: 0.45, pitch: 0.02, dist: 1.05 }, to: { yaw: 0.35, pitch: 0.0, dist: 0.85 } }
+    mood: reveal
+    transition: rise
+
+  - id: drop
+    say: "yere düştü."
+    set: coffeehouse
+    time: day
+    props: [tea, bm, tray_floor]
+    actors: { hamdi: { pose: shock, spot: hamdiStand } }
+    shot: { type: closeup, target: floor_tray, from: { yaw: -0.7, pitch: 0.85, dist: 1.8 }, to: { yaw: -0.6, pitch: 0.8, dist: 1.4 } }
+    mood: reveal
+    transition: zoom
+    cues: [ { type: shatter, at_word: "yere" }, { type: shake, at_word: "yere", dur: 0.4, amount: 0.6 } ]
+
+  - id: son
+    say: "Adam bardağı bıraktı: Ben Kemal'in oğluyum. Babam yaşıyor. Size tek bir şey söyletti: Hamdi biliyor."
+    set: coffeehouse
+    time: day
+    hush: true
+    props: [tea, bm, tray_floor]
+    actors: { bora: { pose: sittalk, spot: empty }, hamdi: { pose: stand, spot: hamdiStand } }
+    shot: { type: over, target: bora.face, from: { yaw: -0.55, pitch: 0.06, dist: 3.2 }, to: { yaw: -0.45, pitch: 0.04, dist: 2.7 } }
+    mood: reveal
+    transition: whip
+    cues: [ { type: heartbeat, at_word: "yaşıyor", dur: 2.4 } ]
+    gfx:
+      - { type: quote, text: "Hamdi biliyor.", at_word: "Hamdi", dur: 2.4 }
+
+  - id: turn
+    say: "Bütün kahvehane dedeme döndü."
+    set: coffeehouse
+    time: day
+    hush: true
+    look: [2.4, 1.62, -0.85]
+    props: [tea, bm, turn, tray_floor]
+    actors: { rustem: { pose: sitlook, spot: center } }
+    shot: { type: push, target: pov_hamdi, from: { yaw: 0.0, pitch: 0.1, dist: 1.0 }, to: { yaw: 0.0, pitch: 0.08, dist: 0.88 } }
+    mood: tension
+    transition: whip
+
+  - id: calm
+    say: "Ama dedem şaşırmadı bile."
+    set: coffeehouse
+    time: day
+    hush: true
+    props: [tea, bm, tray_floor]
+    actors: { hamdi: { pose: stand, spot: hamdiStand } }
+    shot: { type: push, target: hamdi.face, from: { yaw: 0.15, pitch: 0.03, dist: 1.9 }, to: { yaw: 0.08, pitch: 0.02, dist: 1.4 } }
+    mood: tension
+    transition: rise
+
+  - id: cliff
+    say: "Sadece fısıldadı: Otuz yıl sürdü. Devamı ikinci bölümde."
+    set: coffeehouse
+    time: day
+    lights: dim
+    hush: true
+    props: [tea, bm, tray_floor]
+    actors: { hamdi: { pose: confess, spot: hamdiStand } }
+    shot: { type: closeup, target: hamdi.face, from: { yaw: 0.05, pitch: 0.0, dist: 1.25 }, to: { yaw: 0.0, pitch: 0.0, dist: 0.85 } }
+    mood: cliff
+    cues: [ { type: heartbeat, at_word: "Otuz", dur: 2.0 } ]
+    gfx:
+      - { type: next, kicker: "Devamı yarın", title: "2. Bölüm: Mektuplar", cta: "Takip et", at_word: "Devamı" }
+
+seo:
+  title: "Dedem, babamın katiline 30 yıldır çay demliyor ☕ | Boş Masa #1"
+  description: "Kahvehanemizde otuz yıldır kimsenin oturmadığı bir masa var. Dün sabah bir yabancı oturdu. (Kurgu dizi) Sence dedem neyi biliyor? 👇"
+  hashtags: ["#boşmasa", "#minidizi", "#hikaye", "#gizem", "#karadeniz", "#kahvehane", "#shorts", "#keşfet"]
