@@ -1,0 +1,34 @@
+# Bölüm 9 — Kuzguncuk (Gün 5)
+n: 9
+title: "Kuzguncuk"
+day: "GÜN 5"
+next: "Kapıdaki Yüz"
+pinned: "Ayla'nın yerinde olsan inanır mıydın?"
+voices: { KEREM: murat, MURAT: kerem }
+hook_sfx: [ { type: cuffs, gain: 0.5 }, braam ]
+lines:
+  - { note: "İlk 2 saniye — Sorgu odası. Kelepçeli Kerem öne eğilip bir kelime fısıldar. Ayla'nın yüzü bembeyaz olur." }
+  - { who: ANLATICI, say: "Ortağıma tek bir kelime söyledim. Yüzü bembeyaz oldu." }
+  - { who: ANLATICI, say: "Başka bir adamın bedenindeyim. Kendi bedenim beni ihbar etti. Tek şansım Ayla'ydı. Ama onun gözünde ben, ortağını yoğun bakıma sokan sarhoştum.", gap: 0.35 }
+  - { who: AYLA, say: "Kerem diyor ki onu öldürmeye geldin. Bir kere yetmedi mi?" }
+  - { who: KEREM, say: "O Kerem değil, Ayla.", note: "KEREM (Murat'ın sesiyle)" }
+  - { note: "Kerem masaya eğilir.", gap: 0.7 }
+  - { who: KEREM, say: "Kuzguncuk.", fx: whisper, note: "KEREM (fısıltıyla)", sfx: [ { type: braam, after: true, gain: 0.5 } ] }
+  - { who: ANLATICI, say: "Operasyonlarda başımız beladaysa kullandığımız şifre. İkimizden başka kimse bilmezdi.", gap: 0.6 }
+  - { who: AYLA, say: "Bunu sana kim söyledi? Kerem'e ne yaptınız?" }
+  - { who: KEREM, say: "Babanın cenazesinde ağlamadın. Ama köpeğin Paşa öldüğünde arabada iki saat ağladın. Ben de “Bu bizim sırrımız” dedim." }
+  - { who: AYLA, say: "Sus.", note: "AYLA (titreyerek)", gap: 0.6 }
+  - { note: "Hastane odası. Ayla, yataktaki Kerem'in bedeninin (içinde Murat) üstüne eğilir.", gap: 0.6, sfx: [ { type: monitor, count: 3, gain: 0.45 } ] }
+  - { who: AYLA, say: "Kuzguncuk." }
+  - { who: MURAT, say: "Ne? Semt mi? Siz kimdiniz, hanımefendi?", note: "MURAT (Kerem'in sesiyle)" }
+  - { note: "Ayla'nın sağ eli titremeye başlar.", gap: 0.8 }
+  - { note: "Sorgu odası. Ayla geri döner; gözleri kıpkırmızı. Masaya bir laboratuvar raporu bırakır.", gap: 0.3, sfx: [ { type: slap, gain: 0.5 } ] }
+  - { who: AYLA, say: "Şırıngada Tayfun'un parmak izi çıktı. Serbestsin." }
+  - { who: AYLA, say: "...Kerem?", gap: 1.2, note: "(Durur.)" }
+  - { who: ANLATICI, say: "Yedi yıllık ortağım, beş gün sonra ilk kez beni gördü." }
+  - { who: AYLA, say: "Bunu kimseye anlatamam. Kimse inanmaz." }
+  - { who: KEREM, say: "Biliyorum. Ben de inanmıyorum." }
+  - { note: "Ayla'nın telefonu çalar. Dinler. Yüzü değişir.", gap: 0.4, sfx: [ { type: ring, dur: 1.6 } ] }
+  - { who: AYLA, say: "Ne demek kaçtı?!", gap: 1.4 }
+  - { note: "Son 3 saniye — Kerem ayağa kalkar.", gap: 0.4, sfx: [ { type: chair, gain: 0.6 } ] }
+  - { who: ANLATICI, say: "Benim bedenim hastaneden kaçmıştı. Ve nereye gittiğini biliyordum.", cliff: true }

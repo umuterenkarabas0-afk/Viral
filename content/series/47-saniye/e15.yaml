@@ -1,0 +1,34 @@
+# Bölüm 15 — Kapıyı Çalan Adam (3 ay sonra, ~80 sn). Herkes kendi bedeninde: KEREM kendi sesiyle konuşur.
+n: 15
+title: "Kapıyı Çalan Adam"
+day: "3 AY SONRA"
+next: null
+pinned: "Defne'nin sırrını tahmin etmiş miydin? İpucu hangi bölümdeydi?"
+voices: { KEREM: kerem }
+hook_sfx: [ { type: wipe, gain: 0.7 }, { type: braam, gain: 0.7 } ]
+end_sfx: false
+mood: calm         # final: gerilim müziği yerine sakin müzik kutusu motifi
+lines:
+  - { note: "İlk 2 saniye — 1. bölümün açılışıyla aynı çekim: buğulu ayna, buğuyu silen bir el. Bu sefer aynada Kerem'in kendi yüzü." }
+  - { who: ANLATICI, say: "Aynadaki adam bu sefer bendim." }
+  - { who: ANLATICI, say: "Başka bir adamın bedeninde altı gün yaşadım. O gece ikinci monitör on bir saniye geç öttü. İkimiz de kendi bedenimize dönmüştük.", gap: 0.4, sfx: [ { type: monitor, word: "ikinci", count: 1, gain: 0.5 } ] }
+  - { note: "Kerem göğsündeki dikiş izine dokunur.", gap: 0.7 }
+  - { who: ANLATICI, say: "Göğsümde bir kurşun yarası var. Başka bir adamın, kızı için aldığı kurşun. Murat'ın bedeninde de benim izim kaldı: o gece önüne atladığım arabanın izi." }
+  - { who: ANLATICI, say: "Murat altı gündür ayık bir bedende uyandı. İlk altı günü ben tuttum. Gerisini o tutuyor.", gap: 0.6 }
+  - { who: ANLATICI, say: "Uyanır uyanmaz Ayla'ya her şeyi anlattı: kazayı, Rüstem'i, kendini. Rüstem'in defteri bütün ağı çökertti. Murat ise şimdi parmaklıklar ardında. Kendi ayağıyla gitti. Zeynep henüz affetmedi. Ama her görüş gününde orada.", gap: 0.6 }
+  - { note: "Cezaevi görüş kabini. Camın bir yanında Defne ve Zeynep; öbür yanında tıraşlı, dik duran Murat.", gap: 0.7, sfx: [ { type: prison, dur: 10.0, gain: 0.45 } ] }
+  - { who: ANLATICI, say: "İlk görüş günü, telefonu kaldırmadan önce bir şey yaptı." }
+  - { note: "Murat cama iki kez, nazikçe vurur. Tık tık.", gap: 0.8, sfx: [ { type: glassknock } ] }
+  - { who: ANLATICI, say: "Kapıyı çaldı.", gap: 0.9 }
+  - { who: ANLATICI, say: "Defne bir an dondu. Babası hayatında ilk kez kapısını çalıyordu.", gap: 0.5 }
+  - { note: "Defne gülümser ve o da cama iki kez vurur.", gap: 0.7, sfx: [ { type: glassknock, at: 0.4, gain: 0.8 }, { type: musicbox, at: 1.2, gain: 0.5 } ] }
+  - { note: "Cezaevinin çıkışı. Defne, Kerem'in elini tutuyor.", gap: 1.6, sfx: [ { type: park, dur: 12.0, gain: 0.35 } ] }
+  - { who: DEFNE, say: "Biliyor musun... ilk gün anlamıştım." }
+  - { who: KEREM, say: "Neyi?", note: "KEREM (kendi sesiyle)" }
+  - { who: DEFNE, say: "Kapımı çaldın. Babam hiç çalmazdı." }
+  - { who: KEREM, say: "Neden kimseye söylemedin?", gap: 0.6 }
+  - { who: DEFNE, say: "Gidersin diye korktum." }
+  - { note: "Defne dönüp cezaevine bakar.", gap: 0.8 }
+  - { who: DEFNE, say: "Ama artık babam da çalıyor." }
+  - { note: "Son 3 saniye — Siyah ekran. Tık tık.", gap: 1.0, sfx: [knock2] }
+  - { who: ANLATICI, say: "Bir adamın hayatını düzeltmeye çalıştım. Meğer düzelen benmişim.", gap: 1.1, cliff: true, sfx: [ { type: musicbox, after: true, gain: 0.6 } ] }

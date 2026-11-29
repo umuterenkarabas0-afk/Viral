@@ -1,0 +1,30 @@
+# Bölüm 11 — Seçim (Gün 5–6). Kanca: önceki bölümün sorusu, Zeynep'in ağzından.
+n: 11
+title: "Seçim"
+day: "GÜN 5–6"
+next: "Ayna"
+pinned: "Kerem şimdi ne yapmalı?"
+voices: { KEREM: murat, MURAT: kerem }
+hook_sfx: [ braam, { type: heartbeat, count: 2, gain: 0.6 } ]
+lines:
+  - { note: "İlk 2 saniye — Zeynep, iki adamın arasında, gözleri dolu." }
+  - { who: ZEYNEP, say: "Hanginiz benim kocam?" }
+  - { who: ANLATICI, say: "Başka bir adamın bedenindeyim. Ve gerçek kocası, benim bedenimde karşısında duruyordu. Kimse cevap veremedi. Cevabı Defne verdi.", gap: 0.4 }
+  - { note: "Defne koridordan yavaşça yürür. Kerem'in bedenindeki babasının yanından geçer ve Kerem'in elini tutar.", gap: 0.9, sfx: [ { type: footsteps, dur: 2.0, rate: 0.6, hard: false, gain: 0.4 } ] }
+  - { who: ANLATICI, say: "Babasının yanından geçti. Ve benim elimi tuttu.", sfx: [ { type: musicbox, after: true, gain: 0.6 } ] }
+  - { note: "Kerem'in yüzünden (içinde Murat) bir damla yaş süzülür.", gap: 0.8 }
+  - { who: ANLATICI, say: "Kendi yüzümün ağladığını ilk kez gördüm. Ben hiç ağlamazdım. Ama yüzüm ağlamayı biliyormuş." }
+  - { note: "Mutfak masası. Kerem anlatıyor; Zeynep ve Murat dinliyor.", gap: 0.6 }
+  - { who: ANLATICI, say: "Zeynep'e her şeyi anlattım. Kazayı. Kırk yedi saniyeyi. Rüstem'i. Bu evdeki her geceyi kanepede geçirdiğimi. Ve ona bir kez bile “karım” demediğimi." }
+  - { who: ZEYNEP, say: "Neden daha önce söylemedin?" }
+  - { who: KEREM, say: "İnanır mıydın?", note: "KEREM (Murat'ın sesiyle)" }
+  - { note: "Murat buzdolabına bakar. Karalanmış eski resmin yanında yeni bir resim: bisikletli bir kız ve gülen bir baba.", gap: 0.8 }
+  - { who: ANLATICI, say: "Buzdolabında yeni bir resim vardı. Babanın yüzü bu sefer karalanmamıştı. Gülüyordu." }
+  - { who: MURAT, say: "Beni hiç böyle çizmedi.", note: "MURAT (Kerem'in sesiyle)", gap: 0.6 }
+  - { note: "Murat, Kerem'e döner. Sesi sert ama ilk kez korkusuz.", gap: 0.5 }
+  - { who: MURAT, say: "Rüstem'i bitirelim. Benim borcum, benim hesabım." }
+  - { note: "GÜN 6, sabah. Park yolu. Defne bisikletiyle önde, Kerem yirmi metre arkada.", gap: 0.7, sfx: [ { type: park, dur: 6.0, gain: 0.5 }, { type: bell, at: 0.5, gain: 0.5 } ] }
+  - { who: ANLATICI, say: "Rüstem'in süresi yarın doluyordu. Bir günümüz daha var sanıyordum. Defne bisikletiyle köşeyi döndü. Üç saniye gözümün önünden kayboldu. Sadece üç saniye.", sfx: [ { type: ticks, word: "Üç", count: 3, every: 1.0, gain: 0.55 } ] }
+  - { note: "Köşe. Bisiklet yerde. Ön tekerlek hâlâ dönüyor. Uzakta bir minibüs hızla uzaklaşıyor.", gap: 0.5, sfx: [ { type: engine, dur: 2.4, gain: 0.55 }, { type: wheel, at: 0.3, dur: 4.0, gain: 0.6 } ] }
+  - { note: "Son 3 saniye — Dönen tekerleğin yakın planı.", gap: 0.6 }
+  - { who: ANLATICI, say: "Bisiklet yerdeydi. Tekerlek hâlâ dönüyordu. Defne yoktu.", cliff: true }

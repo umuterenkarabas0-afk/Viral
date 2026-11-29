@@ -1,0 +1,29 @@
+# Bölüm 12 — Ayna (Gün 6)
+n: 12
+title: "Ayna"
+day: "GÜN 6"
+next: "Namlu"
+pinned: "Kerem tetiği çeker mi?"
+voices: { KEREM: murat, MURAT: kerem }
+hook_sfx: [ { type: keys, gain: 0.8 }, { type: door, at: 0.6, gain: 0.5 }, braam ]
+lines:
+  - { note: "İlk 2 saniye — Elektrik sayacı dolabı açılır, içinden bir yedek anahtar alınır. Karanlık bir dairenin kapısı aralanır." }
+  - { who: ANLATICI, say: "Kendi evime hırsız gibi girdim." }
+  - { who: ANLATICI, say: "Başka bir adamın bedenindeyim. Ve Rüstem, bu adamın kızını kaçırmıştı. Yedek anahtarımı hep sayaç dolabında saklardım.", gap: 0.35 }
+  - { note: "Kısa geri dönüş: görüntülü arama. Karanlık bir odada, ağzı bantlı Defne. Tespih tıkırtısı.", gap: 0.6, sfx: [ { type: ring, dur: 1.2, gain: 0.5 }, { type: beads, at: 1.0, dur: 1.4 } ] }
+  - { who: RÜSTEM, say: "Tayfun'a el kaldırdın, evlat. Polisle merdivende fısıldaştın. Demek onu bana getirebilirsin. Polisi ve defterini getir. Gece yarısı, eski tersane. Tek bir mavi ışık görürsem...", fx: phone, note: "RÜSTEM (görüntülü aramada)" }
+  - { who: ANLATICI, say: "Zeynep yanımda, sesini çıkarmadan ağlıyordu.", gap: 0.7 }
+  - { note: "Kerem'in kendi dairesi. Banyo. Kerem aynayı duvardan söker; arkasına bantlanmış siyah bir defter.", gap: 0.6, sfx: [ { type: tape, gain: 0.7 } ] }
+  - { who: ANLATICI, say: "İki yıldır her şeyi o deftere yazmıştım. Rüstem'in bütün ağı o defterdeydi. Ve onu nereye sakladığımı dünyada bir tek ben biliyordum." }
+  - { note: "Kerem aynaya bakar. Kendi aynasında Murat'ın yüzü.", gap: 0.8, sfx: [ { type: braam, gain: 0.4 } ] }
+  - { who: ANLATICI, say: "Kendi aynamda bir yabancı vardı." }
+  - { note: "Ayla'nın arabası. Kerem defterin her sayfasını telefonla çeker. Ayla defterin sırtına mercimek büyüklüğünde bir mikrofon yerleştirir.", gap: 0.5, sfx: [ { type: shutter, count: 4, gain: 0.6 } ] }
+  - { who: ANLATICI, say: "Her sayfanın fotoğrafını Ayla'ya verdim. Ayla da defterin sırtına bir mikrofon gizledi." }
+  - { who: AYLA, say: "“Kuzguncuk” dediğin an içerideyiz. Ama bu çılgınlık, Kerem." }
+  - { who: KEREM, say: "Başka yolu yok.", note: "KEREM (Murat'ın sesiyle)" }
+  - { who: MURAT, say: "Polisi istiyor. Polis benim. Ben de geliyorum.", note: "MURAT (Kerem'in sesiyle)" }
+  - { note: "Gece yarısı. Eski tersane, sis. Kerem ve yanında Murat yürür. Tayfun ikisinin de üstünü arar.", gap: 0.7, sfx: [ { type: harbor, dur: 9.0, gain: 0.5 }, { type: footsteps, dur: 2.6, rate: 0.55, gain: 0.5 } ] }
+  - { who: ANLATICI, say: "Tersanenin her köşesinde bir adam vardı. Rüstem yalnız gelmezdi. Üstümüzü aradılar. Defteri aramadılar." }
+  - { note: "Rüstem defteri karıştırır. Arkasında, Tayfun'un yanında, ağzı bantlı Defne. Rüstem cebinden bir tabanca çıkarır ve kabzasını Kerem'e uzatır.", gap: 0.6, sfx: [ { type: paper, gain: 0.7 }, { type: beads, at: 0.8, dur: 1.2, gain: 0.5 }, { type: gun_cock, at: 1.8, gain: 0.7 } ] }
+  - { note: "Son 3 saniye — Kabza Kerem'e dönük. Rüstem başıyla Kerem'in kendi bedenini gösterir.", gap: 1.0 }
+  - { who: RÜSTEM, say: "Önce polis, evlat. Kendi elinle.", cliff: true }

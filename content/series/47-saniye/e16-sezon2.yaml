@@ -1,0 +1,13 @@
+# İsteğe bağlı 2. sezon kancası: finalden ayrı ~5 saniyelik Short.
+n: 16
+title: "2. Sezon"
+day: "3 AY SONRA"
+next: null
+label: "47 SANİYE · 2. SEZON?"
+pinned: "2. sezon gelsin mi?"
+voices: {}
+hook_sfx: [ { type: ring, dur: 1.4, gain: 0.8 } ]
+end_sfx: true
+lines:
+  - { note: "Kerem'in telefonu çalar. Ekranda: AYLA." }
+  - { who: AYLA, say: "Kerem... acilde bir adam uyanmış. Kendini başka biri sanıyor.", fx: phone, gap: 0.9, cliff: true }

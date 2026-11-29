@@ -1,0 +1,24 @@
+# Bölüm 5 — Saklanan Şişe (Gün 3)
+n: 5
+title: "Saklanan Şişe"
+day: "GÜN 3"
+next: "Söz"
+pinned: "Defne'nin sorusuna sen ne cevap verirdin?"
+voices: { KEREM: murat }
+hook_sfx: [ { type: run, dur: 3.0 }, { type: horn, at: 0.3, gain: 0.6 }, braam ]
+lines:
+  - { note: "İlk 2 saniye — Omuz kamerası: nefes nefese koşan bir adam, kilitlenmiş trafiğin arasından geçiyor." }
+  - { who: ANLATICI, say: "Koşuyordum. Bu beden koşamıyordu." }
+  - { who: ANLATICI, say: "Başka bir adamın bedenindeyim. Ve onun kızı tehlikedeydi. Trafik kilitti; koşmaktan başka yol yoktu.", gap: 0.35, sfx: [ { type: run, dur: 5.0, gain: 0.5 }, { type: traffic, dur: 6.0, gain: 0.45 }, { type: heartbeat, count: 6, gain: 0.5 } ] }
+  - { note: "Kerem bir direğe tutunup öksürür.", gap: 0.7 }
+  - { who: ANLATICI, say: "Beş yüz metrede ciğerlerim yandı. Rakı, sigara, yıllar... Bu bedenin de bir borcu vardı. Her adımda tek bir şey düşündüm: Ya geç kalırsam?", sfx: [ { type: heartbeat, word: "Ya", count: 3, gain: 0.6 } ] }
+  - { note: "Okul bahçesi. Defne'nin elinde bir lolipop.", gap: 0.8, sfx: [ { type: playground, dur: 3.5, gain: 0.5 } ] }
+  - { who: DEFNE, say: "Bir amca verdi. “Babana selam söyle” dedi." }
+  - { who: ANLATICI, say: "Kapıdaki görevli hiçbir şey görmemişti. Tayfun. Rüstem'in adamı. Cebinde hep şeker taşırdı. Mesaj açıktı: Kızına istediğim an dokunabilirim.", sfx: [ { type: braam, word: "Tayfun", gain: 0.45 } ] }
+  - { note: "Kerem dizlerinin üstüne çöküp kollarını açar. Defne bir adım geri çekilir.", gap: 0.8 }
+  - { who: ANLATICI, say: "Sarılmak istedim. Geri çekildi. Haklıydı. Eve kadar yanımda yürüdü; hep bir adım geriden. Ama karşıdan karşıya geçerken bir an parmağımın ucunu tuttu. Sonra hemen bıraktı." }
+  - { note: "Gece 03.00. Karanlık ev. Kerem uyurgezer gibi banyoya yürür, çamaşır makinesini duvardan çeker. Arkasına bantlanmış bir şişe.", gap: 0.9, sfx: [ { type: ticks, count: 6, every: 1.0, gain: 0.45 } ] }
+  - { who: ANLATICI, say: "Bu beden üç gündür tek damla almamıştı. Ve intikamını gece alıyordu. Terliyordum. Kalbim göğsümden çıkacak gibiydi. Ayaklarım beni çamaşır makinesinin arkasına götürdü. Ben bilmiyordum. Ama bu beden, sakladığı son şişeyi biliyordu.", sfx: [ { type: heartbeat, word: "Kalbim", count: 5, gain: 0.6 }, { type: scrape, word: "Ben", gain: 0.6 } ] }
+  - { note: "Kapak açılır. Titreyen eller. Kapı aralığında pijamalı Defne belirir.", gap: 0.6, sfx: [ { type: cap, gain: 0.7 }, { type: door, at: 0.6, gain: 0.5 } ] }
+  - { note: "Son 3 saniye — Defne'nin yüzü, ışığın kenarında.", gap: 0.5 }
+  - { who: DEFNE, say: "Baba... yine mi?", cliff: true }

@@ -61,6 +61,7 @@ class TTSResult:
     word_starts: list[float] | None  # SSML mark zamanları (varsa)
     voice: str
     engine: str
+    word_ends: list[float] | None = None  # ElevenLabs karakter hizalamasından kelime bitişleri (varsa)
 
 
 def _auth_headers() -> dict[str, str]:
@@ -306,23 +307,32 @@ def _word_times_from_alignment(text: str, al: dict) -> list[tuple[float, float]]
 
 
 def synthesize_elevenlabs(text: str, words: list[str], voice_id: str, rate: float = 1.0, *, model: str | None = None,
-                          settings: dict | None = None, prev_text: str | None = None, next_text: str | None = None) -> TTSResult:
+                          settings: dict | None = None, prev_text: str | None = None, next_text: str | None = None,
+                          seed: int | None = None) -> TTSResult:
     CACHE.mkdir(parents=True, exist_ok=True)
     model = model or os.environ.get("ELEVENLABS_MODEL") or EL_DEFAULT_MODEL
     vs = {"stability": 0.42, "similarity_boost": 0.82, "style": 0.38, "use_speaker_boost": True}
     vs.update(settings or {})
     vs["speed"] = float(np.clip(rate, 0.7, 1.2))
-    key = _cache_key("el2", text, voice_id, model, vs, prev_text, next_text)
+    v3 = model.startswith("eleven_v3")
+    if v3:
+        # v3: stability yalnızca 0 / 0.5 / 1 (Creative / Natural / Robust); previous/next_text desteklenmez
+        vs = {"stability": 0.5, "similarity_boost": vs.get("similarity_boost", 0.8), "use_speaker_boost": True}
+        prev_text = next_text = None
+    key = _cache_key("el2", text, voice_id, model, vs, prev_text, next_text) if seed is None else \
+        _cache_key("el3", text, voice_id, model, vs, prev_text, next_text, seed)
     wav_p, meta_p = CACHE / f"{key}.wav", CACHE / f"{key}.json"
     if wav_p.exists() and meta_p.exists():
         a, sr = _decode_wav(wav_p.read_bytes())
         meta = json.loads(meta_p.read_text())
-        return TTSResult(_resample(a, sr), SR, meta.get("word_starts"), voice_id, "elevenlabs")
+        return TTSResult(_resample(a, sr), SR, meta.get("word_starts"), voice_id, "elevenlabs", meta.get("word_ends"))
     body: dict = {"text": text, "model_id": model, "voice_settings": vs}
     if prev_text:
         body["previous_text"] = prev_text
     if next_text:
         body["next_text"] = next_text
+    if seed is not None:
+        body["seed"] = int(seed) % 4294967295
     # mp3_44100_128 tüm ElevenLabs paketlerinde var (pcm_44100 yalnızca Pro+); ffmpeg ile çözülür.
     fmt = os.environ.get("ELEVENLABS_FORMAT", "mp3_44100_128")
     resp = _el_request("POST", f"/v1/text-to-speech/{voice_id}/with-timestamps?output_format={fmt}", body)
@@ -339,14 +349,16 @@ def synthesize_elevenlabs(text: str, words: list[str], voice_id: str, rate: floa
     al = resp.get("alignment") or resp.get("normalized_alignment") or {}
     wt = _word_times_from_alignment(text, al)
     word_starts = [s for s, _ in wt] if len(wt) == len(words) else None
+    word_ends = [e for _, e in wt] if len(wt) == len(words) else None
     if word_starts is None and al:
         print(f"[tts] uyarı: hizalama kelime sayısı {len(wt)} ≠ {len(words)}; sessizlik tabanlı hizalama kullanılacak")
     buf = io.BytesIO()
     with wave.open(buf, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(pcm)
     wav_p.write_bytes(buf.getvalue())
-    meta_p.write_text(json.dumps({"word_starts": word_starts, "voice": voice_id, "model": model}))
-    return TTSResult(_resample(a, sr), SR, word_starts, voice_id, "elevenlabs")
+    meta_p.write_text(json.dumps({"word_starts": word_starts, "word_ends": word_ends, "voice": voice_id, "model": model,
+                                  "chars": len(text)}))
+    return TTSResult(_resample(a, sr), SR, word_starts, voice_id, "elevenlabs", word_ends)
 
 
 # ------------------------------------------------------------------ Piper (yerel, açık kaynak sinirsel TTS)

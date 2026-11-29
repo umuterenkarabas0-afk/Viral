@@ -1,0 +1,6 @@
+# Seslendirme isteği. Bu dosya değişip push edilince GitHub Actions seslendirmeyi çalıştırır
+# (.github/workflows/voiceover.yml, ElevenLabs anahtarı: repo secret ELEVENLABS_API_KEY).
+istek: 1
+bolumler: "1"          # boş = hepsi; ör. "1,2,3". İlk deneme: oyuncu seçimi + 1. bölüm
+kalite_kontrolu: true  # Speech-to-Text ile geri dinleme; yanlış okunan satırı yeniden üret
+yeniden_sec: ""        # sesi yeniden seçilecek roller, ör. "defne,murat"
