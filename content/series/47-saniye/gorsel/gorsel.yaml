@@ -1,0 +1,84 @@
+# 47 Saniye — çizim (görsel) ayarları. Görseller ElevenLabs görsel API'siyle üretilir (/v1/flows/image).
+# Karakter tutarlılığı: her karakterin bir referans çizimi (karakterler/*.jpg) her sahneye referans olarak verilir;
+# bir mekânın ilk çizimi (mekanlar/*.jpg) sonraki sahnelerde o mekânın referansıdır.
+#
+#   python -m viral.visuals run content/series/47-saniye --episodes 1
+model: gemini-3.1-flash-image
+resolution: 1K
+sheet_aspect: "16:9"
+shot_aspect: "9:16"
+style: >-
+  Hand-painted cinematic graphic novel illustration, the look of a premium animated crime drama.
+  Expressive, realistic adult proportions, detailed faces with clear emotion, visible painterly brush texture,
+  strong film-noir lighting with deep shadows, teal-and-amber color grade, atmospheric haze, detailed
+  contemporary Istanbul environments, present day.
+
+# Ekranda görünen BEDEN adlarıdır: 1–14. bölümlerde Kerem'in ruhu Murat'ın bedenindedir (ekranda Murat'ın yüzü),
+# 7. bölümden sonra Murat'ın ruhu Kerem'in bedenindedir (ekranda Kerem'in yüzü).
+characters:
+  murat:
+    name: MURAT
+    desc: >-
+      Turkish man, 38, heavy-set and broad, messy dark unkempt beard, tired puffy eyes with purple dark circles,
+      unkempt short black hair, gold wedding ring on his left hand, worn grey hoodie under a shabby dark-olive jacket
+  murat_tiras:
+    name: MURAT
+    desc: >-
+      Turkish man, 38, heavy-set and broad, now clean-shaven with a neat face, short tidy black hair, clear determined eyes,
+      upright posture, gold wedding ring on his left hand, clean dark-blue shirt under a dark-olive jacket
+  kerem:
+    name: KEREM
+    desc: >-
+      Turkish man, 42, tall and lean, short neatly trimmed dark beard with grey streaks, greying temples, sharp
+      intelligent eyes, navy-blue jacket over a dark sweater, police commissioner
+  zeynep:
+    name: ZEYNEP
+    desc: >-
+      Turkish woman, 35, dark hair pulled up in a messy bun, tired but proud sharp eyes, flour-stained white bakery
+      apron over a simple long-sleeve top
+  defne:
+    name: DEFNE
+    desc: >-
+      Turkish girl, 8 years old, two long dark braids, big observant eyes, bright yellow raincoat over a striped top
+  rustem:
+    name: RÜSTEM
+    desc: >-
+      Turkish man, 55, short neat white beard, slicked-back white-grey hair, calm cold eyes, elegant grey suit with an
+      open-collar shirt, always holding amber prayer beads (tespih) in one hand
+  tayfun:
+    name: TAYFUN
+    desc: >-
+      Turkish man, 30, huge muscular bodyguard, completely bald head, thick neck, black leather jacket, expressionless face
+  ayla:
+    name: AYLA
+    desc: >-
+      Turkish woman, 39, short black bob haircut, determined dark eyes, black leather jacket over a white shirt,
+      police badge clipped on her belt
+
+locations:
+  hastane_banyo: a small hospital bathroom at night, a steam-fogged mirror over a white sink, cold flickering fluorescent light, pale green tiles
+  hastane_oda: a hospital room at night, a patient bed, a glowing green heart monitor, pale green walls, blinds on the window, a door to the corridor
+  hastane_koridor: a long hospital corridor at night with a TV mounted high on the wall showing a news broadcast, plastic chairs, cold light
+  ev_salon: a cramped, messy living room in an old Istanbul apartment, empty rakı bottles and betting slips on the coffee table, a fist-sized hole in the plaster wall, a worn sofa, dim warm lamp light
+  ev_mutfak: a small old apartment kitchen at night, a fridge covered with a child's crayon drawings, a sink, a washing machine in a narrow nook, a single bulb
+  defne_oda: a little girl's bedroom at night, crayon drawings taped to the walls, a small bed, a nightlight, the door slightly ajar letting in a strip of hallway light
+  ev_koridor: a narrow dark hallway inside an old Istanbul apartment, several doors, a strip of light from a child's door
+  sokak: a narrow street in an old Istanbul neighbourhood in grey morning light, an old apartment building entrance, parked cars, wet cobblestones
+  araba_ici: the back seat of a black luxury car with dark leather interior, tinted windows, grey morning light outside
+  sorgu_odasi: a bleak police interrogation room, a metal table, two chairs, a one-way mirror, a single harsh lamp
+  emniyet_onu: the street in front of an Istanbul police station in daylight, a black car parked on the opposite sidewalk
+  trafik: a gridlocked Istanbul avenue at midday, rows of yellow taxis and cars, honking, pedestrians
+  okul: the gate and yard of an Istanbul primary school in the afternoon, children leaving, a security booth
+  hastane_merdiven: a hospital fire-escape stairwell, concrete steps, metal railings, a flickering emergency light, night
+  apartman_merdiven: the stairwell of an old Istanbul apartment building, worn marble steps, an iron railing, apartment doors, dim light
+  park_yolu: a tree-lined park path on an autumn morning, fallen leaves, a quiet corner where the path bends
+  kerem_daire: a tidy, sparse single man's apartment at night, a bathroom with a large wall mirror, police files on a desk
+  ayla_araba: the inside of an unmarked police car at night, dashboard light, rain on the windshield
+  tersane: an abandoned shipyard at midnight, thick fog, rusted cranes, puddles reflecting sodium lamps, old ship hulls
+  acil: a hospital emergency room at night, two stretchers side by side, monitors, doctors in scrubs, harsh lights
+  beyaz_koridor: an endless, glowing white corridor, soft light everywhere, dreamlike, no visible walls' details
+  cezaevi_gorus: a prison visiting booth, a thick glass partition with telephones on both sides, institutional green walls
+  cezaevi_cikis: the outside of a prison gate on a clear afternoon, high walls, an empty sidewalk
+  ev_banyo: a cramped old apartment bathroom at 3 a.m., a washing machine pulled away from the wall, dim light
+  kavsak_gece: a rainy city intersection at 3 a.m., a red traffic light, wet asphalt with long reflections, empty streets
+  ev_kapi: the front door of an old Istanbul apartment seen from the landing, a worn doormat, a peephole

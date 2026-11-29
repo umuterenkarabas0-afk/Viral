@@ -100,7 +100,8 @@ def _esc(s: str) -> str:
     return s.replace("\\", "\\\\").replace("{", "(").replace("}", ")")
 
 
-def write_ass(ep: dict, lines: list[dict], duration: float, path: Path, label: str, end_text: str | None):
+def write_ass(ep: dict, lines: list[dict], duration: float, path: Path, label: str, end_text: str | None,
+              hook_y: float = 0.40, cap_y: float = 0.58, end_y: float = 0.72):
     white, yellow, red, cyan = "#FFFFFF", "#FFD23F", "#FF3B4E", "#9FD8FF"
     hdr = f"""[Script Info]
 ScriptType: v4.00+
@@ -142,7 +143,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 wu = _esc(turkish_upper(w))
                 parts.append(("{\\c" + _ass_color(yellow) + "}" + wu + "{\\c" + _ass_color(white) + "}") if j == i - 1 else wu)
             pop = "{\\fscx104\\fscy104}" if i == 0 else ""
-            ev.append(f"Dialogue: 3,{ts_ass(t_a)},{ts_ass(t_b)},Hook,,0,0,0,,{{\\pos({W // 2},{int(H * 0.40)})}}{pop}{' '.join(parts)}")
+            ev.append(f"Dialogue: 3,{ts_ass(t_a)},{ts_ass(t_b)},Hook,,0,0,0,,{{\\pos({W // 2},{int(H * hook_y)})}}{pop}{' '.join(parts)}")
             t_prev = t_b
     for c in caps:
         if c["hook"]:
@@ -150,7 +151,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         style = "Msg" if c["fx"] in ("message",) else ("Cap" if c["who"] == "ANLATICI" else "Dlg")
         base = white if style == "Cap" else (cyan if style == "Msg" else yellow)
         hi = yellow if style == "Cap" else white
-        y = int(H * 0.58)
+        y = int(H * cap_y)
         for i, (w, sp) in enumerate(zip(c["words"], c["spans"])):
             t_a = c["t0"] if i == 0 else sp[0]
             t_b = c["spans"][i + 1][0] if i + 1 < len(c["words"]) else c["t1"]
@@ -164,12 +165,12 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             ev.append(f"Dialogue: 2,{ts_ass(t_a)},{ts_ass(t_b)},{style},,0,0,0,,{{\\pos({W // 2},{y})}}{intro}{' '.join(parts)}")
         if c["who"] != "ANLATICI" and c["words"]:
             who = c["who"]
-            ev.append(f"Dialogue: 1,{ts_ass(c['t0'])},{ts_ass(c['t1'])},Who,,0,0,0,,{{\\pos({W // 2},{int(H * 0.58) - 110})}}{_esc(who)}")
+            ev.append(f"Dialogue: 1,{ts_ass(c['t0'])},{ts_ass(c['t1'])},Who,,0,0,0,,{{\\pos({W // 2},{int(H * cap_y) - 110})}}{_esc(who)}")
     if end_text and lines:
         t0 = lines[-1]["end"] + 0.35
         if duration - t0 > 0.4:
             txt = "\\N".join(_esc(x) for x in end_text.split("\n"))
-            ev.append(f"Dialogue: 4,{ts_ass(t0)},{ts_ass(duration)},End,,0,0,0,,{{\\pos({W // 2},{int(H * 0.72)})\\fad(150,0)}}{txt}")
+            ev.append(f"Dialogue: 4,{ts_ass(t0)},{ts_ass(duration)},End,,0,0,0,,{{\\pos({W // 2},{int(H * end_y)})\\fad(150,0)}}{txt}")
     path.write_text(hdr + "\n".join(ev) + "\n", encoding="utf-8")
 
 

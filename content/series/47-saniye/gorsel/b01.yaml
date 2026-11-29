@@ -1,0 +1,118 @@
+# Bölüm 1 — Yabancı: çekim listesi. at: N<k> = k. görüntü yönergesi, L<k> = k. konuşma satırının başı,
+# L<k>:kelime = o kelimenin anı. chars = ekrandaki bedenler (karakter referans çizimleri verilir).
+shots:
+  - at: 0
+    loc: hastane_banyo
+    chars: [murat]
+    wear: { murat: wearing a pale hospital gown }
+    move: hook
+    p: >-
+      Close-up of a steam-fogged hospital bathroom mirror; a hand has just wiped a clear streak through the fog and in that
+      streak the reflection of a stranger stares back in shock: MURAT, disheveled, messy beard, dark circles. Faint green
+      glow of a heart monitor behind him.
+  - at: N2
+    loc: hastane_banyo
+    chars: [murat]
+    wear: { murat: wearing a pale hospital gown }
+    move: push_in
+    p: >-
+      Medium shot in front of the mirror: MURAT touches his own cheek with trembling fingers and his reflection does the
+      same, eyes wide with disbelief.
+  - at: L2
+    loc: hastane_banyo
+    chars: [murat]
+    move: pan_down
+    focus: [0.5, 0.55]
+    p: >-
+      Extreme close-up of MURAT's left hand held up under the cold light: a gold wedding ring on the ring finger,
+      fingertips yellowed by cigarettes, the hand trembling slightly.
+  - at: N3
+    loc: hastane_oda
+    chars: [murat]
+    wear: { murat: "wearing a pale hospital gown, sitting on the bed" }
+    move: drift
+    p: >-
+      Wide shot of the hospital room: the door opens a crack and a kind young female nurse in light-blue scrubs leans
+      her head in; in the foreground MURAT sits on the edge of the bed in a hospital gown, turning toward her.
+  - at: L4
+    loc: hastane_oda
+    chars: [murat]
+    wear: { murat: wearing a pale hospital gown }
+    move: push_in
+    p: >-
+      Close-up of MURAT's face: confused, frightened eyes, as if he has just heard a name that is not his.
+  - at: "L4:Son"
+    loc: kavsak_gece
+    move: crash_in
+    p: >-
+      Memory flashback at night: the blinding headlights of a yellow taxi that has run the red light rush straight at the
+      viewer, rain streaks, motion blur, red traffic light glowing, a feeling of impact about to happen.
+  - at: N4
+    loc: hastane_oda
+    chars: [zeynep, defne]
+    move: drift
+    p: >-
+      ZEYNEP, a tired woman in a flour-stained bakery apron, walks into the hospital room; DEFNE, a small girl in a
+      yellow raincoat, clings to her mother's skirt, half hidden behind her.
+  - at: N5
+    loc: hastane_oda
+    chars: [defne]
+    move: push_in
+    focus: [0.5, 0.45]
+    p: >-
+      Close-up at child height: DEFNE hides behind her mother's skirt, gripping the fabric so tightly her knuckles are
+      white, only one frightened eye peeking out at the man on the bed.
+  - at: "L6:Benden"
+    loc: hastane_oda
+    chars: [murat]
+    wear: { murat: wearing a pale hospital gown }
+    move: drift
+    p: >-
+      MURAT on the hospital bed looks at the hiding little girl with a pained, guilty expression, his hand half raised
+      toward her and then stopping.
+  - at: L7
+    loc: hastane_oda
+    chars: [zeynep]
+    move: pull_out
+    p: >-
+      ZEYNEP stands at the foot of the hospital bed with her arms crossed, a cold, disappointed, exhausted stare.
+  - at: L8
+    reuse: b01-s06
+    move: push_in
+  - at: L9
+    loc: hastane_oda
+    chars: [murat]
+    wear: { murat: wearing a pale hospital gown }
+    move: push_in
+    p: >-
+      MURAT on the hospital bed opens his mouth to speak and freezes, one hand on his throat, shocked by the sound of
+      his own voice.
+  - at: L11
+    loc: hastane_oda
+    chars: [zeynep]
+    move: drift
+    p: >-
+      ZEYNEP turns away toward the door, bitter, eyes glistening, her face half in shadow.
+  - at: N6
+    loc: hastane_koridor
+    chars: [murat, kerem]
+    wear: { murat: "wearing a pale hospital gown, seen from behind", kerem: "only as a smiling portrait photo on the TV screen" }
+    move: pan_up
+    p: >-
+      In the hospital corridor MURAT in a hospital gown stands under a TV mounted high on the wall; the news broadcast on
+      the screen shows a smiling portrait photo of KEREM, the police commissioner, with a police badge.
+  - at: L13
+    loc: hastane_koridor
+    chars: [kerem]
+    wear: { kerem: only as a smiling portrait photo on the TV screen }
+    move: push_in
+    p: >-
+      Close-up of the corridor TV screen: a news broadcast showing KEREM's smiling portrait photo with his police badge,
+      blurry broadcast graphics, glowing screen in the dark corridor.
+  - at: N7
+    loc: hastane_koridor
+    chars: [murat]
+    move: push_in
+    focus: [0.5, 0.45]
+    p: >-
+      Extreme close-up of MURAT's face lit by the cold blue glow of the TV, pure terror in his eyes, a single bead of sweat.
