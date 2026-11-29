@@ -411,7 +411,9 @@ export class StoryOverlay {
   _u_quote(n, g, t, k0, inK, outK) {
     n.style.opacity = clamp(k0 * 5) * (1 - outK);
     const pq = n.querySelector('.pq');
-    pq.style.transform = `rotate(-2.5deg) scale(${lerp(0.85, 1, ease.outBack(clamp(k0 / 0.35)))})`;
+    // uzun alıntı tek satırda ekrandan taşmasın: kartı ekran genişliğine sığdır
+    if (n._fit == null) { const wpx = pq.offsetWidth || 0; n._fit = wpx > 940 ? 940 / wpx : 1; if (n._fit < 1) pq.style.transformOrigin = 'left center'; }
+    pq.style.transform = `rotate(-2.5deg) scale(${n._fit * lerp(0.85, 1, ease.outBack(clamp(k0 / 0.35)))})`;
     const w = clamp((k0 - 0.15) / Math.max(0.8, (g.text || '').length * 0.06));
     n.querySelector('.tx').style.clipPath = `inset(0 ${(1 - w) * 100}% 0 0)`;
   }

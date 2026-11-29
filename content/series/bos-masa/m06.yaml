@@ -131,7 +131,7 @@ scenes:
     time: day
     props: [tea, bm, two_teas]
     actors: { kemal: { pose: sit, spot: empty }, hamdi: { pose: sit, spot: across } }
-    shot: { type: pull, target: two_teas, from: { yaw: 0.15, pitch: 0.25, dist: 1.3 }, to: { yaw: 0.55, pitch: 0.32, dist: 4.2 } }
+    shot: { type: pull, target: two_teas, from: { yaw: 1.3, pitch: 0.22, dist: 2.4 }, to: { yaw: 1.5, pitch: 0.42, dist: 6.5 } }
     mood: triumph
     transition: zoom
     gfx:
