@@ -1,0 +1,41 @@
+47 Saniye — Bölüm 14: 47 Saniye · 75.0 sn
+=========================================
+
+Zaman kodları videodaki saniyedir (dk:sn). GÖRÜNTÜ satırları, o görüntünün başlaması gereken anı gösterir.
+
+00:00.00              ▸ GÖRÜNTÜ: İlk 2 saniye — Farların içinde, küçük bir kıza doğru atılan bir adam.
+00:00.00                 ♪ screech
+00:00.00                 ♪ braam
+00:00.10 – 00:01.95   ANLATICI: Bu sefer arabanın önüne ben atladım.
+00:02.30 – 00:16.38   ANLATICI: Başka bir adamın bedenindeyim. Altı gün önce bir araba beni öldürmeye çalışmıştı. Bu gece, Murat'ın kızını kurtarmak için önüne ben çıktım. Defne'yi kenara ittim. Sonra dünya bir kez daha döndü.
+00:16.38              ▸ GÖRÜNTÜ: Kerem, Defne'yi kenara iter. Darbe. Cam kırılır. Kerem asfalta savrulur. Araba bir konteynere çarpar.
+00:16.38                 ♪ carcrash
+00:16.68              ▸ GÖRÜNTÜ: Ayla ve ekibi arabayı sarar, Rüstem'i yere yatırır. Tespihi kopar; taneler asfalta dağılır.
+00:17.28                 ♪ scatter
+00:17.48                 ♪ carcrash
+00:18.40                 ♪ cuffs
+00:18.80 – 00:20.47   AYLA (kelepçeyi takarken): Kerem'in selamı var.
+00:20.83 – 00:23.30   RÜSTEM: Hangi Kerem? Polis şurada yatıyor.
+00:23.90 – 00:25.21   AYLA: O polis değil.
+00:25.57 – 00:34.99   ANLATICI: Rüstem'in tespihi koptu. Taneler asfalta dağıldı. İki yıllık av bitmişti. Ama benim için gece daha bitmemişti.
+00:34.99              ▸ GÖRÜNTÜ: Ambulans. Acil servis. Yan yana iki sedye: birinde Murat, ötekinde Kerem.
+00:34.99                 ♪ hospital
+00:34.99                 ♪ monitor
+00:35.71 – 00:46.34   ANLATICI: Aynı acil. Yan yana iki sedye. Altı gün önceki gibi. İki sedyenin arasından elimi uzattım ve kendi elimi tuttum.
+00:46.34              ▸ GÖRÜNTÜ: İki monitör aynı anda düz çizgiye geçer. Uzun bip sesi.
+00:46.34                 ♪ flatline
+00:47.54 – 00:48.67   DOKTOR: İkisi birden gidiyor!
+00:49.03 – 00:54.55   ANLATICI: Doktorlar bağırıyordu. Sesleri suyun altından geliyor gibiydi.
+00:54.55              ▸ GÖRÜNTÜ: Beyazlık. Sonsuz, beyaz bir koridor.
+00:54.55                 ♪ white
+00:55.27 – 01:00.84   ANLATICI: Beyazlığın içinde bir ses duydum. Kendi sesimdi. Ama konuşan Murat'tı.
+01:00.84              ▸ GÖRÜNTÜ: İki adam karşı karşıya: Kerem, Murat'ın yüzüyle; Murat, Kerem'in yüzüyle.
+01:01.66 – 01:02.61   MURAT (Kerem'in sesiyle): Onlara iyi bak.
+01:03.21 – 01:04.43   KEREM (Murat'ın sesiyle): Hayır. Bu sefer sen bakacaksın.
+01:04.43              ▸ GÖRÜNTÜ: İkisi birbirinin yanından geçer; her biri kendi yönüne yürür.
+01:05.45 – 01:10.89   ANLATICI: Kırk yedi saniye. Sonra bir monitör ötmeye başladı.
+01:10.89              ▸ GÖRÜNTÜ: Son 3 saniye — İki monitör: biri atıyor, öteki hâlâ düz.
+01:10.89                 ♪ flatline
+01:10.94                 ♪ monitor
+01:12.31 – 01:13.24   ANLATICI: Sadece biri.
+01:13.29                 ♪ monitor

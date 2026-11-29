@@ -5,13 +5,13 @@
       "title": "Yabancı",
       "tag": "47s-b01",
       "youtube_title": "Aynadaki adam ben değildim | 47 Saniye #1",
-      "duration": 79.709,
+      "duration": 75.428,
       "lines": 14,
       "hook": {
         "text": "Aynadaki adam ben değildim.",
         "start": 0.1,
-        "first_sentence_end": 1.48,
-        "end": 1.48,
+        "first_sentence_end": 1.4,
+        "end": 1.4,
         "speed": 0.988,
         "ok": true
       },
@@ -85,7 +85,7 @@
         },
         "12": {
           "wer": 0.0,
-          "heard": "Koridordaki televizyonda kendi fotoğrafımı gördüm. Rozetimle çekilmiş gülümseyen bir fotoğraf.",
+          "heard": "Koridordaki televizyonda kendi fotoğrafımı gördüm. Rozetimle çekilmiş, gülümseyen bir fotoğraf.",
           "bad": false,
           "attempt": 0
         },
@@ -112,17 +112,108 @@
       ]
     },
     {
+      "n": 2,
+      "title": "Siyah Kalem",
+      "tag": "47s-b02",
+      "youtube_title": "Telefon yüzümü tanıdı. Ben tanımıyordum | 47 Saniye #2",
+      "duration": 81.431,
+      "lines": 11,
+      "hook": {
+        "text": "Telefon yüzümü tanıdı. Ben tanımıyordum.",
+        "start": 0.1,
+        "first_sentence_end": 1.33,
+        "end": 3.5,
+        "speed": 0.988,
+        "ok": true
+      },
+      "chars": 860,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Telefon yüzümü tanıdı. Ben tanımıyordum.",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Başka bir adamın bedeninde uyandım. Ertesi gün kendi isteğimle taburcu oldum ve onun evine gittim. Zeynep yol boyunca tek kelime etmedi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "Telefonda dört ayrı kaçak bahis hesabı vardı. Dolapta rakı, duvarda bir yumruk izi. Bu evde herkes ses çıkarmadan yürüyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "Buzdolabında bir resim vardı. Anne, kız ve yüzü siyah kalemle karalanmış bir baba. O baba artık bendim. Defne resme baktığımı fark etti. Hemen odasına kaçtı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "Yatmadan önce kapısını çaldım.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "İyi geceler Defne.",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "Cevap vermedi. Bana ilk kez gören biri gibi baktı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.0,
+          "heard": "O gece kanepede yattım. Bu benim evim değildi. O kadın benim karım değildi ve ne olursa olsun öyle davranmayacaktım.",
+          "bad": false,
+          "attempt": 0
+        },
+        "9": {
+          "wer": 0.0,
+          "heard": "Gece ikide telefon titredi. Adı sadece R diye kayıtlı biri yazmıştı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "10": {
+          "wer": 0.0,
+          "heard": "Polis yaşıyor, iş bitmedi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "11": {
+          "wer": 0.0,
+          "heard": "Bu bir kaza değildi. Biri beni öldürtmek istemişti ve kullandığı el şimdi benimdi.",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "kerem",
+        "murat",
+        "rustem"
+      ]
+    },
+    {
       "n": 3,
       "title": "Tespih",
       "tag": "47s-b03",
       "youtube_title": "Ensemde bir el hissettim | 47 Saniye #3",
-      "duration": 79.299,
+      "duration": 75.77,
       "lines": 11,
       "hook": {
         "text": "Ensemde bir el hissettim.",
         "start": 0.1,
-        "first_sentence_end": 1.84,
-        "end": 1.84,
+        "first_sentence_end": 1.74,
+        "end": 1.74,
         "speed": 0.988,
         "ok": true
       },
@@ -160,7 +251,7 @@
         },
         "6": {
           "wer": 0.0,
-          "heard": "Arka koltuktaki adamı tanıdım. Rüstem… Kaçak bahis, tefecilik ve arkasında hiç kanıt bırakmayan bir adam. İki yıldır peşindeydim.",
+          "heard": "Arka koltuktaki adamı tanıdım. Rüstem kaçak bahis, tefecilik ve arkasında hiç kanıt bırakmayan bir adam. İki yıldır peşindeydim.",
           "bad": false,
           "attempt": 0
         },
@@ -178,7 +269,7 @@
         },
         "9": {
           "wer": 0.0,
-          "heard": "Polis yoğun bakımda. Kazadan bir hafta geçmeden ölecek. Taksiciler hastaneye de gider, değil mi? Yoksa kızını bir daha göremezsin.",
+          "heard": "Polis yoğun bakımda. Kazadan bir hafta geçmeden ölecek. Taksiciler hastaneye de gider değil mi? Yoksa kızını bir daha göremezsin.",
           "bad": false,
           "attempt": 0
         },
@@ -203,17 +294,109 @@
       ]
     },
     {
+      "n": 4,
+      "title": "Şüpheli",
+      "tag": "47s-b04",
+      "youtube_title": "Kendi cinayetimin şüphelisiydim | 47 Saniye #4",
+      "duration": 74.444,
+      "lines": 11,
+      "hook": {
+        "text": "Kendi cinayetimin şüphelisiydim.",
+        "start": 0.1,
+        "first_sentence_end": 1.84,
+        "end": 1.84,
+        "speed": 0.988,
+        "ok": true
+      },
+      "chars": 869,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Kendi cinayetimin şüphelisiydim.",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Başka bir adamın bedenindeyim. Karşımda yedi yıllık ortağım Ayla vardı ve beni tanımıyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "Kerem iki yıldır Rüstem'i araştırıyordu. O gece de onun bahis merkezini gözetliyordu. Sen Rüstem'e borçlusun ve gece üçte tam onun arabasına çarpıyorsun. Tesadüf mü?",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "Ona her şeyi anlatmak istedim ama ben komiserim diyen bir sarhoşa kim inanırdı? Üstelik Rüstem'in telefonunda Defne'nin fotoğrafı vardı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "Sarhoştum, hatırlamıyorum.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "Bu odada yüzlerce yalan dinlemiştim. İlk kez ben söylüyordum.",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "Ayla'nın sağ eli titriyordu. Ağlamamak için kendini sıktığında hep öyle olurdu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.105,
+          "heard": "Kerem ölürse seni ömür boyu içeride tutarım. Hakim seni adli kontrole bıraktı. Şehirden çıkmak yok. Ama ben seni bırakmadım.",
+          "bad": false,
+          "attempt": 0
+        },
+        "9": {
+          "wer": 0.0,
+          "heard": "Karşı kaldırımdaki siyah arabayı tanıdım.",
+          "bad": false,
+          "attempt": 0
+        },
+        "10": {
+          "wer": 0.0,
+          "heard": "Polisle güzel sohbet ettin mi evlat? Kızın okuldan çıktı. Bak bakalım kiminle?",
+          "bad": false,
+          "attempt": 0
+        },
+        "11": {
+          "wer": 0.0,
+          "heard": "Okul üç kilometre uzaktaydı.",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.01,
+      "roles": [
+        "ayla",
+        "kerem",
+        "murat",
+        "rustem"
+      ]
+    },
+    {
       "n": 5,
       "title": "Saklanan Şişe",
       "tag": "47s-b05",
       "youtube_title": "Koşuyordum. Bu beden koşamıyordu | 47 Saniye #5",
-      "duration": 88.947,
+      "duration": 84.326,
       "lines": 8,
       "hook": {
         "text": "Koşuyordum. Bu beden koşamıyordu.",
         "start": 0.1,
-        "first_sentence_end": 0.85,
-        "end": 3.52,
+        "first_sentence_end": 0.81,
+        "end": 3.33,
         "speed": 0.988,
         "ok": true
       },
@@ -233,7 +416,7 @@
         },
         "3": {
           "wer": 0.0,
-          "heard": "Beş yüz metrede ciğerlerim yandı. Rakı, sigara, yıllar... Bu bedenin de bir borcu vardı. Her adımda tek bir şey düşündüm. Ya geç kalırsam?",
+          "heard": "Beş yüz metrede ciğerlerim yandı. Rakı, sigara, yıllar… Bu bedeninde bir borcu vardı. Her adımda tek bir şey düşündüm: Ya geç kalırsam?",
           "bad": false,
           "attempt": 0
         },
@@ -245,7 +428,7 @@
         },
         "5": {
           "wer": 0.0,
-          "heard": "Kapıdaki görevli hiçbir şey görmemişti. Tayfun, Rüstem'in adamı. Cebinde hep şeker taşırdı. Mesaj açıktı. Kızına istediğim an dokunabilirim.",
+          "heard": "Kapıdaki görevli hiçbir şey görmemişti. Tayfun, Rüstem'in adamı. Cebinde hep şeker taşırdı. Mesaj açıktı: Kızına istediğim an dokunabilirim.",
           "bad": false,
           "attempt": 0
         },
@@ -272,6 +455,1111 @@
       "roles": [
         "defne",
         "kerem"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Söz",
+      "tag": "47s-b06",
+      "youtube_title": "Elimde bir şişe. Karşımda sekiz yaşında bir kız | 47 Saniye #6",
+      "duration": 75.255,
+      "lines": 13,
+      "hook": {
+        "text": "Elimde bir şişe. Karşımda sekiz yaşında bir kız.",
+        "start": 0.1,
+        "first_sentence_end": 1.06,
+        "end": 3.65,
+        "speed": 0.988,
+        "ok": true
+      },
+      "chars": 875,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Elimde bir şişe. Karşımda sekiz yaşında bir kız.",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Başka bir adamın bedenindeyim ve bu beden içmek istiyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "Bir daha yok.",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "Hep öyle diyorsun. Sonra yine içiyorsun.",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "Bu cümleyi tanıyordum. Ben de babama söylemiştim.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "Babam da içerdi. Odama hiç kapıyı çalmadan girerdi. O yüzden ben ömrüm boyunca her kapıyı çaldım. Bir gün baba olursam asla onun gibi olmayacağıma yemin ettim. Hiç baba olmadım. Ta ki üç gün öncesine kadar.",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "O gece mutfak zemininde titredim. Defne gidip yorganını getirdi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.0,
+          "heard": "Ertesi gün bu adamı düzeltmeye başladım. Bahis hesaplarını sildim. Tıraş oldum. Defne'nin aylardır kopuk duran bisiklet zincirini taktım. Bu eller motordan anlıyordu. En azından bir işe yarıyorlardı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "9": {
+          "wer": 0.0,
+          "heard": "İlk kez güldü.",
+          "bad": false,
+          "attempt": 0
+        },
+        "10": {
+          "wer": 0.0,
+          "heard": "On yıldır bu evde bir çivi çakmadın. Sen kimsin?",
+          "bad": false,
+          "attempt": 0
+        },
+        "11": {
+          "wer": 0.0,
+          "heard": "Bir an her şeyi anlatacaktım.",
+          "bad": false,
+          "attempt": 0
+        },
+        "12": {
+          "wer": 0.0,
+          "heard": "Kazada yaralanan Komiser Kerem Yaman komadan uyandı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "13": {
+          "wer": 0.0,
+          "heard": "Ben buradaydım. Peki benim bedenimde uyanan kimdi?",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "defne",
+        "kerem",
+        "murat",
+        "spiker",
+        "zeynep"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Merdiven",
+      "tag": "47s-b07",
+      "youtube_title": "Bedenim sigara içiyordu | 47 Saniye #7",
+      "duration": 83.208,
+      "lines": 13,
+      "hook": {
+        "text": "Bedenim sigara içiyordu.",
+        "start": 0.1,
+        "first_sentence_end": 1.61,
+        "end": 2.66,
+        "speed": 0.988,
+        "ok": true
+      },
+      "chars": 865,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Bedenim sigara içiyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Ben hayatımda hiç sigara içmedim. Başka bir adamın bedenindeyim ve şimdi kendi bedenimle göz gözeydim.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "Polis uyandı evlat. Konuşmadan bitireceksin. Bu gece",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "Rüstem'in adamları hastanenin önünde bekliyordu. İçeri girdim. Kendimi öldürmeye değil, kendimi görmeye. Kendi odamın kapısında bir polis bekliyordu. Ama yangın merdiveninden sigara kokusu geliyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "Sen benim yüzümü taşıyorsun.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "Kendi sesimi ilk kez dışarıdan duydum. Korkuyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "Uyandığımda kapıda polis vardı. Beni tutuklamak için değil, korumak için.",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.0,
+          "heard": "Neden çarptın bana?",
+          "bad": false,
+          "attempt": 0
+        },
+        "9": {
+          "wer": 0.0,
+          "heard": "Rüstem borcumu silecekti. Yapmazsam kızıma. Sadece çarpacaktım. Ölmeni istemedim. Ver bedenimi. Onlar benim ailem.",
+          "bad": false,
+          "attempt": 0
+        },
+        "10": {
+          "wer": 0.0,
+          "heard": "Kızın senden korkuyor Murat.",
+          "bad": false,
+          "attempt": 0
+        },
+        "11": {
+          "wer": 0.0,
+          "heard": "Kendi yüzümde daha önce hiç görmediğim bir ifade vardı. Utanç.",
+          "bad": false,
+          "attempt": 0
+        },
+        "12": {
+          "wer": 0.0,
+          "heard": "Rüstem bana güvenmemişti. Bir yedek planı vardı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "13": {
+          "wer": 0.0,
+          "heard": "Merdivenden biri çıkıyordu. Elinde bir şırınga vardı.",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "kerem",
+        "murat",
+        "rustem"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "İhbar",
+      "tag": "47s-b08",
+      "youtube_title": "Bu beden dövüşmeyi bilmiyordu. Ama ben biliyordum | 47 Saniye #8",
+      "duration": 78.122,
+      "lines": 11,
+      "hook": {
+        "text": "Bu beden dövüşmeyi bilmiyordu. Ama ben biliyordum.",
+        "start": 0.1,
+        "first_sentence_end": 1.93,
+        "end": 3.99,
+        "speed": 0.988,
+        "ok": true
+      },
+      "chars": 851,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Bu beden dövüşmeyi bilmiyordu ama ben biliyordum.",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Başka bir adamın bedenindeyim ve kendi bedenimi onu öldürmeye gelen adamdan korumak zorundaydım.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "Tayfun benden iki kat iriydi ama yirmi yıllık polislik bana tek bir şey öğretmişti: Güçlü olan değil, önce düşünen kazanır.",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "Onun ağırlığını kendisine karşı kullandım. Şırınga merdivenden aşağı yuvarlandı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "Tayfun kaçtı. Peşinden koşmak istedim. Bu beden izin vermedi. Ciğerlerim yanıyordu. Dizlerim titriyordu ama kendi bedenim hâlâ nefes alıyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "Kıpırdama. Yere yat.",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "Tek kelime etse yeterdi. Bu adam beni kurtardı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.0,
+          "heard": "Bekledim. O tek kelimeyi bekledim.",
+          "bad": false,
+          "attempt": 0
+        },
+        "9": {
+          "wer": 0.0,
+          "heard": "Bu adam beni öldürmeye geldi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "10": {
+          "wer": 0.0,
+          "heard": "Gözlerinde korkudan başka bir şey de vardı: Kıskançlık. Günlerdir onun kızına iyi geceler diyen bendim. Polis bedeninde güvendeydi ve bunu kaybetmek istemiyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "11": {
+          "wer": 0.0,
+          "heard": "Kendi bedenimi kurtardım ve kendi bedenim beni ihbar etti.",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "kerem",
+        "memur"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Kuzguncuk",
+      "tag": "47s-b09",
+      "youtube_title": "Ortağıma tek bir kelime söyledim. Yüzü bembeyaz oldu | 47 Saniye #9",
+      "duration": 77.061,
+      "lines": 18,
+      "hook": {
+        "text": "Ortağıma tek bir kelime söyledim. Yüzü bembeyaz oldu.",
+        "start": 0.1,
+        "first_sentence_end": 1.8,
+        "end": 3.48,
+        "speed": 0.988,
+        "ok": true
+      },
+      "chars": 851,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Ortağıma tek bir kelime söyledim. Yüzü bembeyaz oldu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Başka bir adamın bedenindeyim. Kendi bedenim beni ihbar etti. Tek şansım Ayla'ydı ama onun gözünde ben ortağını yoğun bakıma sokan sarhoştum.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "Kerem diyor ki: \"Onu öldürmeye geldin. Bir kere yetmedi mi?\"",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "O Kerem değil Ayla.",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "Kuzguncuk.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "Operasyonlarda başımız beladaysa kullandığımız şifre. İkimizden başka kimse bilmezdi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "Bunu sana kim söyledi? Kerem'e ne yaptınız?",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.0,
+          "heard": "Babanın cenazesinde ağlamadın ama köpeğin Paşa öldüğünde arabada iki saat ağladın. Ben de \"Bu bizim sırrımız\" dedim.",
+          "bad": false,
+          "attempt": 0
+        },
+        "9": {
+          "wer": 0.0,
+          "heard": "Sus.",
+          "bad": false,
+          "attempt": 0
+        },
+        "10": {
+          "wer": 0.0,
+          "heard": "Kuzguncuk?",
+          "bad": false,
+          "attempt": 0
+        },
+        "11": {
+          "wer": 0.0,
+          "heard": "Ne? Semt mi? Siz kimdiniz hanımefendi?",
+          "bad": false,
+          "attempt": 0
+        },
+        "12": {
+          "wer": 0.0,
+          "heard": "Şırıngada Tayfun'un parmak izi çıktı. Serbestsin.",
+          "bad": false,
+          "attempt": 0
+        },
+        "13": {
+          "wer": 0.0,
+          "heard": "Kerem.",
+          "bad": false,
+          "attempt": 0
+        },
+        "14": {
+          "wer": 0.0,
+          "heard": "Yedi yıllık ortağım beş gün sonra ilk kez beni gördü.",
+          "bad": false,
+          "attempt": 0
+        },
+        "15": {
+          "wer": 0.0,
+          "heard": "Bunu kimseye anlatamam. Kimse inanmaz.",
+          "bad": false,
+          "attempt": 0
+        },
+        "16": {
+          "wer": 0.0,
+          "heard": "Biliyorum. Ben de inanmıyorum.",
+          "bad": false,
+          "attempt": 0
+        },
+        "17": {
+          "wer": 0.0,
+          "heard": "Ne demek kaçtı?",
+          "bad": false,
+          "attempt": 0
+        },
+        "18": {
+          "wer": 0.0,
+          "heard": "Benim bedenim hastaneden kaçmıştı ve nereye gittiğini biliyordum.",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "ayla",
+        "kerem",
+        "murat"
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Kapıdaki Yüz",
+      "tag": "47s-b10",
+      "youtube_title": "Kapıda benim yüzüm vardı | 47 Saniye #10",
+      "duration": 78.985,
+      "lines": 14,
+      "hook": {
+        "text": "Kapıda benim yüzüm vardı.",
+        "start": 0.1,
+        "first_sentence_end": 1.52,
+        "end": 1.52,
+        "speed": 0.988,
+        "ok": true
+      },
+      "chars": 889,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Kapıda benim yüzüm vardı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Başka bir adamın bedenindeyim ve o adam benim bedenimle karısının kapısındaydı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "Merdivenden çıkarken sesini duydum. Kapıyı yumrukluyordu. Murat'ın bu evde bildiği tek kapı çalma şekli buydu. Merdivenleri ikişer ikişer çıktım. Bu beden artık beni dinliyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "Komiserim. Kocam yüzünden mi geldiniz?",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "Zeynep. Benim. Murat. Evinde kalan o adam ben değilim.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "Ne saçmalıyorsunuz? Kocamı dün gece sizin yüzünüzden gözaltına aldılar.",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "Defne doğduğunda kulağına bir şey fısıldadım. Sadece sen duydun. Baban seni hiç üzmeyecek.",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.0,
+          "heard": "Bunu kimseye söylemedim.",
+          "bad": false,
+          "attempt": 0
+        },
+        "9": {
+          "wer": 0.0,
+          "heard": "Murat o sözü hiç tutmamıştı ama Zeynep o fısıltıyı hiç unutmamıştı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "10": {
+          "wer": 0.0,
+          "heard": "Bana bak Zeynep. Gözlerime bak.",
+          "bad": false,
+          "attempt": 0
+        },
+        "11": {
+          "wer": 0.0,
+          "heard": "Kendi gözlerim bir kadına yalvarıyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "12": {
+          "wer": 0.0,
+          "heard": "Dün bana \"Sen kimsin?\" diye sormuştu. Cevap şimdi kapısındaydı",
+          "bad": false,
+          "attempt": 0
+        },
+        "13": {
+          "wer": 0.0,
+          "heard": "ve koridorun ucunda her şeyi duyan biri vardı. Elindeki boya kalemleri yere düştü.",
+          "bad": false,
+          "attempt": 0
+        },
+        "14": {
+          "wer": 0.0,
+          "heard": "Hanginiz benim kocam?",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "kerem",
+        "zeynep"
+      ]
+    },
+    {
+      "n": 11,
+      "title": "Seçim",
+      "tag": "47s-b11",
+      "youtube_title": "Hanginiz benim kocam? | 47 Saniye #11",
+      "duration": 82.268,
+      "lines": 12,
+      "hook": {
+        "text": "Hanginiz benim kocam?",
+        "start": 0.1,
+        "first_sentence_end": 1.04,
+        "end": 1.04,
+        "speed": 0.998,
+        "ok": true
+      },
+      "chars": 839,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Hanginiz benim kocam?",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Başka bir adamın bedenindeyim ve gerçek kocası benim bedenimde karşısında duruyordu. Kimse cevap veremedi. Cevabı Defne verdi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "Babasının yanından geçti ve benim elimi tuttu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "Kendi yüzümün ağladığını ilk kez gördüm. Ben hiç ağlamazdım ama yüzüm ağlamayı biliyormuş.",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "Zeynep'e her şeyi anlattım. Kazayı, kırk yedi saniyeyi, Rüstem'i, bu evdeki her geceyi kanepede geçirdiğimi ve ona bir kez bile karım demediğimi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "Neden daha önce söylemedin?",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "İnanır mıydın?",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.0,
+          "heard": "Buzdolabında yeni bir resim vardı. Babanın yüzü bu sefer karalanmamıştı. Gülüyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "9": {
+          "wer": 0.0,
+          "heard": "Beni hiç böyle çizmedi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "10": {
+          "wer": 0.0,
+          "heard": "Rüstem'i bitirelim. Benim borcum, benim hesabım.",
+          "bad": false,
+          "attempt": 0
+        },
+        "11": {
+          "wer": 0.0,
+          "heard": "Rüstem'in süresi yarın doluyordu. Bir günümüz daha var sanıyordum. Defne bisikletiyle köşeyi döndü. Üç saniye gözümün önünden kayboldu. Sadece üç saniye.",
+          "bad": false,
+          "attempt": 0
+        },
+        "12": {
+          "wer": 0.0,
+          "heard": "Bisiklet yerdeydi. Tekerlek hâlâ dönüyordu. Defne yoktu.",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "kerem",
+        "murat",
+        "zeynep"
+      ]
+    },
+    {
+      "n": 12,
+      "title": "Ayna",
+      "tag": "47s-b12",
+      "youtube_title": "Kendi evime hırsız gibi girdim | 47 Saniye #12",
+      "duration": 80.433,
+      "lines": 12,
+      "hook": {
+        "text": "Kendi evime hırsız gibi girdim.",
+        "start": 0.1,
+        "first_sentence_end": 1.8,
+        "end": 1.8,
+        "speed": 0.988,
+        "ok": true
+      },
+      "chars": 876,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Kendi evime hırsız gibi girdim.",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Başka bir adamın bedenindeyim ve Rüstem bu adamın kızını kaçırmıştı. Yedek anahtarımı hep sayaç dolabında saklardım.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "Tayfun'a el kaldırdın evlat. Polisle merdivende fısıldaştın. Demek onu bana getirebilirsin. Polisi ve defterini getir. Gece yarısı, eski tersane. Tek bir mavi ışık görürsem...",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "Zeynep yanımda sesini çıkarmadan ağlıyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "İki yıldır her şeyi o deftere yazmıştım. Rüstem'in bütün ağı o defterdeydi ve onu nereye sakladığımı dünyada bir tek ben biliyordum.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "Kendi aynamda bir yabancı vardı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "Her sayfanın fotoğrafını Ayla'ya verdim. Ayla da defterin sırtına bir mikrofon gizledi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.0,
+          "heard": "Kuzguncuk dediğin an içerideyiz. Ama bu çılgınlık Kerem.",
+          "bad": false,
+          "attempt": 0
+        },
+        "9": {
+          "wer": 0.0,
+          "heard": "Başka yolu yok.",
+          "bad": false,
+          "attempt": 0
+        },
+        "10": {
+          "wer": 0.0,
+          "heard": "Polisi istiyor. Polis benim. Ben de geliyorum.",
+          "bad": false,
+          "attempt": 0
+        },
+        "11": {
+          "wer": 0.0,
+          "heard": "Tersanenin her köşesinde bir adam vardı. Rüstem yalnız gelmezdi. Üstümüzü aradılar. Defteri aramadılar.",
+          "bad": false,
+          "attempt": 0
+        },
+        "12": {
+          "wer": 0.0,
+          "heard": "Önce polis evlat. Kendi elinle",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "ayla",
+        "kerem",
+        "murat",
+        "rustem"
+      ]
+    },
+    {
+      "n": 13,
+      "title": "Namlu",
+      "tag": "47s-b13",
+      "youtube_title": "Namlunun ucunda kendi yüzüm vardı | 47 Saniye #13",
+      "duration": 78.272,
+      "lines": 15,
+      "hook": {
+        "text": "Namlunun ucunda kendi yüzüm vardı.",
+        "start": 0.1,
+        "first_sentence_end": 1.94,
+        "end": 1.94,
+        "speed": 1.2,
+        "ok": true
+      },
+      "chars": 877,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Namlunun ucunda kendi yüzüm vardı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Başka bir adamın bedenindeyim ve bu adamın kızını kurtarmak için kendi bedenimi vurmam isteniyordu. Rüstem hiçbir zaman kendi eliyle öldürmezdi. Arkasında kanıt bırakmazdı. Polisi ben vuracaktım. Hapse ben girecektim. Onun elleri yine temiz kalacaktı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "Vur kızımı kurtar.",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "Baba.",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "İkimiz de aynı anda döndük. Biri onun gerçek babasıydı, diğeri günlerdir ona iyi geceler diyen adam.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "Kuzguncuk.",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "Ne dedin?",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.0,
+          "heard": "Ayla'yla anlaştığımız kelime. Defterin sırtındaki mikrofon onu duydu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "9": {
+          "wer": 0.0,
+          "heard": "Polis silahları bırakın.",
+          "bad": false,
+          "attempt": 0
+        },
+        "10": {
+          "wer": 0.0,
+          "heard": "Tayfun'un namlusu Defne'ye döndü. Benim bedenim benden önce koştu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "11": {
+          "wer": 0.0,
+          "heard": "Bu beden altı gündür tek damla içmemişti ve yıllardır ilk kez eli titremedi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "12": {
+          "wer": 0.0,
+          "heard": "Kurşun benim göğsüme girdi ama acıyı başka bir adam çekti.",
+          "bad": false,
+          "attempt": 0
+        },
+        "13": {
+          "wer": 0.0,
+          "heard": "Baba.",
+          "bad": false,
+          "attempt": 0
+        },
+        "14": {
+          "wer": 0.0,
+          "heard": "Benim yüzüme baba dedi. Bu sefer doğru adama",
+          "bad": false,
+          "attempt": 0
+        },
+        "15": {
+          "wer": 0.0,
+          "heard": "ve Rüstem'in arabası doğruca üstümüze geliyordu.",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "ayla",
+        "defne",
+        "kerem",
+        "murat",
+        "rustem"
+      ]
+    },
+    {
+      "n": 14,
+      "title": "47 Saniye",
+      "tag": "47s-b14",
+      "youtube_title": "Bu sefer arabanın önüne ben atladım | 47 Saniye #14",
+      "duration": 75.044,
+      "lines": 14,
+      "hook": {
+        "text": "Bu sefer arabanın önüne ben atladım.",
+        "start": 0.1,
+        "first_sentence_end": 1.95,
+        "end": 1.95,
+        "speed": 1.133,
+        "ok": true
+      },
+      "chars": 818,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Bu sefer arabanın önüne ben atladım.",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Başka bir adamın bedenindeyim. Altı gün önce bir araba beni öldürmeye çalışmıştı. Bu gece Murat'ın kızını kurtarmak için önüne ben çıktım. Defne'yi kenara ittim. Sonra dünya bir kez daha döndü.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "Kerem'in selamı var.",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "Hangi Kerem? Polis şurada yatıyor.",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "O polis değil.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "Rüstem'in tespihi koptu. Taneler asfalta dağıldı. İki yıllık av bitmişti. Ama benim için gece daha bitmemişti.",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "Aynı acil. Yan yana iki sedye. Altı gün önceki gibi. İki sedyenin arasından elimi uzattım ve kendi elimi tuttum.",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.0,
+          "heard": "İkisi birden gidiyor.",
+          "bad": false,
+          "attempt": 0
+        },
+        "9": {
+          "wer": 0.0,
+          "heard": "Doktorlar bağırıyordu. Sesleri suyun altından geliyor gibiydi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "10": {
+          "wer": 0.0,
+          "heard": "Beyazlığın içinde bir ses duydum. Kendi sesimdi. Ama konuşan Murat'tı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "11": {
+          "wer": 0.0,
+          "heard": "Onlara iyi bak.",
+          "bad": false,
+          "attempt": 0
+        },
+        "12": {
+          "wer": 0.0,
+          "heard": "Hayır, bu sefer sen bakacaksın.",
+          "bad": false,
+          "attempt": 0
+        },
+        "13": {
+          "wer": 0.0,
+          "heard": "Kırk yedi saniye. Sonra bir monitör ötmeye başladı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "14": {
+          "wer": 0.0,
+          "heard": "Sadece biri.",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "ayla",
+        "doktor",
+        "kerem",
+        "murat",
+        "rustem"
+      ]
+    },
+    {
+      "n": 15,
+      "title": "Kapıyı Çalan Adam",
+      "tag": "47s-b15",
+      "youtube_title": "Aynadaki adam bu sefer bendim | 47 Saniye #15",
+      "duration": 87.863,
+      "lines": 15,
+      "hook": {
+        "text": "Aynadaki adam bu sefer bendim.",
+        "start": 0.1,
+        "first_sentence_end": 1.83,
+        "end": 1.83,
+        "speed": 0.988,
+        "ok": true
+      },
+      "chars": 961,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Aynadaki adam bu sefer bendim.",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Başka bir adamın bedeninde altı gün yaşadım. O gece ikinci monitör on bir saniye geç öttü. İkimiz de kendi bedenimize dönmüştük.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "Göğsümde bir kurşun yarası var. Başka bir adamın kızı için aldığı kurşun. Murat'ın bedeninde de benim izim kaldı. O gece önüne atladığım arabanın izi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "Murat altı gündür ayık bir bedende uyandı. İlk altı günü ben tuttum, gerisini o tutuyor.",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "Uyanır uyanmaz Ayla'ya her şeyi anlattı. Kazayı, Rüstem'i, kendini. Rüstem'in defteri bütün ağı çökertti. Murat ise şimdi parmaklıklar ardında. Kendi ayağıyla gitti. Zeynep henüz affetmedi ama her görüş gününde orada.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "İlk görüş günü telefonu kaldırmadan önce bir şey yaptı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "Kapıyı çaldı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.0,
+          "heard": "Defne bir an dondu. Babası hayatında ilk kez kapısını çalıyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "9": {
+          "wer": 0.0,
+          "heard": "Biliyor musun, ilk gün anlamıştım.",
+          "bad": false,
+          "attempt": 0
+        },
+        "10": {
+          "wer": 0.0,
+          "heard": "Neyi?",
+          "bad": false,
+          "attempt": 0
+        },
+        "11": {
+          "wer": 0.0,
+          "heard": "Kapımı çaldın. Babam hiç çalmazdı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "12": {
+          "wer": 0.0,
+          "heard": "Neden kimseye söylemedin?",
+          "bad": false,
+          "attempt": 0
+        },
+        "13": {
+          "wer": 0.0,
+          "heard": "Gidersin diye korktum.",
+          "bad": false,
+          "attempt": 0
+        },
+        "14": {
+          "wer": 0.0,
+          "heard": "Ama artık babam da çalıyor.",
+          "bad": false,
+          "attempt": 0
+        },
+        "15": {
+          "wer": 0.0,
+          "heard": "Bir adamın hayatını düzeltmeye çalıştım. Meğer düzelen benmişim.",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "defne",
+        "kerem"
+      ]
+    },
+    {
+      "n": 16,
+      "title": "2. Sezon",
+      "tag": "47s-b16",
+      "youtube_title": "Kerem... acilde bir adam uyanmış. Kendini başka biri sanıyor | 47 Saniye",
+      "duration": 9.445,
+      "lines": 1,
+      "hook": {
+        "text": "Kerem... acilde bir adam uyanmış. Kendini başka biri sanıyor.",
+        "start": 0.1,
+        "first_sentence_end": 0.72,
+        "end": 6.85,
+        "speed": 0.998,
+        "ok": true
+      },
+      "chars": 61,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Kerem. Acilde bir adam uyanmış. Kendini başka biri sanıyor",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "ayla"
       ]
     }
   ],
@@ -402,8 +1690,8 @@
   },
   "credits": {
     "tier": "starter",
-    "remaining": 24448,
+    "remaining": 19944,
     "limit": 30009,
-    "used_this_run": 762
+    "used_this_run": 4504
   }
 }

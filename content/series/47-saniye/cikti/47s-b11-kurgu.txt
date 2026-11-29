@@ -1,0 +1,35 @@
+47 Saniye — Bölüm 11: Seçim · 82.3 sn
+=====================================
+
+Zaman kodları videodaki saniyedir (dk:sn). GÖRÜNTÜ satırları, o görüntünün başlaması gereken anı gösterir.
+
+00:00.00              ▸ GÖRÜNTÜ: İlk 2 saniye — Zeynep, iki adamın arasında, gözleri dolu.
+00:00.00                 ♪ braam
+00:00.00                 ♪ heartbeat
+00:00.10 – 00:01.04   ZEYNEP: Hanginiz benim kocam?
+00:01.44 – 00:12.30   ANLATICI: Başka bir adamın bedenindeyim. Ve gerçek kocası, benim bedenimde karşısında duruyordu. Kimse cevap veremedi. Cevabı Defne verdi.
+00:12.30              ▸ GÖRÜNTÜ: Defne koridordan yavaşça yürür. Kerem'in bedenindeki babasının yanından geçer ve Kerem'in elini tutar.
+00:12.30                 ♪ footsteps
+00:13.32 – 00:16.82   ANLATICI: Babasının yanından geçti. Ve benim elimi tuttu.
+00:16.82              ▸ GÖRÜNTÜ: Kerem'in yüzünden (içinde Murat) bir damla yaş süzülür.
+00:16.87                 ♪ musicbox
+00:17.74 – 00:26.02   ANLATICI: Kendi yüzümün ağladığını ilk kez gördüm. Ben hiç ağlamazdım. Ama yüzüm ağlamayı biliyormuş.
+00:26.02              ▸ GÖRÜNTÜ: Mutfak masası. Kerem anlatıyor; Zeynep ve Murat dinliyor.
+00:26.74 – 00:41.14   ANLATICI: Zeynep'e her şeyi anlattım. Kazayı. Kırk yedi saniyeyi. Rüstem'i. Bu evdeki her geceyi kanepede geçirdiğimi. Ve ona bir kez bile “karım” demediğimi.
+00:41.50 – 00:42.66   ZEYNEP: Neden daha önce söylemedin?
+00:43.02 – 00:43.85   KEREM (Murat'ın sesiyle): İnanır mıydın?
+00:43.85              ▸ GÖRÜNTÜ: Murat buzdolabına bakar. Karalanmış eski resmin yanında yeni bir resim: bisikletli bir kız ve gülen bir baba.
+00:44.77 – 00:51.09   ANLATICI: Buzdolabında yeni bir resim vardı. Babanın yüzü bu sefer karalanmamıştı. Gülüyordu.
+00:51.69 – 00:54.37   MURAT (Kerem'in sesiyle): Beni hiç böyle çizmedi.
+00:54.37              ▸ GÖRÜNTÜ: Murat, Kerem'e döner. Sesi sert ama ilk kez korkusuz.
+00:54.99 – 00:59.79   MURAT: Rüstem'i bitirelim. Benim borcum, benim hesabım.
+00:59.79              ▸ GÖRÜNTÜ: GÜN 6, sabah. Park yolu. Defne bisikletiyle önde, Kerem yirmi metre arkada.
+00:59.79                 ♪ park
+01:00.29                 ♪ bell
+01:00.61 – 01:12.33   ANLATICI: Rüstem'in süresi yarın doluyordu. Bir günümüz daha var sanıyordum. Defne bisikletiyle köşeyi döndü. Üç saniye gözümün önünden kayboldu. Sadece üç saniye.
+01:08.34                 ♪ ticks
+01:12.33              ▸ GÖRÜNTÜ: Köşe. Bisiklet yerde. Ön tekerlek hâlâ dönüyor. Uzakta bir minibüs hızla uzaklaşıyor.
+01:12.33                 ♪ engine
+01:12.63                 ♪ wheel
+01:12.83              ▸ GÖRÜNTÜ: Son 3 saniye — Dönen tekerleğin yakın planı.
+01:13.55 – 01:19.67   ANLATICI: Bisiklet yerdeydi. Tekerlek hâlâ dönüyordu. Defne yoktu.

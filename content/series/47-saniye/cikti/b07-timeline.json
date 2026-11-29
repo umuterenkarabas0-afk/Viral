@@ -1,0 +1,1005 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Bedenim sigara içiyordu.",
+   "start": 0.1,
+   "end": 2.6566037735849055,
+   "display_words": [
+    "Bedenim",
+    "sigara",
+    "içiyordu."
+   ],
+   "word_spans": [
+    [
+     0.1,
+     0.5490566037735849
+    ],
+    [
+     0.6254716981132076,
+     0.9547169811320755
+    ],
+    [
+     0.9867924528301886,
+     1.6113207547169812
+    ]
+   ],
+   "fx": null,
+   "hook": true,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.988,
+   "attempt": 0
+  },
+  {
+   "i": 1,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Ben hayatımda hiç sigara içmedim. Başka bir adamın bedenindeyim. Ve şimdi kendi bedenimle göz gözeydim.",
+   "start": 3.0066037735849056,
+   "end": 11.220754716981133,
+   "display_words": [
+    "Ben",
+    "hayatımda",
+    "hiç",
+    "sigara",
+    "içmedim.",
+    "Başka",
+    "bir",
+    "adamın",
+    "bedenindeyim.",
+    "Ve",
+    "şimdi",
+    "kendi",
+    "bedenimle",
+    "göz",
+    "gözeydim."
+   ],
+   "word_spans": [
+    [
+     3.0066037735849056,
+     3.2150943396226412
+    ],
+    [
+     3.269811320754717,
+     3.992452830188679
+    ],
+    [
+     4.167924528301887,
+     4.50754716981132
+    ],
+    [
+     4.562264150943396,
+     4.890566037735849
+    ],
+    [
+     4.933962264150943,
+     5.3726415094339615
+    ],
+    [
+     6.194339622641509,
+     6.533018867924528
+    ],
+    [
+     6.566037735849056,
+     6.69811320754717
+    ],
+    [
+     6.741509433962264,
+     7.004716981132075
+    ],
+    [
+     7.059433962264151,
+     7.661320754716981
+    ],
+    [
+     8.756603773584905,
+     8.920754716981133
+    ],
+    [
+     8.99811320754717,
+     9.4688679245283
+    ],
+    [
+     9.644339622641509,
+     9.96132075471698
+    ],
+    [
+     10.00566037735849,
+     10.433018867924527
+    ],
+    [
+     10.498113207547169,
+     10.716981132075471
+    ],
+    [
+     10.771698113207545,
+     11.220754716981133
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 2,
+   "who": "RÜSTEM",
+   "role": "rustem",
+   "text": "Polis uyandı, evlat. Konuşmadan bitireceksin. Bu gece.",
+   "start": 11.940754716981132,
+   "end": 15.750754716981133,
+   "display_words": [
+    "Polis",
+    "uyandı,",
+    "evlat.",
+    "Konuşmadan",
+    "bitireceksin.",
+    "Bu",
+    "gece."
+   ],
+   "word_spans": [
+    [
+     11.940754716981132,
+     12.335754716981132
+    ],
+    [
+     12.416754716981131,
+     12.764754716981132
+    ],
+    [
+     12.811754716981133,
+     13.252754716981132
+    ],
+    [
+     13.345754716981132,
+     14.030754716981132
+    ],
+    [
+     14.088754716981132,
+     14.784754716981132
+    ],
+    [
+     14.877754716981132,
+     15.017754716981132
+    ],
+    [
+     15.063754716981133,
+     15.423754716981133
+    ]
+   ],
+   "fx": "phone",
+   "hook": false,
+   "cliff": false,
+   "voice_note": "RÜSTEM (telefonda)",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.92,
+   "attempt": 0
+  },
+  {
+   "i": 3,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Rüstem'in adamları hastanenin önünde bekliyordu. İçeri girdim. Kendimi öldürmeye değil... kendimi görmeye. Kendi odamın kapısında bir polis bekliyordu. Ama yangın merdiveninden sigara kokusu geliyordu.",
+   "start": 16.110754716981134,
+   "end": 33.99754716981133,
+   "display_words": [
+    "Rüstem'in",
+    "adamları",
+    "hastanenin",
+    "önünde",
+    "bekliyordu.",
+    "İçeri",
+    "girdim.",
+    "Kendimi",
+    "öldürmeye",
+    "değil...",
+    "kendimi",
+    "görmeye.",
+    "Kendi",
+    "odamın",
+    "kapısında",
+    "bir",
+    "polis",
+    "bekliyordu.",
+    "Ama",
+    "yangın",
+    "merdiveninden",
+    "sigara",
+    "kokusu",
+    "geliyordu."
+   ],
+   "word_spans": [
+    [
+     16.110754716981134,
+     16.614528301886793
+    ],
+    [
+     16.66924528301887,
+     17.129622641509435
+    ],
+    [
+     17.17301886792453,
+     17.753207547169815
+    ],
+    [
+     17.83056603773585,
+     18.137169811320756
+    ],
+    [
+     18.18056603773585,
+     18.881509433962265
+    ],
+    [
+     20.16358490566038,
+     20.55792452830189
+    ],
+    [
+     20.601320754716983,
+     20.99566037735849
+    ],
+    [
+     22.27679245283019,
+     22.748490566037738
+    ],
+    [
+     22.813584905660377,
+     23.31735849056604
+    ],
+    [
+     23.394716981132078,
+     23.766415094339624
+    ],
+    [
+     24.906037735849058,
+     25.355094339622642
+    ],
+    [
+     25.40981132075472,
+     25.924905660377362
+    ],
+    [
+     27.20603773584906,
+     27.523962264150946
+    ],
+    [
+     27.55603773584906,
+     27.863584905660378
+    ],
+    [
+     27.918301886792456,
+     28.399433962264155
+    ],
+    [
+     28.45415094339623,
+     28.57490566037736
+    ],
+    [
+     28.64094339622642,
+     28.8711320754717
+    ],
+    [
+     28.93622641509434,
+     29.593773584905662
+    ],
+    [
+     29.988113207547173,
+     30.240000000000002
+    ],
+    [
+     30.30603773584906,
+     30.656037735849058
+    ],
+    [
+     30.710754716981135,
+     31.356981132075475
+    ],
+    [
+     31.423018867924533,
+     31.707924528301888
+    ],
+    [
+     31.751320754716986,
+     32.03622641509434
+    ],
+    [
+     32.090943396226415,
+     32.68245283018868
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 4,
+   "who": "MURAT",
+   "role": "kerem",
+   "text": "Sen... benim yüzümü taşıyorsun.",
+   "start": 34.91754716981132,
+   "end": 37.67792452830189,
+   "display_words": [
+    "Sen...",
+    "benim",
+    "yüzümü",
+    "taşıyorsun."
+   ],
+   "word_spans": [
+    [
+     34.91754716981132,
+     35.366603773584906
+    ],
+    [
+     36.428867924528305,
+     36.69207547169811
+    ],
+    [
+     36.768490566037734,
+     37.075094339622645
+    ],
+    [
+     37.119433962264154,
+     37.67792452830189
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": "MURAT (Kerem'in sesiyle)",
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 5,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Kendi sesimi ilk kez dışarıdan duydum. Korkuyordu.",
+   "start": 38.037924528301886,
+   "end": 42.06811320754717,
+   "display_words": [
+    "Kendi",
+    "sesimi",
+    "ilk",
+    "kez",
+    "dışarıdan",
+    "duydum.",
+    "Korkuyordu."
+   ],
+   "word_spans": [
+    [
+     38.037924528301886,
+     38.35584905660377
+    ],
+    [
+     38.399245283018864,
+     38.750188679245284
+    ],
+    [
+     38.87,
+     39.06716981132075
+    ],
+    [
+     39.08981132075472,
+     39.27566037735849
+    ],
+    [
+     39.34169811320755,
+     39.86716981132076
+    ],
+    [
+     39.91056603773585,
+     40.228490566037735
+    ],
+    [
+     41.247358490566036,
+     42.06811320754717
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 6,
+   "who": "MURAT",
+   "role": "kerem",
+   "text": "Uyandığımda kapıda polis vardı. Beni tutuklamak için değil... korumak için.",
+   "start": 42.42811320754717,
+   "end": 48.562075471698115,
+   "display_words": [
+    "Uyandığımda",
+    "kapıda",
+    "polis",
+    "vardı.",
+    "Beni",
+    "tutuklamak",
+    "için",
+    "değil...",
+    "korumak",
+    "için."
+   ],
+   "word_spans": [
+    [
+     42.42811320754717,
+     43.22811320754717
+    ],
+    [
+     43.30452830188679,
+     43.6111320754717
+    ],
+    [
+     43.665849056603776,
+     43.917735849056605
+    ],
+    [
+     43.98377358490566,
+     44.32339622641509
+    ],
+    [
+     45.253584905660375,
+     45.49509433962264
+    ],
+    [
+     45.52811320754717,
+     46.03188679245283
+    ],
+    [
+     46.07528301886792,
+     46.28377358490566
+    ],
+    [
+     46.338490566037734,
+     46.66679245283019
+    ],
+    [
+     47.79509433962264,
+     48.232830188679245
+    ],
+    [
+     48.28754716981132,
+     48.562075471698115
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 7,
+   "who": "KEREM",
+   "role": "murat",
+   "text": "Neden çarptın bana?",
+   "start": 48.922075471698115,
+   "end": 49.97867924528302,
+   "display_words": [
+    "Neden",
+    "çarptın",
+    "bana?"
+   ],
+   "word_spans": [
+    [
+     48.922075471698115,
+     49.19566037735849
+    ],
+    [
+     49.24,
+     49.52490566037736
+    ],
+    [
+     49.55698113207547,
+     49.72207547169811
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": "KEREM (Murat'ın sesiyle)",
+   "voice_id": "7NsHHn1WozBtRQHAEAjL",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 8,
+   "who": "MURAT",
+   "role": "kerem",
+   "text": "Rüstem borcumu silecekti. Yapmazsam kızıma... Sadece çarpacaktım. Ölmeni istemedim. Ver bedenimi! Onlar benim ailem!",
+   "start": 50.33867924528302,
+   "end": 63.27358490566038,
+   "display_words": [
+    "Rüstem",
+    "borcumu",
+    "silecekti.",
+    "Yapmazsam",
+    "kızıma...",
+    "Sadece",
+    "çarpacaktım.",
+    "Ölmeni",
+    "istemedim.",
+    "Ver",
+    "bedenimi!",
+    "Onlar",
+    "benim",
+    "ailem!"
+   ],
+   "word_spans": [
+    [
+     50.33867924528302,
+     50.82075471698113
+    ],
+    [
+     50.87547169811321,
+     51.26981132075471
+    ],
+    [
+     51.31320754716981,
+     51.95943396226415
+    ],
+    [
+     53.02169811320755,
+     53.843396226415095
+    ],
+    [
+     53.96415094339623,
+     54.47924528301887
+    ],
+    [
+     55.62924528301887,
+     56.1
+    ],
+    [
+     56.16603773584905,
+     56.888679245283015
+    ],
+    [
+     58.00566037735849,
+     58.45471698113207
+    ],
+    [
+     58.47641509433962,
+     59.01320754716981
+    ],
+    [
+     60.29433962264151,
+     60.55754716981132
+    ],
+    [
+     60.678301886792454,
+     61.24811320754717
+    ],
+    [
+     62.09150943396226,
+     62.47452830188679
+    ],
+    [
+     62.56226415094339,
+     62.83584905660377
+    ],
+    [
+     62.9566037735849,
+     63.27358490566038
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 9,
+   "who": "KEREM",
+   "role": "murat",
+   "text": "Kızın senden korkuyor, Murat.",
+   "start": 63.87358490566038,
+   "end": 65.10000000000001,
+   "display_words": [
+    "Kızın",
+    "senden",
+    "korkuyor,",
+    "Murat."
+   ],
+   "word_spans": [
+    [
+     63.87358490566038,
+     64.11415094339623
+    ],
+    [
+     64.14716981132075,
+     64.38867924528302
+    ],
+    [
+     64.43207547169811,
+     64.76037735849057
+    ],
+    [
+     64.80471698113207,
+     64.98018867924529
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "7NsHHn1WozBtRQHAEAjL",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 10,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Kendi yüzümde daha önce hiç görmediğim bir ifade vardı: utanç.",
+   "start": 65.46000000000001,
+   "end": 70.52603773584906,
+   "display_words": [
+    "Kendi",
+    "yüzümde",
+    "daha",
+    "önce",
+    "hiç",
+    "görmediğim",
+    "bir",
+    "ifade",
+    "vardı:",
+    "utanç."
+   ],
+   "word_spans": [
+    [
+     65.46000000000001,
+     65.85433962264152
+    ],
+    [
+     65.87603773584907,
+     66.40150943396227
+    ],
+    [
+     66.57698113207547,
+     66.82886792452831
+    ],
+    [
+     66.87320754716981,
+     67.16849056603775
+    ],
+    [
+     67.22320754716982,
+     67.42037735849057
+    ],
+    [
+     67.50811320754718,
+     68.00150943396227
+    ],
+    [
+     68.04490566037737,
+     68.17603773584906
+    ],
+    [
+     68.20905660377359,
+     68.56
+    ],
+    [
+     68.6033962264151,
+     68.96471698113209
+    ],
+    [
+     70.02698113207548,
+     70.49867924528303
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 11,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Rüstem bana güvenmemişti. Bir yedek planı vardı.",
+   "start": 71.14603773584906,
+   "end": 75.74981132075473,
+   "display_words": [
+    "Rüstem",
+    "bana",
+    "güvenmemişti.",
+    "Bir",
+    "yedek",
+    "planı",
+    "vardı."
+   ],
+   "word_spans": [
+    [
+     71.14603773584906,
+     71.63849056603775
+    ],
+    [
+     71.81396226415094,
+     72.06584905660378
+    ],
+    [
+     72.14320754716982,
+     72.84415094339623
+    ],
+    [
+     73.53377358490567,
+     73.80735849056605
+    ],
+    [
+     73.8733962264151,
+     74.16867924528303
+    ],
+    [
+     74.21301886792453,
+     74.4979245283019
+    ],
+    [
+     74.54132075471699,
+     74.8922641509434
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 12,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Merdivenden biri çıkıyordu. Elinde bir şırınga vardı.",
+   "start": 76.36981132075474,
+   "end": 80.60849056603776,
+   "display_words": [
+    "Merdivenden",
+    "biri",
+    "çıkıyordu.",
+    "Elinde",
+    "bir",
+    "şırınga",
+    "vardı."
+   ],
+   "word_spans": [
+    [
+     76.36981132075474,
+     77.15849056603776
+    ],
+    [
+     77.2245283018868,
+     77.42169811320757
+    ],
+    [
+     77.45377358490568,
+     78.01226415094341
+    ],
+    [
+     79.13018867924531,
+     79.54622641509435
+    ],
+    [
+     79.61226415094342,
+     79.75377358490567
+    ],
+    [
+     79.83113207547171,
+     80.20283018867926
+    ],
+    [
+     80.24716981132077,
+     80.60849056603776
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": true,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  }
+ ],
+ "notes": [
+  {
+   "t": 0.0,
+   "text": "İlk 2 saniye — Hastane yangın merdiveni. Hasta önlüklü bir adam sigara yakar. Yüzü, Kerem'in kendi yüzü."
+  },
+  {
+   "t": 11.220754716981133,
+   "text": "Kısa geri dönüş, aynı akşam: telefon, tespih tıkırtısı."
+  },
+  {
+   "t": 33.99754716981133,
+   "text": "Merdiven boşluğu. Kerem'in bedeni (içinde Murat) onu görünce sigarayı düşürür, geri çekilir."
+  },
+  {
+   "t": 70.52603773584906,
+   "text": "Alt kattan ayak sesleri. Tırabzanların arasından Tayfun görünür; yukarı çıkıyor."
+  },
+  {
+   "t": 75.74981132075473,
+   "text": "Son 3 saniye — Tayfun'un elindeki şırınganın iğnesi merdiven ışığında parlar."
+  }
+ ],
+ "sfx": [
+  {
+   "gain": 0.8,
+   "type": "lighter",
+   "t": 0.0
+  },
+  {
+   "gain": 0.5,
+   "type": "braam",
+   "t": 0.0
+  },
+  {
+   "type": "beads",
+   "dur": 1.6,
+   "t": 11.220754716981133
+  },
+  {
+   "type": "hospital",
+   "dur": 5.0,
+   "gain": 0.5,
+   "t": 16.110754716981134
+  },
+  {
+   "type": "braam",
+   "gain": 0.45,
+   "t": 33.99754716981133
+  },
+  {
+   "type": "footsteps",
+   "dur": 3.0,
+   "rate": 0.5,
+   "t": 70.52603773584906
+  },
+  {
+   "type": "shing",
+   "gain": 0.6,
+   "t": 75.74981132075473
+  }
+ ],
+ "duration": 83.208,
+ "end_sfx": true,
+ "report": {
+  "n": 7,
+  "title": "Merdiven",
+  "tag": "47s-b07",
+  "youtube_title": "Bedenim sigara içiyordu | 47 Saniye #7",
+  "duration": 83.208,
+  "lines": 13,
+  "hook": {
+   "text": "Bedenim sigara içiyordu.",
+   "start": 0.1,
+   "first_sentence_end": 1.61,
+   "end": 2.66,
+   "speed": 0.988,
+   "ok": true
+  },
+  "chars": 865,
+  "qa": {
+   "1": {
+    "wer": 0.0,
+    "heard": "Bedenim sigara içiyordu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "2": {
+    "wer": 0.0,
+    "heard": "Ben hayatımda hiç sigara içmedim. Başka bir adamın bedenindeyim ve şimdi kendi bedenimle göz gözeydim.",
+    "bad": false,
+    "attempt": 0
+   },
+   "3": {
+    "wer": 0.0,
+    "heard": "Polis uyandı evlat. Konuşmadan bitireceksin. Bu gece",
+    "bad": false,
+    "attempt": 0
+   },
+   "4": {
+    "wer": 0.0,
+    "heard": "Rüstem'in adamları hastanenin önünde bekliyordu. İçeri girdim. Kendimi öldürmeye değil, kendimi görmeye. Kendi odamın kapısında bir polis bekliyordu. Ama yangın merdiveninden sigara kokusu geliyordu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "5": {
+    "wer": 0.0,
+    "heard": "Sen benim yüzümü taşıyorsun.",
+    "bad": false,
+    "attempt": 0
+   },
+   "6": {
+    "wer": 0.0,
+    "heard": "Kendi sesimi ilk kez dışarıdan duydum. Korkuyordu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "7": {
+    "wer": 0.0,
+    "heard": "Uyandığımda kapıda polis vardı. Beni tutuklamak için değil, korumak için.",
+    "bad": false,
+    "attempt": 0
+   },
+   "8": {
+    "wer": 0.0,
+    "heard": "Neden çarptın bana?",
+    "bad": false,
+    "attempt": 0
+   },
+   "9": {
+    "wer": 0.0,
+    "heard": "Rüstem borcumu silecekti. Yapmazsam kızıma. Sadece çarpacaktım. Ölmeni istemedim. Ver bedenimi. Onlar benim ailem.",
+    "bad": false,
+    "attempt": 0
+   },
+   "10": {
+    "wer": 0.0,
+    "heard": "Kızın senden korkuyor Murat.",
+    "bad": false,
+    "attempt": 0
+   },
+   "11": {
+    "wer": 0.0,
+    "heard": "Kendi yüzümde daha önce hiç görmediğim bir ifade vardı. Utanç.",
+    "bad": false,
+    "attempt": 0
+   },
+   "12": {
+    "wer": 0.0,
+    "heard": "Rüstem bana güvenmemişti. Bir yedek planı vardı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "13": {
+    "wer": 0.0,
+    "heard": "Merdivenden biri çıkıyordu. Elinde bir şırınga vardı.",
+    "bad": false,
+    "attempt": 0
+   }
+  },
+  "wer_mean": 0.0,
+  "roles": [
+   "kerem",
+   "murat",
+   "rustem"
+  ]
+ }
+}

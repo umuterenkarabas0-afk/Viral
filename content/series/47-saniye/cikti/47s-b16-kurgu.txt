@@ -1,0 +1,8 @@
+47 Saniye — Bölüm 16: 2. Sezon · 9.4 sn
+=======================================
+
+Zaman kodları videodaki saniyedir (dk:sn). GÖRÜNTÜ satırları, o görüntünün başlaması gereken anı gösterir.
+
+00:00.00              ▸ GÖRÜNTÜ: Kerem'in telefonu çalar. Ekranda: AYLA.
+00:00.00                 ♪ ring
+00:00.10 – 00:06.85   AYLA: Kerem... acilde bir adam uyanmış. Kendini başka biri sanıyor.

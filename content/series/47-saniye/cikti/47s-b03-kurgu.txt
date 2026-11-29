@@ -1,4 +1,4 @@
-47 Saniye — Bölüm 3: Tespih · 79.3 sn
+47 Saniye — Bölüm 3: Tespih · 75.8 sn
 =====================================
 
 Zaman kodları videodaki saniyedir (dk:sn). GÖRÜNTÜ satırları, o görüntünün başlaması gereken anı gösterir.
@@ -6,30 +6,30 @@ Zaman kodları videodaki saniyedir (dk:sn). GÖRÜNTÜ satırları, o görüntü
 00:00.00              ▸ GÖRÜNTÜ: İlk 2 saniye — Apartman kapısından çıkan adamın ensesini kocaman bir el kavrar; siyah bir arabaya itilir. Kapı çarpar.
 00:00.00                 ♪ whoosh
 00:00.00                 ♪ braam
-00:00.10 – 00:01.84   ANLATICI: Ensemde bir el hissettim.
+00:00.10 – 00:01.74   ANLATICI: Ensemde bir el hissettim.
 00:00.35                 ♪ slam
-00:02.19 – 00:07.04   ANLATICI: Başka bir adamın bedenindeyim. Ve bu adamın borçları kapıya dayanmıştı.
-00:07.04              ▸ GÖRÜNTÜ: Kısa geri dönüş, aynı sabah: titreyen eller, lavaboya boşalan rakı şişeleri. Kapı eşiğinde Zeynep, kolları kavuşturulmuş.
-00:07.04                 ♪ pour
-00:07.76 – 00:18.73   ANLATICI: O sabah ellerim titriyordu. Bu beden içki istiyordu. Bütün şişeleri lavaboya boşalttım. Her şişe boşaldıkça bu beden bana küfrediyordu.
-00:12.88                 ♪ glass
-00:19.16 – 00:20.07   ZEYNEP: Kaçıncı bu, Murat?
-00:20.49 – 00:24.88   ANLATICI: Demek bunu daha önce de yapmıştı. Ve hep geri dönmüştü.
-00:24.88              ▸ GÖRÜNTÜ: Araba içi. Arka koltukta gri takımlı, beyaz sakallı bir adam; elinde kehribar bir tespih. Tespih tıkırtısı. Kapı tarafında kel, iri bir adam (Tayfun).
-00:24.88                 ♪ beads
-00:25.90 – 00:39.43   ANLATICI: Arka koltuktaki adamı tanıdım. Rüstem. Kaçak bahis, tefecilik... ve arkasında hiç kanıt bırakmayan bir adam. İki yıldır peşindeydim.
-00:29.06                 ♪ braam
-00:39.55                 ♪ beads
-00:39.85 – 00:44.32   RÜSTEM: Kaza güzeldi, evlat. Ama polis ölmedi. Borcun da silinmedi.
-00:44.74 – 00:51.63   ANLATICI: Demek kaza değildi. Rüstem, borcunu silme sözüyle Murat'ı bana çarpması için tutmuştu.
-00:51.63              ▸ GÖRÜNTÜ: Rüstem telefonunu uzatır: okul kapısında, sarı yağmurluklu Defne'nin fotoğrafı.
-00:52.05                 ♪ beads
-00:52.45 – 01:01.11   RÜSTEM: Polis yoğun bakımda. Kazadan bir hafta geçmeden ölecek. Taksiciler hastaneye de gider, değil mi? Yoksa kızını bir daha göremezsin.
-01:01.33                 ♪ beads
-01:01.53 – 01:07.42   ANLATICI: Tespihin her tıkırtısı, geri sayan bir saat gibiydi. Dört günüm vardı.
-01:06.33                 ♪ ticks
-01:07.42              ▸ GÖRÜNTÜ: Kapı açılır, Tayfun onu kaldırıma iter. Araba uzaklaşır, tespih sesi kesilir.
-01:07.42                 ♪ slam
-01:07.82                 ♪ engine
-01:08.12              ▸ GÖRÜNTÜ: Son 3 saniye — Kerem kaldırımda, yüzü kameraya dönük.
-01:08.84 – 01:16.70   ANLATICI: İki yıldır avladığım adam, benden bir polisi öldürmemi istiyordu. O polis... bendim.
+00:02.09 – 00:06.67   ANLATICI: Başka bir adamın bedenindeyim. Ve bu adamın borçları kapıya dayanmıştı.
+00:06.67              ▸ GÖRÜNTÜ: Kısa geri dönüş, aynı sabah: titreyen eller, lavaboya boşalan rakı şişeleri. Kapı eşiğinde Zeynep, kolları kavuşturulmuş.
+00:06.67                 ♪ pour
+00:07.39 – 00:17.74   ANLATICI: O sabah ellerim titriyordu. Bu beden içki istiyordu. Bütün şişeleri lavaboya boşalttım. Her şişe boşaldıkça bu beden bana küfrediyordu.
+00:12.22                 ♪ glass
+00:18.10 – 00:18.97   ZEYNEP: Kaçıncı bu, Murat?
+00:19.33 – 00:23.47   ANLATICI: Demek bunu daha önce de yapmıştı. Ve hep geri dönmüştü.
+00:23.47              ▸ GÖRÜNTÜ: Araba içi. Arka koltukta gri takımlı, beyaz sakallı bir adam; elinde kehribar bir tespih. Tespih tıkırtısı. Kapı tarafında kel, iri bir adam (Tayfun).
+00:23.47                 ♪ beads
+00:24.49 – 00:37.25   ANLATICI: Arka koltuktaki adamı tanıdım. Rüstem. Kaçak bahis, tefecilik... ve arkasında hiç kanıt bırakmayan bir adam. İki yıldır peşindeydim.
+00:27.47                 ♪ braam
+00:37.31                 ♪ beads
+00:37.61 – 00:42.08   RÜSTEM: Kaza güzeldi, evlat. Ama polis ölmedi. Borcun da silinmedi.
+00:42.44 – 00:48.94   ANLATICI: Demek kaza değildi. Rüstem, borcunu silme sözüyle Murat'ı bana çarpması için tutmuştu.
+00:48.94              ▸ GÖRÜNTÜ: Rüstem telefonunu uzatır: okul kapısında, sarı yağmurluklu Defne'nin fotoğrafı.
+00:49.36                 ♪ beads
+00:49.76 – 00:58.42   RÜSTEM: Polis yoğun bakımda. Kazadan bir hafta geçmeden ölecek. Taksiciler hastaneye de gider, değil mi? Yoksa kızını bir daha göremezsin.
+00:58.58                 ♪ beads
+00:58.78 – 01:04.34   ANLATICI: Tespihin her tıkırtısı, geri sayan bir saat gibiydi. Dört günüm vardı.
+01:03.31                 ♪ ticks
+01:04.34              ▸ GÖRÜNTÜ: Kapı açılır, Tayfun onu kaldırıma iter. Araba uzaklaşır, tespih sesi kesilir.
+01:04.34                 ♪ slam
+01:04.74                 ♪ engine
+01:05.04              ▸ GÖRÜNTÜ: Son 3 saniye — Kerem kaldırımda, yüzü kameraya dönük.
+01:05.76 – 01:13.17   ANLATICI: İki yıldır avladığım adam, benden bir polisi öldürmemi istiyordu. O polis... bendim.

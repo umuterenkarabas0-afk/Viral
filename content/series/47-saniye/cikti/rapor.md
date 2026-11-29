@@ -1,16 +1,29 @@
 # 47 Saniye — seslendirme raporu
 
-Üretim: 2026-11-29 07:36 UTC · model `eleven_multilingual_v2` · hedef -14 LUFS
+Üretim: 2026-11-29 07:57 UTC · model `eleven_multilingual_v2` · hedef -14 LUFS
 
-ElevenLabs kredisi: bu çalıştırmada ~762 karakter · kalan 24448
+ElevenLabs kredisi: bu çalıştırmada ~4504 karakter · kalan 19944
 
 ## Bölümler
 
 | # | Bölüm | Süre | Kanca (ilk cümle biter) | Satır | Ort. WER | Karakter |
 |---|---|---|---|---|---|---|
-| 1 | Yabancı | 79.7 sn | ✅ 1.48 sn — “Aynadaki adam ben değildim.” | 14 | 0.0 | 895 |
-| 3 | Tespih | 79.3 sn | ✅ 1.84 sn — “Ensemde bir el hissettim.” | 11 | 0.0 | 865 |
-| 5 | Saklanan Şişe | 88.9 sn | ✅ 0.85 sn — “Koşuyordum. Bu beden koşamıyordu.” | 8 | 0.0 | 871 |
+| 1 | Yabancı | 75.4 sn | ✅ 1.40 sn — “Aynadaki adam ben değildim.” | 14 | 0.0 | 895 |
+| 2 | Siyah Kalem | 81.4 sn | ✅ 1.33 sn — “Telefon yüzümü tanıdı. Ben tanımıyordum.” | 11 | 0.0 | 860 |
+| 3 | Tespih | 75.8 sn | ✅ 1.74 sn — “Ensemde bir el hissettim.” | 11 | 0.0 | 865 |
+| 4 | Şüpheli | 74.4 sn | ✅ 1.84 sn — “Kendi cinayetimin şüphelisiydim.” | 11 | 0.01 | 869 |
+| 5 | Saklanan Şişe | 84.3 sn | ✅ 0.81 sn — “Koşuyordum. Bu beden koşamıyordu.” | 8 | 0.0 | 871 |
+| 6 | Söz | 75.3 sn | ✅ 1.06 sn — “Elimde bir şişe. Karşımda sekiz yaşında bir kız.” | 13 | 0.0 | 875 |
+| 7 | Merdiven | 83.2 sn | ✅ 1.61 sn — “Bedenim sigara içiyordu.” | 13 | 0.0 | 865 |
+| 8 | İhbar | 78.1 sn | ✅ 1.93 sn — “Bu beden dövüşmeyi bilmiyordu. Ama ben biliyordum.” | 11 | 0.0 | 851 |
+| 9 | Kuzguncuk | 77.1 sn | ✅ 1.80 sn — “Ortağıma tek bir kelime söyledim. Yüzü bembeyaz oldu.” | 18 | 0.0 | 851 |
+| 10 | Kapıdaki Yüz | 79.0 sn | ✅ 1.52 sn — “Kapıda benim yüzüm vardı.” | 14 | 0.0 | 889 |
+| 11 | Seçim | 82.3 sn | ✅ 1.04 sn — “Hanginiz benim kocam?” | 12 | 0.0 | 839 |
+| 12 | Ayna | 80.4 sn | ✅ 1.80 sn — “Kendi evime hırsız gibi girdim.” | 12 | 0.0 | 876 |
+| 13 | Namlu | 78.3 sn | ✅ 1.94 sn — “Namlunun ucunda kendi yüzüm vardı.” | 15 | 0.0 | 877 |
+| 14 | 47 Saniye | 75.0 sn | ✅ 1.95 sn — “Bu sefer arabanın önüne ben atladım.” | 14 | 0.0 | 818 |
+| 15 | Kapıyı Çalan Adam | 87.9 sn | ✅ 1.83 sn — “Aynadaki adam bu sefer bendim.” | 15 | 0.0 | 961 |
+| 16 | 2. Sezon | 9.4 sn | ✅ 0.72 sn — “Kerem... acilde bir adam uyanmış. Kendini başka biri sanıyor.” | 1 | 0.0 | 61 |
 
 ## Oyuncular (ElevenLabs sesleri)
 

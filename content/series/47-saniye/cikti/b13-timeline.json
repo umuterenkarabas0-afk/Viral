@@ -1,0 +1,1122 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Namlunun ucunda kendi yüzüm vardı.",
+   "start": 0.1,
+   "end": 1.939622641509434,
+   "display_words": [
+    "Namlunun",
+    "ucunda",
+    "kendi",
+    "yüzüm",
+    "vardı."
+   ],
+   "word_spans": [
+    [
+     0.1,
+     0.5377358490566038
+    ],
+    [
+     0.6254716981132076,
+     0.9981132075471697
+    ],
+    [
+     1.0641509433962264,
+     1.3264150943396227
+    ],
+    [
+     1.349056603773585,
+     1.600943396226415
+    ],
+    [
+     1.6443396226415095,
+     1.939622641509434
+    ]
+   ],
+   "fx": null,
+   "hook": true,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 1.2,
+   "attempt": 0
+  },
+  {
+   "i": 1,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Başka bir adamın bedenindeyim. Ve bu adamın kızını kurtarmak için kendi bedenimi vurmam isteniyordu. Rüstem hiçbir zaman kendi eliyle öldürmezdi. Arkasında kanıt bırakmazdı. Polisi ben vuracaktım. Hapse ben girecektim. Onun elleri yine temiz kalacaktı.",
+   "start": 2.289622641509434,
+   "end": 21.90566037735849,
+   "display_words": [
+    "Başka",
+    "bir",
+    "adamın",
+    "bedenindeyim.",
+    "Ve",
+    "bu",
+    "adamın",
+    "kızını",
+    "kurtarmak",
+    "için",
+    "kendi",
+    "bedenimi",
+    "vurmam",
+    "isteniyordu.",
+    "Rüstem",
+    "hiçbir",
+    "zaman",
+    "kendi",
+    "eliyle",
+    "öldürmezdi.",
+    "Arkasında",
+    "kanıt",
+    "bırakmazdı.",
+    "Polisi",
+    "ben",
+    "vuracaktım.",
+    "Hapse",
+    "ben",
+    "girecektim.",
+    "Onun",
+    "elleri",
+    "yine",
+    "temiz",
+    "kalacaktı."
+   ],
+   "word_spans": [
+    [
+     2.289622641509434,
+     2.6405660377358493
+    ],
+    [
+     2.672641509433962,
+     2.771698113207547
+    ],
+    [
+     2.8150943396226418,
+     3.0566037735849054
+    ],
+    [
+     3.1,
+     3.6915094339622643
+    ],
+    [
+     4.447169811320755,
+     4.6226415094339615
+    ],
+    [
+     4.699056603773585,
+     4.808490566037736
+    ],
+    [
+     4.874528301886793,
+     5.235849056603774
+    ],
+    [
+     5.4330188679245275,
+     5.772641509433962
+    ],
+    [
+     5.816037735849056,
+     6.287735849056604
+    ],
+    [
+     6.34245283018868,
+     6.5726415094339625
+    ],
+    [
+     6.780188679245283,
+     7.119811320754717
+    ],
+    [
+     7.163207547169812,
+     7.525471698113208
+    ],
+    [
+     7.55754716981132,
+     7.832075471698113
+    ],
+    [
+     7.8971698113207545,
+     8.510377358490565
+    ],
+    [
+     9.299056603773584,
+     9.704716981132076
+    ],
+    [
+     9.781132075471698,
+     10.120754716981132
+    ],
+    [
+     10.175471698113208,
+     10.493396226415094
+    ],
+    [
+     10.733962264150943,
+     11.084905660377357
+    ],
+    [
+     11.117924528301886,
+     11.369811320754716
+    ],
+    [
+     11.40188679245283,
+     12.037735849056602
+    ],
+    [
+     12.947169811320755,
+     13.560377358490564
+    ],
+    [
+     13.615094339622642,
+     13.877358490566037
+    ],
+    [
+     13.932075471698111,
+     14.61132075471698
+    ],
+    [
+     15.399999999999999,
+     15.76132075471698
+    ],
+    [
+     15.816037735849054,
+     15.947169811320753
+    ],
+    [
+     15.991509433962262,
+     16.55
+    ],
+    [
+     17.46981132075472,
+     17.87547169811321
+    ],
+    [
+     17.984905660377358,
+     18.182075471698113
+    ],
+    [
+     18.258490566037736,
+     18.86132075471698
+    ],
+    [
+     19.704716981132076,
+     19.989622641509435
+    ],
+    [
+     20.054716981132074,
+     20.47075471698113
+    ],
+    [
+     20.64622641509434,
+     20.919811320754718
+    ],
+    [
+     20.974528301886792,
+     21.249056603773585
+    ],
+    [
+     21.31415094339623,
+     21.90566037735849
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 2,
+   "who": "MURAT",
+   "role": "kerem",
+   "text": "Vur. Kızımı kurtar.",
+   "start": 22.625660377358493,
+   "end": 24.738867924528304,
+   "display_words": [
+    "Vur.",
+    "Kızımı",
+    "kurtar."
+   ],
+   "word_spans": [
+    [
+     22.69358490566038,
+     22.927547169811323
+    ],
+    [
+     23.58792452830189,
+     24.210566037735852
+    ],
+    [
+     24.27566037735849,
+     24.663396226415095
+    ]
+   ],
+   "fx": "whisper",
+   "hook": false,
+   "cliff": false,
+   "voice_note": "MURAT (Kerem'in sesiyle, fısıltıyla)",
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_v3",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 3,
+   "who": "DEFNE",
+   "role": "defne",
+   "text": "Baba!",
+   "start": 25.458867924528306,
+   "end": 25.99660377358491,
+   "display_words": [
+    "Baba!"
+   ],
+   "word_spans": [
+    [
+     25.458867924528306,
+     25.962641509433965
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "oPC5I9GKjMReiaM29gjY",
+   "model": "eleven_multilingual_v2",
+   "speed": 1.0,
+   "attempt": 0
+  },
+  {
+   "i": 4,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "İkimiz de aynı anda döndük. Biri onun gerçek babasıydı. Diğeri, günlerdir ona iyi geceler diyen adam.",
+   "start": 26.49660377358491,
+   "end": 36.168301886792456,
+   "display_words": [
+    "İkimiz",
+    "de",
+    "aynı",
+    "anda",
+    "döndük.",
+    "Biri",
+    "onun",
+    "gerçek",
+    "babasıydı.",
+    "Diğeri,",
+    "günlerdir",
+    "ona",
+    "iyi",
+    "geceler",
+    "diyen",
+    "adam."
+   ],
+   "word_spans": [
+    [
+     26.49660377358491,
+     26.967358490566042
+    ],
+    [
+     27.022075471698116,
+     27.099433962264154
+    ],
+    [
+     27.175849056603777,
+     27.406037735849058
+    ],
+    [
+     27.427735849056607,
+     27.635283018867927
+    ],
+    [
+     27.69,
+     28.13905660377359
+    ],
+    [
+     29.290000000000003,
+     29.739056603773587
+    ],
+    [
+     29.81547169811321,
+     30.06735849056604
+    ],
+    [
+     30.143773584905663,
+     30.472075471698115
+    ],
+    [
+     30.526792452830193,
+     31.10792452830189
+    ],
+    [
+     32.36735849056604,
+     32.958867924528306
+    ],
+    [
+     33.34188679245283,
+     34.0211320754717
+    ],
+    [
+     34.710754716981135,
+     34.99566037735849
+    ],
+    [
+     35.07301886792453,
+     35.18245283018868
+    ],
+    [
+     35.24754716981133,
+     35.62018867924529
+    ],
+    [
+     35.68622641509434,
+     35.86169811320755
+    ],
+    [
+     35.92679245283019,
+     36.168301886792456
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 5,
+   "who": "KEREM",
+   "role": "murat",
+   "text": "Kuzguncuk.",
+   "start": 36.988301886792456,
+   "end": 37.492075471698115,
+   "display_words": [
+    "Kuzguncuk."
+   ],
+   "word_spans": [
+    [
+     36.988301886792456,
+     37.492075471698115
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": "KEREM (Murat'ın sesiyle)",
+   "voice_id": "7NsHHn1WozBtRQHAEAjL",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 6,
+   "who": "RÜSTEM",
+   "role": "rustem",
+   "text": "Ne dedin?",
+   "start": 37.992075471698115,
+   "end": 38.59207547169812,
+   "display_words": [
+    "Ne",
+    "dedin?"
+   ],
+   "word_spans": [
+    [
+     37.992075471698115,
+     38.166075471698115
+    ],
+    [
+     38.224075471698114,
+     38.56107547169812
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.92,
+   "attempt": 0
+  },
+  {
+   "i": 7,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Ayla'yla anlaştığımız kelime. Defterin sırtındaki mikrofon onu duydu.",
+   "start": 38.952075471698116,
+   "end": 43.69735849056604,
+   "display_words": [
+    "Ayla'yla",
+    "anlaştığımız",
+    "kelime.",
+    "Defterin",
+    "sırtındaki",
+    "mikrofon",
+    "onu",
+    "duydu."
+   ],
+   "word_spans": [
+    [
+     38.952075471698116,
+     39.57660377358491
+    ],
+    [
+     39.69641509433963,
+     40.386981132075476
+    ],
+    [
+     40.453018867924534,
+     40.890754716981135
+    ],
+    [
+     41.18603773584906,
+     41.64641509433962
+    ],
+    [
+     41.71245283018868,
+     42.24924528301887
+    ],
+    [
+     42.29264150943396,
+     42.7633962264151
+    ],
+    [
+     42.829433962264154,
+     42.99358490566038
+    ],
+    [
+     43.037924528301886,
+     43.38792452830189
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 8,
+   "who": "AYLA",
+   "role": "ayla",
+   "text": "Polis! Silahları bırakın!",
+   "start": 44.69735849056604,
+   "end": 46.81056603773585,
+   "display_words": [
+    "Polis!",
+    "Silahları",
+    "bırakın!"
+   ],
+   "word_spans": [
+    [
+     44.69735849056604,
+     45.23415094339623
+    ],
+    [
+     45.519056603773585,
+     46.01150943396227
+    ],
+    [
+     46.04452830188679,
+     46.47188679245283
+    ]
+   ],
+   "fx": "megaphone",
+   "hook": false,
+   "cliff": false,
+   "voice_note": "AYLA (megafonla)",
+   "voice_id": "Hvrobr8BhLPfiaSv2cHi",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 9,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Tayfun'un namlusu Defne'ye döndü. Benim bedenim, benden önce koştu.",
+   "start": 47.43056603773585,
+   "end": 52.53433962264151,
+   "display_words": [
+    "Tayfun'un",
+    "namlusu",
+    "Defne'ye",
+    "döndü.",
+    "Benim",
+    "bedenim,",
+    "benden",
+    "önce",
+    "koştu."
+   ],
+   "word_spans": [
+    [
+     47.43056603773585,
+     47.989056603773584
+    ],
+    [
+     48.06547169811321,
+     48.64660377358491
+    ],
+    [
+     48.72301886792453,
+     49.150377358490566
+    ],
+    [
+     49.20509433962264,
+     49.52301886792453
+    ],
+    [
+     50.3333962264151,
+     50.628679245283024
+    ],
+    [
+     50.6833962264151,
+     51.089056603773585
+    ],
+    [
+     51.38433962264151,
+     51.735283018867925
+    ],
+    [
+     51.81169811320755,
+     52.03056603773585
+    ],
+    [
+     52.0966037735849,
+     52.53433962264151
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 10,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Bu beden altı gündür tek damla içmemişti. Ve yıllardır ilk kez... eli titremedi.",
+   "start": 53.93433962264152,
+   "end": 61.03150943396227,
+   "display_words": [
+    "Bu",
+    "beden",
+    "altı",
+    "gündür",
+    "tek",
+    "damla",
+    "içmemişti.",
+    "Ve",
+    "yıllardır",
+    "ilk",
+    "kez...",
+    "eli",
+    "titremedi."
+   ],
+   "word_spans": [
+    [
+     53.93433962264152,
+     54.12018867924529
+    ],
+    [
+     54.1645283018868,
+     54.50415094339623
+    ],
+    [
+     54.59188679245284,
+     54.88716981132076
+    ],
+    [
+     54.93150943396227,
+     55.35792452830189
+    ],
+    [
+     55.56641509433963,
+     55.80698113207548
+    ],
+    [
+     55.873018867924536,
+     56.13622641509435
+    ],
+    [
+     56.16830188679246,
+     56.771132075471705
+    ],
+    [
+     57.6145283018868,
+     57.82301886792453
+    ],
+    [
+     57.90981132075473,
+     58.65509433962265
+    ],
+    [
+     58.86264150943397,
+     59.147547169811325
+    ],
+    [
+     59.17018867924529,
+     59.48716981132076
+    ],
+    [
+     60.123018867924536,
+     60.34188679245284
+    ],
+    [
+     60.38528301886793,
+     61.03150943396227
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 11,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Kurşun benim göğsüme girdi. Ama acıyı başka bir adam çekti.",
+   "start": 61.75150943396227,
+   "end": 65.90245283018868,
+   "display_words": [
+    "Kurşun",
+    "benim",
+    "göğsüme",
+    "girdi.",
+    "Ama",
+    "acıyı",
+    "başka",
+    "bir",
+    "adam",
+    "çekti."
+   ],
+   "word_spans": [
+    [
+     61.75150943396227,
+     62.25528301886793
+    ],
+    [
+     62.343018867924535,
+     62.58358490566038
+    ],
+    [
+     62.64962264150944,
+     63.032641509433965
+    ],
+    [
+     63.09867924528302,
+     63.471320754716984
+    ],
+    [
+     64.09584905660378,
+     64.36943396226415
+    ],
+    [
+     64.4345283018868,
+     64.71943396226416
+    ],
+    [
+     64.77415094339624,
+     65.07037735849057
+    ],
+    [
+     65.1033962264151,
+     65.22320754716982
+    ],
+    [
+     65.25622641509435,
+     65.4533962264151
+    ],
+    [
+     65.50811320754717,
+     65.90245283018868
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 12,
+   "who": "DEFNE",
+   "role": "defne",
+   "text": "Baba...",
+   "start": 66.50245283018867,
+   "end": 67.04962264150943,
+   "display_words": [
+    "Baba..."
+   ],
+   "word_spans": [
+    [
+     66.50245283018867,
+     66.96283018867923
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "oPC5I9GKjMReiaM29gjY",
+   "model": "eleven_multilingual_v2",
+   "speed": 1.0,
+   "attempt": 0
+  },
+  {
+   "i": 13,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Benim yüzüme “baba” dedi. Bu sefer doğru adama.",
+   "start": 67.40962264150943,
+   "end": 70.9143396226415,
+   "display_words": [
+    "Benim",
+    "yüzüme",
+    "“baba”",
+    "dedi.",
+    "Bu",
+    "sefer",
+    "doğru",
+    "adama."
+   ],
+   "word_spans": [
+    [
+     67.40962264150943,
+     67.70490566037735
+    ],
+    [
+     67.76056603773584,
+     68.15396226415093
+    ],
+    [
+     68.22,
+     68.51622641509434
+    ],
+    [
+     68.58132075471697,
+     68.89924528301886
+    ],
+    [
+     69.52377358490565,
+     69.65490566037735
+    ],
+    [
+     69.69830188679245,
+     70.08226415094339
+    ],
+    [
+     70.23509433962263,
+     70.54169811320754
+    ],
+    [
+     70.57471698113207,
+     70.9143396226415
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 14,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Ve Rüstem'in arabası doğruca üstümüze geliyordu.",
+   "start": 72.1343396226415,
+   "end": 75.67207547169811,
+   "display_words": [
+    "Ve",
+    "Rüstem'in",
+    "arabası",
+    "doğruca",
+    "üstümüze",
+    "geliyordu."
+   ],
+   "word_spans": [
+    [
+     72.1343396226415,
+     72.32018867924528
+    ],
+    [
+     72.3532075471698,
+     72.87867924528301
+    ],
+    [
+     72.95603773584905,
+     73.52490566037736
+    ],
+    [
+     74.2154716981132,
+     74.63150943396226
+    ],
+    [
+     74.68622641509434,
+     75.1022641509434
+    ],
+    [
+     75.16830188679245,
+     75.67207547169811
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": true,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  }
+ ],
+ "notes": [
+  {
+   "t": 0.0,
+   "text": "İlk 2 saniye — Tabancayı tutan bir el. Namlunun ucunda, Kerem'in kendi yüzü."
+  },
+  {
+   "t": 21.90566037735849,
+   "text": "Murat kıpırdamadan Kerem'e bakar."
+  },
+  {
+   "t": 24.738867924528304,
+   "text": "Defne bandı ağzından kaydırır."
+  },
+  {
+   "t": 36.168301886792456,
+   "text": "Kerem derin bir nefes alır."
+  },
+  {
+   "t": 43.69735849056604,
+   "text": "Projektörler yanar."
+  },
+  {
+   "t": 46.81056603773585,
+   "text": "Tayfun tabancasını Defne'ye çevirir."
+  },
+  {
+   "t": 52.53433962264151,
+   "text": "Murat, Defne'nin önüne atılır. Silah sesi. Aynı anda Kerem ateş eder; Tayfun'un omzu geriye savrulur."
+  },
+  {
+   "t": 61.03150943396227,
+   "text": "Murat yere yığılır; göğsünde kan. Defne başına diz çöker."
+  },
+  {
+   "t": 70.9143396226415,
+   "text": "Motor sesi. Farlar. Rüstem'in arabası patinaj yaparak döner."
+  },
+  {
+   "t": 71.2143396226415,
+   "text": "Son 3 saniye — Farlar kameraya doğru büyür."
+  }
+ ],
+ "sfx": [
+  {
+   "gain": 0.9,
+   "type": "gun_cock",
+   "t": 0.0
+  },
+  {
+   "gain": 0.5,
+   "type": "braam",
+   "t": 0.0
+  },
+  {
+   "type": "harbor",
+   "dur": 14.0,
+   "gain": 0.45,
+   "t": 2.289622641509434
+  },
+  {
+   "type": "tape",
+   "gain": 0.6,
+   "t": 24.738867924528304
+  },
+  {
+   "type": "heartbeat",
+   "count": 2,
+   "gain": 0.6,
+   "t": 36.168301886792456
+  },
+  {
+   "type": "floodlight",
+   "t": 43.69735849056604
+  },
+  {
+   "type": "gunshot",
+   "gain": 1.0,
+   "t": 52.53433962264151
+  },
+  {
+   "type": "gunshot",
+   "at": 0.18,
+   "gain": 0.9,
+   "t": 52.71433962264151
+  },
+  {
+   "type": "engine",
+   "dur": 3.0,
+   "gain": 0.8,
+   "t": 70.9143396226415
+  },
+  {
+   "type": "screech",
+   "at": 0.5,
+   "dur": 1.6,
+   "gain": 0.6,
+   "t": 71.4143396226415
+  }
+ ],
+ "duration": 78.272,
+ "end_sfx": true,
+ "report": {
+  "n": 13,
+  "title": "Namlu",
+  "tag": "47s-b13",
+  "youtube_title": "Namlunun ucunda kendi yüzüm vardı | 47 Saniye #13",
+  "duration": 78.272,
+  "lines": 15,
+  "hook": {
+   "text": "Namlunun ucunda kendi yüzüm vardı.",
+   "start": 0.1,
+   "first_sentence_end": 1.94,
+   "end": 1.94,
+   "speed": 1.2,
+   "ok": true
+  },
+  "chars": 877,
+  "qa": {
+   "1": {
+    "wer": 0.0,
+    "heard": "Namlunun ucunda kendi yüzüm vardı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "2": {
+    "wer": 0.0,
+    "heard": "Başka bir adamın bedenindeyim ve bu adamın kızını kurtarmak için kendi bedenimi vurmam isteniyordu. Rüstem hiçbir zaman kendi eliyle öldürmezdi. Arkasında kanıt bırakmazdı. Polisi ben vuracaktım. Hapse ben girecektim. Onun elleri yine temiz kalacaktı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "3": {
+    "wer": 0.0,
+    "heard": "Vur kızımı kurtar.",
+    "bad": false,
+    "attempt": 0
+   },
+   "4": {
+    "wer": 0.0,
+    "heard": "Baba.",
+    "bad": false,
+    "attempt": 0
+   },
+   "5": {
+    "wer": 0.0,
+    "heard": "İkimiz de aynı anda döndük. Biri onun gerçek babasıydı, diğeri günlerdir ona iyi geceler diyen adam.",
+    "bad": false,
+    "attempt": 0
+   },
+   "6": {
+    "wer": 0.0,
+    "heard": "Kuzguncuk.",
+    "bad": false,
+    "attempt": 0
+   },
+   "7": {
+    "wer": 0.0,
+    "heard": "Ne dedin?",
+    "bad": false,
+    "attempt": 0
+   },
+   "8": {
+    "wer": 0.0,
+    "heard": "Ayla'yla anlaştığımız kelime. Defterin sırtındaki mikrofon onu duydu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "9": {
+    "wer": 0.0,
+    "heard": "Polis silahları bırakın.",
+    "bad": false,
+    "attempt": 0
+   },
+   "10": {
+    "wer": 0.0,
+    "heard": "Tayfun'un namlusu Defne'ye döndü. Benim bedenim benden önce koştu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "11": {
+    "wer": 0.0,
+    "heard": "Bu beden altı gündür tek damla içmemişti ve yıllardır ilk kez eli titremedi.",
+    "bad": false,
+    "attempt": 0
+   },
+   "12": {
+    "wer": 0.0,
+    "heard": "Kurşun benim göğsüme girdi ama acıyı başka bir adam çekti.",
+    "bad": false,
+    "attempt": 0
+   },
+   "13": {
+    "wer": 0.0,
+    "heard": "Baba.",
+    "bad": false,
+    "attempt": 0
+   },
+   "14": {
+    "wer": 0.0,
+    "heard": "Benim yüzüme baba dedi. Bu sefer doğru adama",
+    "bad": false,
+    "attempt": 0
+   },
+   "15": {
+    "wer": 0.0,
+    "heard": "ve Rüstem'in arabası doğruca üstümüze geliyordu.",
+    "bad": false,
+    "attempt": 0
+   }
+  },
+  "wer_mean": 0.0,
+  "roles": [
+   "ayla",
+   "defne",
+   "kerem",
+   "murat",
+   "rustem"
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "who": "AYLA",
+   "role": "ayla",
+   "text": "Kerem... acilde bir adam uyanmış. Kendini başka biri sanıyor.",
+   "start": 0.1,
+   "end": 6.845283018867924,
+   "display_words": [
+    "Kerem...",
+    "acilde",
+    "bir",
+    "adam",
+    "uyanmış.",
+    "Kendini",
+    "başka",
+    "biri",
+    "sanıyor."
+   ],
+   "word_spans": [
+    [
+     0.1,
+     0.7245283018867924
+    ],
+    [
+     1.6773584905660377,
+     2.279245283018868
+    ],
+    [
+     2.3339622641509434,
+     2.4764150943396226
+    ],
+    [
+     2.520754716981132,
+     2.7943396226415094
+    ],
+    [
+     2.849056603773585,
+     3.4839622641509433
+    ],
+    [
+     4.481132075471698,
+     5.039622641509433
+    ],
+    [
+     5.083962264150943,
+     5.5
+    ],
+    [
+     5.533018867924528,
+     5.718867924528301
+    ],
+    [
+     5.7735849056603765,
+     6.408490566037735
+    ]
+   ],
+   "fx": "phone",
+   "hook": true,
+   "cliff": true,
+   "voice_note": null,
+   "voice_id": "Hvrobr8BhLPfiaSv2cHi",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.998,
+   "attempt": 0
+  }
+ ],
+ "notes": [
+  {
+   "t": 0.0,
+   "text": "Kerem'in telefonu çalar. Ekranda: AYLA."
+  }
+ ],
+ "sfx": [
+  {
+   "gain": 0.8,
+   "type": "ring",
+   "dur": 1.4,
+   "t": 0.0
+  }
+ ],
+ "duration": 9.445,
+ "end_sfx": true,
+ "report": {
+  "n": 16,
+  "title": "2. Sezon",
+  "tag": "47s-b16",
+  "youtube_title": "Kerem... acilde bir adam uyanmış. Kendini başka biri sanıyor | 47 Saniye",
+  "duration": 9.445,
+  "lines": 1,
+  "hook": {
+   "text": "Kerem... acilde bir adam uyanmış. Kendini başka biri sanıyor.",
+   "start": 0.1,
+   "first_sentence_end": 0.72,
+   "end": 6.85,
+   "speed": 0.998,
+   "ok": true
+  },
+  "chars": 61,
+  "qa": {
+   "1": {
+    "wer": 0.0,
+    "heard": "Kerem. Acilde bir adam uyanmış. Kendini başka biri sanıyor",
+    "bad": false,
+    "attempt": 0
+   }
+  },
+  "wer_mean": 0.0,
+  "roles": [
+   "ayla"
+  ]
+ }
+}

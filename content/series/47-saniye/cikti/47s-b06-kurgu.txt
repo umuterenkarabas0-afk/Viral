@@ -1,0 +1,37 @@
+47 Saniye — Bölüm 6: Söz · 75.3 sn
+==================================
+
+Zaman kodları videodaki saniyedir (dk:sn). GÖRÜNTÜ satırları, o görüntünün başlaması gereken anı gösterir.
+
+00:00.00              ▸ GÖRÜNTÜ: İlk 2 saniye — Karanlık mutfak. Titreyen elde açık bir şişe. Kapı aralığında pijamalı küçük bir kız.
+00:00.00                 ♪ glass
+00:00.00                 ♪ braam
+00:00.10 – 00:03.65   ANLATICI: Elimde bir şişe. Karşımda sekiz yaşında bir kız.
+00:04.00 – 00:08.52   ANLATICI: Başka bir adamın bedenindeyim. Ve bu beden içmek istiyordu.
+00:08.52              ▸ GÖRÜNTÜ: Kerem, Defne'nin gözü önünde şişeyi lavaboya boşaltır.
+00:08.52                 ♪ pour
+00:09.92 – 00:10.93   KEREM (Murat'ın sesiyle): Bir daha yok.
+00:11.29 – 00:13.99   DEFNE: Hep öyle diyorsun. Sonra yine içiyorsun.
+00:14.35 – 00:18.05   ANLATICI: Bu cümleyi tanıyordum. Ben de babama söylemiştim.
+00:18.05              ▸ GÖRÜNTÜ: Soluk renkli geri dönüş: küçük bir çocuk yatağında. Kapı hızla açılır; eşikte sarhoş bir adamın gölgesi.
+00:18.05                 ♪ doorbang
+00:18.77 – 00:33.58   ANLATICI: Babam da içerdi. Odama hiç kapıyı çalmadan girerdi. O yüzden ben, ömrüm boyunca her kapıyı çaldım. Bir gün baba olursam asla onun gibi olmayacağıma yemin ettim. Hiç baba olmadım. Ta ki üç gün öncesine kadar.
+00:25.15                 ♪ knock2
+00:33.58              ▸ GÖRÜNTÜ: Şimdi: Kerem mutfak zemininde titrer. Defne gidip yorganını getirir, omzuna örter.
+00:34.50 – 00:39.39   ANLATICI: O gece mutfak zemininde titredim. Defne gidip yorganını getirdi.
+00:39.39              ▸ GÖRÜNTÜ: Montaj, GÜN 4: bahis hesapları tek tek siliniyor; tıraş; sabah koşusu; kopuk bisiklet zinciri yerine takılıyor.
+00:39.39                 ♪ whoosh
+00:40.11 – 00:55.99   ANLATICI: Ertesi gün bu adamı düzeltmeye başladım. Bahis hesaplarını sildim. Tıraş oldum. Defne'nin aylardır kopuk duran bisiklet zincirini taktım. Bu eller motordan anlıyordu. En azından bir işe yarıyorlardı.
+00:49.56                 ♪ chain
+00:55.99              ▸ GÖRÜNTÜ: Defne bisiklete biner ve ilk kez gülümser.
+00:55.99                 ♪ bell
+00:56.71 – 00:57.68   ANLATICI: İlk kez güldü.
+00:57.68              ▸ GÖRÜNTÜ: Kapı eşiğinde Zeynep, kolları kavuşturulmuş.
+00:58.40 – 01:00.65   ZEYNEP: On yıldır bu evde bir çivi çakmadın. Sen kimsin?
+01:01.01 – 01:02.46   ANLATICI: Bir an her şeyi anlatacaktım.
+01:02.46              ▸ GÖRÜNTÜ: Telefon titrer: SON DAKİKA bildirimi.
+01:02.46                 ♪ vibrate
+01:02.76                 ♪ newsting
+01:03.46 – 01:06.63   SPİKER: Kazada yaralanan Komiser Kerem Yaman komadan uyandı.
+01:06.63              ▸ GÖRÜNTÜ: Son 3 saniye — Kerem ekrana bakakalır.
+01:07.25 – 01:12.65   ANLATICI: Ben buradaydım. Peki benim bedenimde uyanan... kimdi?
