@@ -85,7 +85,7 @@
         },
         "12": {
           "wer": 0.0,
-          "heard": "Koridordaki televizyonda kendi fotoğrafımı gördüm. Rozetimle çekilmiş, gülümseyen bir fotoğraf.",
+          "heard": "Koridordaki televizyonda kendi fotoğrafımı gördüm. Rozetimle çekilmiş gülümseyen bir fotoğraf.",
           "bad": false,
           "attempt": 0
         },
@@ -109,6 +109,169 @@
         "murat",
         "spiker",
         "zeynep"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Tespih",
+      "tag": "47s-b03",
+      "youtube_title": "Ensemde bir el hissettim | 47 Saniye #3",
+      "duration": 79.299,
+      "lines": 11,
+      "hook": {
+        "text": "Ensemde bir el hissettim.",
+        "start": 0.1,
+        "first_sentence_end": 1.84,
+        "end": 1.84,
+        "speed": 0.988,
+        "ok": true
+      },
+      "chars": 865,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Ensemde bir el hissettim.",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Başka bir adamın bedenindeyim ve bu adamın borçları kapıya dayanmıştı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "O sabah ellerim titriyordu. Bu beden içki istiyordu. Bütün şişeleri lavaboya boşalttım. Her şişe boşaldıkça bu beden bana küfrediyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "Kaçıncı bu Murat?",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "Demek bunu daha önce de yapmıştı ve hep geri dönmüştü.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "Arka koltuktaki adamı tanıdım. Rüstem… Kaçak bahis, tefecilik ve arkasında hiç kanıt bırakmayan bir adam. İki yıldır peşindeydim.",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "Kaza güzeldi evlat ama polis ölmedi. Borcun da silinmedi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.0,
+          "heard": "Demek kaza değildi. Rüstem borcunu silme sözüyle Murat'ı bana çarpması için tutmuştu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "9": {
+          "wer": 0.0,
+          "heard": "Polis yoğun bakımda. Kazadan bir hafta geçmeden ölecek. Taksiciler hastaneye de gider, değil mi? Yoksa kızını bir daha göremezsin.",
+          "bad": false,
+          "attempt": 0
+        },
+        "10": {
+          "wer": 0.0,
+          "heard": "Tespihin her tıkırtısı geri sayan bir saat gibiydi. Dört günüm vardı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "11": {
+          "wer": 0.0,
+          "heard": "İki yıldır avladığım adam benden bir polisi öldürmemi istiyordu. O polis bendim.",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "kerem",
+        "rustem",
+        "zeynep"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Saklanan Şişe",
+      "tag": "47s-b05",
+      "youtube_title": "Koşuyordum. Bu beden koşamıyordu | 47 Saniye #5",
+      "duration": 88.947,
+      "lines": 8,
+      "hook": {
+        "text": "Koşuyordum. Bu beden koşamıyordu.",
+        "start": 0.1,
+        "first_sentence_end": 0.85,
+        "end": 3.52,
+        "speed": 0.988,
+        "ok": true
+      },
+      "chars": 871,
+      "qa": {
+        "1": {
+          "wer": 0.0,
+          "heard": "Koşuyordum. Bu beden koşamıyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "2": {
+          "wer": 0.0,
+          "heard": "Başka bir adamın bedenindeyim ve onun kızı tehlikedeydi. Trafik kilitti. Koşmaktan başka yol yoktu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "3": {
+          "wer": 0.0,
+          "heard": "Beş yüz metrede ciğerlerim yandı. Rakı, sigara, yıllar... Bu bedenin de bir borcu vardı. Her adımda tek bir şey düşündüm. Ya geç kalırsam?",
+          "bad": false,
+          "attempt": 0
+        },
+        "4": {
+          "wer": 0.0,
+          "heard": "Bir amca verdi. Babana selam söyle dedi.",
+          "bad": false,
+          "attempt": 0
+        },
+        "5": {
+          "wer": 0.0,
+          "heard": "Kapıdaki görevli hiçbir şey görmemişti. Tayfun, Rüstem'in adamı. Cebinde hep şeker taşırdı. Mesaj açıktı. Kızına istediğim an dokunabilirim.",
+          "bad": false,
+          "attempt": 0
+        },
+        "6": {
+          "wer": 0.0,
+          "heard": "Sarılmak istedim. Geri çekildi. Haklıydı. Eve kadar yanımda yürüdü. Hep bir adım geriden. Ama karşıdan karşıya geçerken bir an parmağımın ucunu tuttu. Sonra hemen bıraktı.",
+          "bad": false,
+          "attempt": 0
+        },
+        "7": {
+          "wer": 0.0,
+          "heard": "Bu beden üç gündür tek damla almamıştı ve intikamını gece alıyordu. Terliyordum. Kalbim göğsümden çıkacak gibiydi. Ayaklarım beni çamaşır makinesinin arkasına götürdü. Ben bilmiyordum ama bu beden sakladığı son şişeyi biliyordu.",
+          "bad": false,
+          "attempt": 0
+        },
+        "8": {
+          "wer": 0.0,
+          "heard": "Baba yine mi?",
+          "bad": false,
+          "attempt": 0
+        }
+      },
+      "wer_mean": 0.0,
+      "roles": [
+        "defne",
+        "kerem"
       ]
     }
   ],
@@ -135,19 +298,21 @@
       "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/bd6a6321e92640508e2b718a1b5e23a8/voices/7NsHHn1WozBtRQHAEAjL/uo3DDZYfMUqSubklhvmo.mp3",
       "age": "middle_aged",
       "accent": "istanbul",
+      "language": "tr",
       "description": "Atlas - So Human, It’ll Leave You Speechless!\r\nDiscover the voice that feels alive. Adaptable, expressive, and perfect for all languages."
     },
     "rustem": {
-      "voice_id": "BDqe1qZiwPi7xspRxTgh",
-      "name": "Roderich - Crude & Ruthless",
-      "account_name": "47S Rustem - Roderich - Crude & Ruthless",
+      "voice_id": "QAABwpMjK3YR9pYW5FDO",
+      "name": "Recep Sağlık - Mature, Deep and Clear",
+      "account_name": "47S Rustem - Recep Sağlık - Mature, Deep",
       "source": "library",
-      "library_voice_id": "BDqe1qZiwPi7xspRxTgh",
-      "public_owner_id": "84170eba2e50e0df575fca41c02e69d51200016cc292e0f433bb2b37cea28126",
-      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/b28cc4a9d0384cf9857840644b429281/voices/BDqe1qZiwPi7xspRxTgh/QoLoROIqj9n0yJjIZ816.mp3",
+      "library_voice_id": "QAABwpMjK3YR9pYW5FDO",
+      "public_owner_id": "9e557bc27dcc2c6a0a9a206ac0e10465675dbb37b33d303f9128159a31e3643a",
+      "preview_url": "https://api.us.elevenlabs.io/v1/voices/QAABwpMjK3YR9pYW5FDO/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI3ZTkwODBhZjQ3OWM0YWVjOTUyM2EzZTdjOGYyODNhOSIsImZpbGVuYW1lIjoiTGlpRDEwQTZnbTZ2R2txbGZkM0cubXAzIiwidGltZXN0YW1wIjoxNzk1OTM1NjAwMDAwMDAwfQ%3D%3D",
       "age": "old",
-      "accent": "standard",
-      "description": "Deep, gritty, gravelly villain voice with a rough, cynical tone and lawless attitude. Try periods … for laughing. Perfect for online games, real-time applications and non-player characters (NPC) like "
+      "accent": "istanbul",
+      "language": "tr",
+      "description": "Old Turkish male voice. Great for Social media."
     },
     "ayla": {
       "voice_id": "Hvrobr8BhLPfiaSv2cHi",
@@ -174,16 +339,17 @@
       "description": "This voice carries a warm and inviting tone, evoking a sense of trust and comfort in listeners. It has a slightly rich texture in the mid-range frequencies, making it both clear and captivating. The p"
     },
     "defne": {
-      "voice_id": "EeQEodFZVtBkjtgK3HBc",
-      "name": "Piku - Expressive Kid Character",
-      "account_name": "47S Defne - Piku - Expressive Kid Charac",
+      "voice_id": "oPC5I9GKjMReiaM29gjY",
+      "name": "Gökçe Deniz - Joyful, Friendly and Warm",
+      "account_name": "47S Defne - Gökçe Deniz - Joyful, Friend",
       "source": "library",
-      "library_voice_id": "EeQEodFZVtBkjtgK3HBc",
-      "public_owner_id": "7398804d9eaf2f463899a907587c33a390591775784f87857b6d0e1e4e3e66f6",
-      "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/EeQEodFZVtBkjtgK3HBc/hMAP6LoA4398mWo70lu0.mp3",
+      "library_voice_id": "oPC5I9GKjMReiaM29gjY",
+      "public_owner_id": "991994d44c6bfe4b3978666d09e5539d22ad7a82e1ffc137334d524a61057e0f",
+      "preview_url": "https://api.us.elevenlabs.io/v1/voices/oPC5I9GKjMReiaM29gjY/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJiMzI5NWZkNzdhMDM0Y2I2YTAzYmQ5YjRlNmM5ZjcwMyIsImZpbGVuYW1lIjoiVENIcHZocG9TMm5aN3djdVQ2UHkubXAzIiwidGltZXN0YW1wIjoxNzk1OTM1NjAwMDAwMDAwfQ%3D%3D",
       "age": "young",
-      "accent": "indian",
-      "description": "Innocent, animated, and naturally dramatic — Piku brings childlike energy to every line, reacting with genuine surprise, excitement, or worry depending on the scene. His playful, spirited delivery sou"
+      "accent": "istanbul",
+      "language": "tr",
+      "description": "The voice of a young Turkish woman. A fun, energetic, and emotional woman. An exciting, dynamic, clear tone suitable for storytelling. perfect for tutorials, tech reviews, and engaging content. Slight"
     },
     "spiker": {
       "voice_id": "Q2IX97JeHBY3vNGzgM5s",
@@ -236,8 +402,8 @@
   },
   "credits": {
     "tier": "starter",
-    "remaining": 25210,
+    "remaining": 24448,
     "limit": 30009,
-    "used_this_run": 380
+    "used_this_run": 762
   }
 }
