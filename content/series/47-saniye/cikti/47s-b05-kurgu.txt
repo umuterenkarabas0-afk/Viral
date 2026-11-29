@@ -1,0 +1,34 @@
+47 Saniye — Bölüm 5: Saklanan Şişe · 84.3 sn
+============================================
+
+Zaman kodları videodaki saniyedir (dk:sn). GÖRÜNTÜ satırları, o görüntünün başlaması gereken anı gösterir.
+
+00:00.00              ▸ GÖRÜNTÜ: İlk 2 saniye — Omuz kamerası: nefes nefese koşan bir adam, kilitlenmiş trafiğin arasından geçiyor.
+00:00.00                 ♪ run
+00:00.00                 ♪ braam
+00:00.10 – 00:03.33   ANLATICI: Koşuyordum. Bu beden koşamıyordu.
+00:00.30                 ♪ horn
+00:03.68                 ♪ run
+00:03.68                 ♪ traffic
+00:03.68                 ♪ heartbeat
+00:03.68 – 00:14.64   ANLATICI: Başka bir adamın bedenindeyim. Ve onun kızı tehlikedeydi. Trafik kilitti; koşmaktan başka yol yoktu.
+00:14.64              ▸ GÖRÜNTÜ: Kerem bir direğe tutunup öksürür.
+00:15.46 – 00:27.57   ANLATICI: Beş yüz metrede ciğerlerim yandı. Rakı, sigara, yıllar... Bu bedenin de bir borcu vardı. Her adımda tek bir şey düşündüm: Ya geç kalırsam?
+00:26.51                 ♪ heartbeat
+00:27.57              ▸ GÖRÜNTÜ: Okul bahçesi. Defne'nin elinde bir lolipop.
+00:27.57                 ♪ playground
+00:28.49 – 00:31.13   DEFNE: Bir amca verdi. “Babana selam söyle” dedi.
+00:31.49 – 00:44.82   ANLATICI: Kapıdaki görevli hiçbir şey görmemişti. Tayfun. Rüstem'in adamı. Cebinde hep şeker taşırdı. Mesaj açıktı: Kızına istediğim an dokunabilirim.
+00:34.73                 ♪ braam
+00:44.82              ▸ GÖRÜNTÜ: Kerem dizlerinin üstüne çöküp kollarını açar. Defne bir adım geri çekilir.
+00:45.74 – 01:00.15   ANLATICI: Sarılmak istedim. Geri çekildi. Haklıydı. Eve kadar yanımda yürüdü; hep bir adım geriden. Ama karşıdan karşıya geçerken bir an parmağımın ucunu tuttu. Sonra hemen bıraktı.
+01:00.15              ▸ GÖRÜNTÜ: Gece 03.00. Karanlık ev. Kerem uyurgezer gibi banyoya yürür, çamaşır makinesini duvardan çeker. Arkasına bantlanmış bir şişe.
+01:00.15                 ♪ ticks
+01:01.17 – 01:19.29   ANLATICI: Bu beden üç gündür tek damla almamıştı. Ve intikamını gece alıyordu. Terliyordum. Kalbim göğsümden çıkacak gibiydi. Ayaklarım beni çamaşır makinesinin arkasına götürdü. Ben bilmiyordum. Ama bu beden, sakladığı son şişeyi biliyordu.
+01:09.03                 ♪ heartbeat
+01:15.23                 ♪ scrape
+01:19.29              ▸ GÖRÜNTÜ: Kapak açılır. Titreyen eller. Kapı aralığında pijamalı Defne belirir.
+01:19.29                 ♪ cap
+01:19.89              ▸ GÖRÜNTÜ: Son 3 saniye — Defne'nin yüzü, ışığın kenarında.
+01:19.89                 ♪ door
+01:20.51 – 01:21.73   DEFNE: Baba... yine mi?

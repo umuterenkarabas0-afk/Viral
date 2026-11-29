@@ -1,0 +1,1043 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Bu beden dövüşmeyi bilmiyordu. Ama ben biliyordum.",
+   "start": 0.1,
+   "end": 3.9886792452830186,
+   "display_words": [
+    "Bu",
+    "beden",
+    "dövüşmeyi",
+    "bilmiyordu.",
+    "Ama",
+    "ben",
+    "biliyordum."
+   ],
+   "word_spans": [
+    [
+     0.1,
+     0.2641509433962264
+    ],
+    [
+     0.3188679245283019,
+     0.6037735849056604
+    ],
+    [
+     0.6698113207547169,
+     1.129245283018868
+    ],
+    [
+     1.2066037735849058,
+     1.929245283018868
+    ],
+    [
+     2.94811320754717,
+     3.1669811320754717
+    ],
+    [
+     3.232075471698113,
+     3.3858490566037736
+    ],
+    [
+     3.45188679245283,
+     3.9886792452830186
+    ]
+   ],
+   "fx": null,
+   "hook": true,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.988,
+   "attempt": 0
+  },
+  {
+   "i": 1,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Başka bir adamın bedenindeyim. Ve kendi bedenimi, onu öldürmeye gelen adamdan korumak zorundaydım.",
+   "start": 4.338679245283019,
+   "end": 11.031132075471698,
+   "display_words": [
+    "Başka",
+    "bir",
+    "adamın",
+    "bedenindeyim.",
+    "Ve",
+    "kendi",
+    "bedenimi,",
+    "onu",
+    "öldürmeye",
+    "gelen",
+    "adamdan",
+    "korumak",
+    "zorundaydım."
+   ],
+   "word_spans": [
+    [
+     4.338679245283019,
+     4.678301886792453
+    ],
+    [
+     4.721698113207547,
+     4.831132075471698
+    ],
+    [
+     4.875471698113207,
+     5.138679245283019
+    ],
+    [
+     5.193396226415095,
+     5.816981132075472
+    ],
+    [
+     6.966981132075471,
+     7.175471698113207
+    ],
+    [
+     7.241509433962264,
+     7.569811320754717
+    ],
+    [
+     7.613207547169811,
+     8.16132075471698
+    ],
+    [
+     8.401886792452832,
+     8.686792452830188
+    ],
+    [
+     8.763207547169811,
+     9.234905660377358
+    ],
+    [
+     9.278301886792452,
+     9.508490566037736
+    ],
+    [
+     9.574528301886792,
+     9.979245283018868
+    ],
+    [
+     10.055660377358489,
+     10.395283018867925
+    ],
+    [
+     10.45,
+     11.031132075471698
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 2,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Tayfun benden iki kat iriydi. Ama yirmi yıllık polislik bana tek bir şey öğretmişti: Güçlü olan değil, önce düşünen kazanır.",
+   "start": 11.651132075471697,
+   "end": 20.599245283018867,
+   "display_words": [
+    "Tayfun",
+    "benden",
+    "iki",
+    "kat",
+    "iriydi.",
+    "Ama",
+    "yirmi",
+    "yıllık",
+    "polislik",
+    "bana",
+    "tek",
+    "bir",
+    "şey",
+    "öğretmişti:",
+    "Güçlü",
+    "olan",
+    "değil,",
+    "önce",
+    "düşünen",
+    "kazanır."
+   ],
+   "word_spans": [
+    [
+     11.651132075471697,
+     12.187924528301885
+    ],
+    [
+     12.264339622641508,
+     12.59264150943396
+    ],
+    [
+     12.680377358490565,
+     12.855849056603772
+    ],
+    [
+     12.910566037735848,
+     13.074716981132074
+    ],
+    [
+     13.12943396226415,
+     13.490754716981131
+    ],
+    [
+     14.126603773584904,
+     14.378490566037735
+    ],
+    [
+     14.499245283018867,
+     14.805849056603773
+    ],
+    [
+     14.82754716981132,
+     15.068113207547167
+    ],
+    [
+     15.112452830188678,
+     15.626603773584904
+    ],
+    [
+     15.868113207547168,
+     16.153018867924526
+    ],
+    [
+     16.272830188679244,
+     16.47
+    ],
+    [
+     16.524716981132073,
+     16.667169811320754
+    ],
+    [
+     16.72188679245283,
+     16.86433962264151
+    ],
+    [
+     16.897358490566035,
+     17.46716981132075
+    ],
+    [
+     18.091698113207546,
+     18.398301886792453
+    ],
+    [
+     18.453018867924527,
+     18.726603773584905
+    ],
+    [
+     18.78132075471698,
+     19.087924528301883
+    ],
+    [
+     19.384150943396225,
+     19.64641509433962
+    ],
+    [
+     19.701132075471698,
+     20.062452830188676
+    ],
+    [
+     20.128490566037733,
+     20.599245283018867
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 3,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Onun ağırlığını kendisine karşı kullandım. Şırınga merdivenden aşağı yuvarlandı.",
+   "start": 21.119245283018866,
+   "end": 26.74943396226415,
+   "display_words": [
+    "Onun",
+    "ağırlığını",
+    "kendisine",
+    "karşı",
+    "kullandım.",
+    "Şırınga",
+    "merdivenden",
+    "aşağı",
+    "yuvarlandı."
+   ],
+   "word_spans": [
+    [
+     21.119245283018866,
+     21.41452830188679
+    ],
+    [
+     21.470188679245283,
+     21.984339622641507
+    ],
+    [
+     22.050377358490564,
+     22.521132075471698
+    ],
+    [
+     22.575849056603772,
+     22.86075471698113
+    ],
+    [
+     22.904150943396225,
+     23.375849056603773
+    ],
+    [
+     24.569245283018866,
+     24.996603773584905
+    ],
+    [
+     25.05132075471698,
+     25.654150943396225
+    ],
+    [
+     25.740943396226413,
+     26.04754716981132
+    ],
+    [
+     26.09188679245283,
+     26.74943396226415
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 4,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Tayfun kaçtı. Peşinden koşmak istedim. Bu beden izin vermedi. Ciğerlerim yanıyordu, dizlerim titriyordu. Ama kendi bedenim hâlâ nefes alıyordu.",
+   "start": 27.36943396226415,
+   "end": 40.31566037735849,
+   "display_words": [
+    "Tayfun",
+    "kaçtı.",
+    "Peşinden",
+    "koşmak",
+    "istedim.",
+    "Bu",
+    "beden",
+    "izin",
+    "vermedi.",
+    "Ciğerlerim",
+    "yanıyordu,",
+    "dizlerim",
+    "titriyordu.",
+    "Ama",
+    "kendi",
+    "bedenim",
+    "hâlâ",
+    "nefes",
+    "alıyordu."
+   ],
+   "word_spans": [
+    [
+     27.36943396226415,
+     27.906226415094338
+    ],
+    [
+     27.98264150943396,
+     28.464716981132074
+    ],
+    [
+     29.395849056603772,
+     29.877924528301886
+    ],
+    [
+     29.94301886792453,
+     30.304339622641507
+    ],
+    [
+     30.36,
+     30.71
+    ],
+    [
+     31.641132075471695,
+     31.805283018867925
+    ],
+    [
+     31.87132075471698,
+     32.17792452830189
+    ],
+    [
+     32.265660377358486,
+     32.52792452830189
+    ],
+    [
+     32.58264150943396,
+     33.076037735849056
+    ],
+    [
+     34.17132075471698,
+     34.7411320754717
+    ],
+    [
+     34.81754716981132,
+     35.48547169811321
+    ],
+    [
+     35.81377358490566,
+     36.31754716981132
+    ],
+    [
+     36.372264150943394,
+     37.018490566037734
+    ],
+    [
+     38.04867924528302,
+     38.30056603773585
+    ],
+    [
+     38.37698113207547,
+     38.66188679245283
+    ],
+    [
+     38.705283018867924,
+     39.0666037735849
+    ],
+    [
+     39.15433962264151,
+     39.45056603773585
+    ],
+    [
+     39.53830188679245,
+     39.80056603773585
+    ],
+    [
+     39.85528301886792,
+     40.31566037735849
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 5,
+   "who": "POLİS MEMURU",
+   "role": "memur",
+   "text": "Kıpırdama! Yere yat!",
+   "start": 42.015660377358486,
+   "end": 43.50622641509433,
+   "display_words": [
+    "Kıpırdama!",
+    "Yere",
+    "yat!"
+   ],
+   "word_spans": [
+    [
+     42.015660377358486,
+     42.727924528301884
+    ],
+    [
+     42.92509433962264,
+     43.22037735849056
+    ],
+    [
+     43.27509433962264,
+     43.50528301886792
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "jkClpoYm4F8SPiN3X41b",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 6,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Tek kelime etse yeterdi: “Bu adam beni kurtardı.”",
+   "start": 44.22622641509433,
+   "end": 48.20169811320754,
+   "display_words": [
+    "Tek",
+    "kelime",
+    "etse",
+    "yeterdi:",
+    "“Bu",
+    "adam",
+    "beni",
+    "kurtardı.”"
+   ],
+   "word_spans": [
+    [
+     44.22622641509433,
+     44.489433962264144
+    ],
+    [
+     44.54415094339622,
+     44.86113207547169
+    ],
+    [
+     44.89415094339622,
+     45.21207547169811
+    ],
+    [
+     45.2554716981132,
+     45.737547169811315
+    ],
+    [
+     46.844150943396215,
+     46.99698113207546
+    ],
+    [
+     47.06301886792452,
+     47.34792452830188
+    ],
+    [
+     47.4243396226415,
+     47.632830188679236
+    ],
+    [
+     47.676226415094334,
+     48.20169811320754
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 7,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Bekledim. O tek kelimeyi bekledim.",
+   "start": 48.80169811320754,
+   "end": 52.56584905660377,
+   "display_words": [
+    "Bekledim.",
+    "O",
+    "tek",
+    "kelimeyi",
+    "bekledim."
+   ],
+   "word_spans": [
+    [
+     48.80169811320754,
+     49.41490566037736
+    ],
+    [
+     50.006415094339616,
+     50.18188679245283
+    ],
+    [
+     50.33471698113207,
+     50.53188679245282
+    ],
+    [
+     50.59792452830188,
+     50.959245283018866
+    ],
+    [
+     51.003584905660375,
+     51.47433962264151
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 8,
+   "who": "MURAT",
+   "role": "kerem",
+   "text": "Bu adam... beni öldürmeye geldi.",
+   "start": 53.38584905660377,
+   "end": 56.11320754716981,
+   "display_words": [
+    "Bu",
+    "adam...",
+    "beni",
+    "öldürmeye",
+    "geldi."
+   ],
+   "word_spans": [
+    [
+     53.38584905660377,
+     53.60471698113207
+    ],
+    [
+     53.6377358490566,
+     53.911320754716975
+    ],
+    [
+     54.886792452830186,
+     55.138679245283015
+    ],
+    [
+     55.21509433962264,
+     55.685849056603764
+    ],
+    [
+     55.740566037735846,
+     56.11320754716981
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": "MURAT (Kerem'in sesiyle)",
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 9,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Gözlerinde korkudan başka bir şey de vardı: kıskançlık. Günlerdir onun kızına iyi geceler diyen bendim. Polis bedeninde güvendeydi. Ve bunu kaybetmek istemiyordu.",
+   "start": 56.47320754716981,
+   "end": 69.77037735849056,
+   "display_words": [
+    "Gözlerinde",
+    "korkudan",
+    "başka",
+    "bir",
+    "şey",
+    "de",
+    "vardı:",
+    "kıskançlık.",
+    "Günlerdir",
+    "onun",
+    "kızına",
+    "iyi",
+    "geceler",
+    "diyen",
+    "bendim.",
+    "Polis",
+    "bedeninde",
+    "güvendeydi.",
+    "Ve",
+    "bunu",
+    "kaybetmek",
+    "istemiyordu."
+   ],
+   "word_spans": [
+    [
+     56.47320754716981,
+     57.19584905660377
+    ],
+    [
+     57.26188679245283,
+     57.765660377358486
+    ],
+    [
+     57.80905660377358,
+     58.07226415094339
+    ],
+    [
+     58.126981132075464,
+     58.23641509433962
+    ],
+    [
+     58.291132075471694,
+     58.433584905660375
+    ],
+    [
+     58.477924528301884,
+     58.54301886792452
+    ],
+    [
+     58.5977358490566,
+     58.9043396226415
+    ],
+    [
+     59.977924528301884,
+     60.77792452830188
+    ],
+    [
+     62.037358490566035,
+     62.59584905660377
+    ],
+    [
+     62.683584905660375,
+     62.90245283018867
+    ],
+    [
+     63.023207547169804,
+     63.35150943396226
+    ],
+    [
+     63.47226415094339,
+     63.581698113207544
+    ],
+    [
+     63.63641509433962,
+     63.98641509433962
+    ],
+    [
+     64.05245283018867,
+     64.26094339622641
+    ],
+    [
+     64.33735849056603,
+     64.67698113207547
+    ],
+    [
+     65.77226415094339,
+     66.06754716981132
+    ],
+    [
+     66.13358490566037,
+     66.54962264150943
+    ],
+    [
+     66.6043396226415,
+     67.2288679245283
+    ],
+    [
+     68.09396226415093,
+     68.2477358490566
+    ],
+    [
+     68.30245283018867,
+     68.48830188679244
+    ],
+    [
+     68.53264150943396,
+     69.03641509433962
+    ],
+    [
+     69.09113207547169,
+     69.77037735849056
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 10,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Kendi bedenimi kurtardım. Ve kendi bedenim beni ihbar etti.",
+   "start": 70.79037735849057,
+   "end": 75.52245283018868,
+   "display_words": [
+    "Kendi",
+    "bedenimi",
+    "kurtardım.",
+    "Ve",
+    "kendi",
+    "bedenim",
+    "beni",
+    "ihbar",
+    "etti."
+   ],
+   "word_spans": [
+    [
+     70.79037735849057,
+     71.17339622641511
+    ],
+    [
+     71.21773584905661,
+     71.59037735849057
+    ],
+    [
+     71.63377358490567,
+     72.1488679245283
+    ],
+    [
+     73.21113207547171,
+     73.40830188679246
+    ],
+    [
+     73.4733962264151,
+     73.75830188679247
+    ],
+    [
+     73.80264150943397,
+     74.19698113207548
+    ],
+    [
+     74.4045283018868,
+     74.68943396226416
+    ],
+    [
+     74.74415094339624,
+     75.14981132075472
+    ],
+    [
+     75.21490566037737,
+     75.52245283018868
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": true,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  }
+ ],
+ "notes": [
+  {
+   "t": 0.0,
+   "text": "İlk 2 saniye — Tayfun şırıngayla atılır; Kerem bileğini havada yakalar. Dar merdivende boğuşma."
+  },
+  {
+   "t": 11.031132075471698,
+   "text": "Tayfun, Kerem'i duvara yapıştırır. Kerem nefes nefese."
+  },
+  {
+   "t": 20.599245283018867,
+   "text": "Kerem, Tayfun'un ağırlığını ona karşı kullanır: dirsek, diz, basamak. Şırınga merdivenden aşağı yuvarlanır."
+  },
+  {
+   "t": 26.74943396226415,
+   "text": "Alarm. Tayfun doğrulup aşağı kaçar. Kerem nefessiz, peşinden gidemez."
+  },
+  {
+   "t": 40.31566037735849,
+   "text": "Yukarıdan bir polis memuru koşarak gelir, silahını çeker."
+  },
+  {
+   "t": 43.50622641509433,
+   "text": "Murat duvara yaslanmış, titriyor. Kerem ona bakar ve bekler."
+  },
+  {
+   "t": 52.56584905660377,
+   "text": "Murat'ın titreyen parmağı Kerem'i gösterir."
+  },
+  {
+   "t": 69.77037735849056,
+   "text": "Kelepçe sesi. Kerem'in yüzü yere bastırılır."
+  },
+  {
+   "t": 70.17037735849057,
+   "text": "Son 3 saniye — Yerdeki Kerem'in gözü, merdivenin başındaki kendi bedeninde."
+  }
+ ],
+ "sfx": [
+  {
+   "gain": 0.7,
+   "type": "whoosh",
+   "t": 0.0
+  },
+  {
+   "gain": 0.8,
+   "type": "punch",
+   "at": 0.25,
+   "t": 0.25
+  },
+  {
+   "gain": 0.5,
+   "type": "braam",
+   "t": 0.0
+  },
+  {
+   "type": "punch",
+   "gain": 0.8,
+   "t": 11.031132075471698
+  },
+  {
+   "type": "punch",
+   "gain": 0.8,
+   "t": 20.599245283018867
+  },
+  {
+   "type": "punch",
+   "at": 0.35,
+   "gain": 0.7,
+   "t": 20.94924528301887
+  },
+  {
+   "type": "punch",
+   "at": 0.7,
+   "gain": 0.9,
+   "t": 21.299245283018866
+  },
+  {
+   "type": "rattle",
+   "word": "Şırınga",
+   "gain": 0.6,
+   "t": 24.569245283018866
+  },
+  {
+   "type": "alarm",
+   "dur": 6.0,
+   "gain": 0.35,
+   "t": 26.74943396226415
+  },
+  {
+   "type": "footsteps",
+   "at": 0.3,
+   "dur": 2.0,
+   "rate": 0.25,
+   "gain": 0.6,
+   "t": 27.04943396226415
+  },
+  {
+   "type": "footsteps",
+   "dur": 1.4,
+   "rate": 0.22,
+   "gain": 0.6,
+   "t": 40.31566037735849
+  },
+  {
+   "type": "gun_cock",
+   "at": 1.2,
+   "gain": 0.7,
+   "t": 41.51566037735849
+  },
+  {
+   "type": "heartbeat",
+   "count": 4,
+   "gain": 0.55,
+   "t": 48.80169811320754
+  },
+  {
+   "type": "braam",
+   "word": "öldürmeye",
+   "gain": 0.5,
+   "t": 55.21509433962264
+  },
+  {
+   "type": "cuffs",
+   "t": 69.77037735849056
+  }
+ ],
+ "duration": 78.122,
+ "end_sfx": true,
+ "report": {
+  "n": 8,
+  "title": "İhbar",
+  "tag": "47s-b08",
+  "youtube_title": "Bu beden dövüşmeyi bilmiyordu. Ama ben biliyordum | 47 Saniye #8",
+  "duration": 78.122,
+  "lines": 11,
+  "hook": {
+   "text": "Bu beden dövüşmeyi bilmiyordu. Ama ben biliyordum.",
+   "start": 0.1,
+   "first_sentence_end": 1.93,
+   "end": 3.99,
+   "speed": 0.988,
+   "ok": true
+  },
+  "chars": 851,
+  "qa": {
+   "1": {
+    "wer": 0.0,
+    "heard": "Bu beden dövüşmeyi bilmiyordu ama ben biliyordum.",
+    "bad": false,
+    "attempt": 0
+   },
+   "2": {
+    "wer": 0.0,
+    "heard": "Başka bir adamın bedenindeyim ve kendi bedenimi onu öldürmeye gelen adamdan korumak zorundaydım.",
+    "bad": false,
+    "attempt": 0
+   },
+   "3": {
+    "wer": 0.0,
+    "heard": "Tayfun benden iki kat iriydi ama yirmi yıllık polislik bana tek bir şey öğretmişti: Güçlü olan değil, önce düşünen kazanır.",
+    "bad": false,
+    "attempt": 0
+   },
+   "4": {
+    "wer": 0.0,
+    "heard": "Onun ağırlığını kendisine karşı kullandım. Şırınga merdivenden aşağı yuvarlandı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "5": {
+    "wer": 0.0,
+    "heard": "Tayfun kaçtı. Peşinden koşmak istedim. Bu beden izin vermedi. Ciğerlerim yanıyordu. Dizlerim titriyordu ama kendi bedenim hâlâ nefes alıyordu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "6": {
+    "wer": 0.0,
+    "heard": "Kıpırdama. Yere yat.",
+    "bad": false,
+    "attempt": 0
+   },
+   "7": {
+    "wer": 0.0,
+    "heard": "Tek kelime etse yeterdi. Bu adam beni kurtardı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "8": {
+    "wer": 0.0,
+    "heard": "Bekledim. O tek kelimeyi bekledim.",
+    "bad": false,
+    "attempt": 0
+   },
+   "9": {
+    "wer": 0.0,
+    "heard": "Bu adam beni öldürmeye geldi.",
+    "bad": false,
+    "attempt": 0
+   },
+   "10": {
+    "wer": 0.0,
+    "heard": "Gözlerinde korkudan başka bir şey de vardı: Kıskançlık. Günlerdir onun kızına iyi geceler diyen bendim. Polis bedeninde güvendeydi ve bunu kaybetmek istemiyordu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "11": {
+    "wer": 0.0,
+    "heard": "Kendi bedenimi kurtardım ve kendi bedenim beni ihbar etti.",
+    "bad": false,
+    "attempt": 0
+   }
+  },
+  "wer_mean": 0.0,
+  "roles": [
+   "kerem",
+   "memur"
+  ]
+ }
+}

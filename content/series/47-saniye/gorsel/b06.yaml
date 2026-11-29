@@ -1,0 +1,114 @@
+# Bölüm 6: çekim listesi + 3D yönetmen planı (d: kısa sahne dili, bkz. viral/drama3d.py parse_d)
+shots:
+- at: 0
+  loc: ev_mutfak
+  chars:
+  - murat
+  - defne
+  wear:
+    defne: wearing pajamas, no raincoat
+  move: hook
+  p: 'Dark kitchen: in the foreground a trembling hand holds an open bottle; in the doorway behind, DEFNE in pajamas watches silently.'
+  d: murat@center:hold_out:craving:bottle + defne/pajamas@door_in:stand:sad | ots murat>defne
+- at: L2
+  loc: ev_mutfak
+  chars:
+  - murat
+  move: push_in
+  p: Close-up of MURAT's face, sweating, struggling against the craving.
+  d: murat@center:stand:craving | close murat
+- at: N2
+  loc: ev_mutfak
+  chars:
+  - murat
+  - defne
+  wear:
+    defne: wearing pajamas, no raincoat
+  move: drift
+  p: MURAT pours the bottle into the sink while DEFNE watches from the doorway.
+  d: murat@sink:hold_out:determined:bottle + defne/pajamas@door_in:stand:sad | two murat,defne
+- at: L4
+  loc: ev_mutfak
+  chars:
+  - defne
+  wear:
+    defne: wearing pajamas, no raincoat
+  move: push_in
+  p: DEFNE in pajamas, arms folded, a disbelieving look far too old for her age.
+  d: defne/pajamas@door_in:arms_crossed:cold | close defne
+- at: N3
+  move: push_in
+  p: 'Desaturated flashback, 1990s: a small boy sits up in bed as the bedroom door is flung open; the long shadow of a drunk man fills the doorway.'
+  d: '| free 1.5,1.4,1.2>-0.9,0.6,-0.6 filter=flashback'
+  loc: defne_oda
+- at: L6:O
+  move: push_in
+  p: Close-up of a man's knuckles gently knocking on a wooden door, warm light around the frame.
+  d: kerem@door_in:knock:calm | insert kerem:handR dist=0.4 filter=flashback
+  loc: ev_koridor
+- at: L6:Hiç
+  loc: ev_mutfak
+  chars:
+  - murat
+  move: push_in
+  p: Close-up of MURAT, eyes glistening with an old childhood pain.
+  d: murat@center:stand:sad | close murat
+- at: N4
+  loc: ev_mutfak
+  chars:
+  - murat
+  - defne
+  wear:
+    defne: wearing pajamas, no raincoat
+  move: drift
+  p: MURAT shivers on the kitchen floor; DEFNE gently drapes her small blanket over his shoulders.
+  d: murat@floor:sit_slump:exhausted + defne/pajamas@mid2:stand:sad | two murat,defne
+- at: N5
+  loc: ev_salon
+  chars:
+  - murat_tiras
+  move: drift
+  p: 'Morning montage: MURAT, now clean-shaven, sits on the sofa deleting betting apps from his phone one by one.'
+  d: murat_tiras@sofa_sit:phone:determined:phone | medium murat_tiras
+- at: L8:Tıraş
+  loc: ev_banyo
+  chars:
+  - murat_tiras
+  move: push_in
+  p: MURAT, freshly shaven, looks at himself in the bathroom mirror with a razor in his hand, a new man.
+  d: murat_tiras@center:touch_face:calm | close murat_tiras
+- at: L8:Defne'nin
+  loc: sokak
+  chars:
+  - murat_tiras
+  move: drift
+  p: MURAT kneels on the street fixing the chain of a small pink bicycle with greasy, skilled hands.
+  d: murat_tiras@center:kneel:determined | medium murat_tiras yaw=0.8
+- at: N6
+  loc: sokak
+  chars:
+  - defne
+  move: pan_right
+  p: DEFNE in her yellow raincoat rides her pink bicycle and smiles for the first time.
+  d: defne@mid:stand:smile | medium defne
+- at: N7
+  loc: ev_salon
+  chars:
+  - zeynep
+  move: push_in
+  p: ZEYNEP in the doorway with her arms crossed, suspicious, studying him.
+  d: zeynep@door_in:arms_crossed:cold | close zeynep
+- at: N8
+  loc: ev_salon
+  chars:
+  - murat_tiras
+  move: push_in
+  p: MURAT's phone lights up with a breaking-news notification, nothing readable, its glow on his hand.
+  d: murat_tiras@center:phone:confused:phone | insert murat_tiras:handR dist=0.35
+- at: N9
+  loc: ev_salon
+  chars:
+  - murat_tiras
+  move: push_in
+  p: MURAT frozen, staring at the phone screen, the light on his stunned face.
+  d: murat_tiras@center:phone:shock:phone | close murat_tiras

@@ -1,0 +1,30 @@
+# Bölüm 10 — Kapıdaki Yüz (Gün 5)
+n: 10
+title: "Kapıdaki Yüz"
+day: "GÜN 5"
+next: "Seçim"
+pinned: "Sen Zeynep olsan hangisine inanırdın?"
+voices: { KEREM: murat, MURAT: kerem }
+hook_sfx: [ { type: footsteps, dur: 0.6, rate: 0.28 }, braam ]
+lines:
+  - { note: "İlk 2 saniye — Apartman merdiveni. Kerem son basamakta durur. Açık kapının önündeki adam yan döner; bileğinde hastane bilekliği var. Yüzü, Kerem'in kendi yüzü." }
+  - { who: ANLATICI, say: "Kapıda benim yüzüm vardı." }
+  - { who: ANLATICI, say: "Başka bir adamın bedenindeyim. Ve o adam, benim bedenimle, karısının kapısındaydı.", gap: 0.35 }
+  - { note: "Kısa geri dönüş: Kerem merdivenleri koşarak çıkarken yukarıdan gelen ses. Kapı yumruklanıyor: güm, güm, güm.", gap: 0.4, sfx: [ { type: pound, count: 3 }, { type: footsteps, at: 0.2, dur: 3.0, rate: 0.24, gain: 0.5 } ] }
+  - { who: ANLATICI, say: "Merdivenden çıkarken sesini duydum. Kapıyı yumrukluyordu. Murat'ın bu evde bildiği tek kapı çalma şekli buydu. Merdivenleri ikişer ikişer çıktım. Bu beden artık beni dinliyordu.", sfx: [ { type: pound, word: "yumrukluyordu", count: 3, gain: 0.6 } ] }
+  - { note: "Kapıda şaşkın bir Zeynep.", gap: 0.5, sfx: [door] }
+  - { who: ZEYNEP, say: "Komiserim? Kocam yüzünden mi geldiniz?" }
+  - { who: MURAT, say: "Zeynep... benim. Murat. Evinde kalan o adam ben değilim.", note: "MURAT (Kerem'in sesiyle)" }
+  - { who: ZEYNEP, say: "Ne saçmalıyorsunuz? Kocamı dün gece sizin yüzünüzden gözaltına aldılar!" }
+  - { who: MURAT, say: "Defne doğduğunda kulağına bir şey fısıldadım. Sadece sen duydun: “Baban seni hiç üzmeyecek.”" }
+  - { note: "Zeynep'in eli ağzına gider.", gap: 0.8 }
+  - { who: ZEYNEP, say: "Bunu... kimseye söylemedim.", fx: whisper, note: "ZEYNEP (fısıltıyla)" }
+  - { who: ANLATICI, say: "Murat o sözü hiç tutmamıştı. Ama Zeynep o fısıltıyı hiç unutmamıştı." }
+  - { who: MURAT, say: "Bana bak, Zeynep. Gözlerime bak." }
+  - { who: ANLATICI, say: "Kendi gözlerim, bir kadına yalvarıyordu." }
+  - { note: "Zeynep merdivenin başındaki Kerem'i fark eder. Bakışı ikisi arasında gidip gelir: kocasının bedeni, kocasının sözleri.", gap: 0.7, sfx: [ { type: heartbeat, count: 3, gain: 0.5 } ] }
+  - { who: ANLATICI, say: "Dün bana “Sen kimsin?” diye sormuştu. Cevap şimdi kapısındaydı." }
+  - { note: "Koridorun ucunda, elinde boya kalemleriyle Defne.", gap: 0.6 }
+  - { who: ANLATICI, say: "Ve koridorun ucunda, her şeyi duyan biri vardı. Elindeki boya kalemleri yere düştü.", sfx: [ { type: crayons, word: "düştü", gain: 0.8 } ] }
+  - { note: "Son 3 saniye — Zeynep'in titreyen yüzü.", gap: 0.6 }
+  - { who: ZEYNEP, say: "Hanginiz... benim kocam?", cliff: true }

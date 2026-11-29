@@ -1,0 +1,40 @@
+47 Saniye — Bölüm 8: İhbar · 78.1 sn
+====================================
+
+Zaman kodları videodaki saniyedir (dk:sn). GÖRÜNTÜ satırları, o görüntünün başlaması gereken anı gösterir.
+
+00:00.00              ▸ GÖRÜNTÜ: İlk 2 saniye — Tayfun şırıngayla atılır; Kerem bileğini havada yakalar. Dar merdivende boğuşma.
+00:00.00                 ♪ whoosh
+00:00.00                 ♪ braam
+00:00.10 – 00:03.99   ANLATICI: Bu beden dövüşmeyi bilmiyordu. Ama ben biliyordum.
+00:00.25                 ♪ punch
+00:04.34 – 00:11.03   ANLATICI: Başka bir adamın bedenindeyim. Ve kendi bedenimi, onu öldürmeye gelen adamdan korumak zorundaydım.
+00:11.03              ▸ GÖRÜNTÜ: Tayfun, Kerem'i duvara yapıştırır. Kerem nefes nefese.
+00:11.03                 ♪ punch
+00:11.65 – 00:20.60   ANLATICI: Tayfun benden iki kat iriydi. Ama yirmi yıllık polislik bana tek bir şey öğretmişti: Güçlü olan değil, önce düşünen kazanır.
+00:20.60              ▸ GÖRÜNTÜ: Kerem, Tayfun'un ağırlığını ona karşı kullanır: dirsek, diz, basamak. Şırınga merdivenden aşağı yuvarlanır.
+00:20.60                 ♪ punch
+00:20.95                 ♪ punch
+00:21.12 – 00:26.75   ANLATICI: Onun ağırlığını kendisine karşı kullandım. Şırınga merdivenden aşağı yuvarlandı.
+00:21.30                 ♪ punch
+00:24.57                 ♪ rattle
+00:26.75              ▸ GÖRÜNTÜ: Alarm. Tayfun doğrulup aşağı kaçar. Kerem nefessiz, peşinden gidemez.
+00:26.75                 ♪ alarm
+00:27.05                 ♪ footsteps
+00:27.37 – 00:40.32   ANLATICI: Tayfun kaçtı. Peşinden koşmak istedim. Bu beden izin vermedi. Ciğerlerim yanıyordu, dizlerim titriyordu. Ama kendi bedenim hâlâ nefes alıyordu.
+00:40.32              ▸ GÖRÜNTÜ: Yukarıdan bir polis memuru koşarak gelir, silahını çeker.
+00:40.32                 ♪ footsteps
+00:41.52                 ♪ gun_cock
+00:42.02 – 00:43.51   POLİS MEMURU: Kıpırdama! Yere yat!
+00:43.51              ▸ GÖRÜNTÜ: Murat duvara yaslanmış, titriyor. Kerem ona bakar ve bekler.
+00:44.23 – 00:48.20   ANLATICI: Tek kelime etse yeterdi: “Bu adam beni kurtardı.”
+00:48.80                 ♪ heartbeat
+00:48.80 – 00:52.57   ANLATICI: Bekledim. O tek kelimeyi bekledim.
+00:52.57              ▸ GÖRÜNTÜ: Murat'ın titreyen parmağı Kerem'i gösterir.
+00:53.39 – 00:56.11   MURAT (Kerem'in sesiyle): Bu adam... beni öldürmeye geldi.
+00:55.22                 ♪ braam
+00:56.47 – 01:09.77   ANLATICI: Gözlerinde korkudan başka bir şey de vardı: kıskançlık. Günlerdir onun kızına iyi geceler diyen bendim. Polis bedeninde güvendeydi. Ve bunu kaybetmek istemiyordu.
+01:09.77              ▸ GÖRÜNTÜ: Kelepçe sesi. Kerem'in yüzü yere bastırılır.
+01:09.77                 ♪ cuffs
+01:10.17              ▸ GÖRÜNTÜ: Son 3 saniye — Yerdeki Kerem'in gözü, merdivenin başındaki kendi bedeninde.
+01:10.79 – 01:15.52   ANLATICI: Kendi bedenimi kurtardım. Ve kendi bedenim beni ihbar etti.

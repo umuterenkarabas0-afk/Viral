@@ -1,0 +1,26 @@
+# Bölüm 3 — Tespih (Gün 3)
+n: 3
+title: "Tespih"
+day: "GÜN 3"
+next: "Şüpheli"
+pinned: "Kerem ne yapmalı: Rüstem'e boyun mu eğsin, polise mi gitsin?"
+voices: { KEREM: murat }
+hook_sfx: [ { type: whoosh, gain: 0.6 }, { type: slam, at: 0.35 }, braam ]
+lines:
+  - { note: "İlk 2 saniye — Apartman kapısından çıkan adamın ensesini kocaman bir el kavrar; siyah bir arabaya itilir. Kapı çarpar." }
+  - { who: ANLATICI, say: "Ensemde bir el hissettim." }
+  - { who: ANLATICI, say: "Başka bir adamın bedenindeyim. Ve bu adamın borçları kapıya dayanmıştı.", gap: 0.35 }
+  - { note: "Kısa geri dönüş, aynı sabah: titreyen eller, lavaboya boşalan rakı şişeleri. Kapı eşiğinde Zeynep, kolları kavuşturulmuş.", gap: 0.6, sfx: [ { type: pour, dur: 2.4, gain: 0.6 } ] }
+  - { who: ANLATICI, say: "O sabah ellerim titriyordu. Bu beden içki istiyordu. Bütün şişeleri lavaboya boşalttım. Her şişe boşaldıkça bu beden bana küfrediyordu.", sfx: [ { type: glass, word: "şişeleri", gain: 0.5 } ] }
+  - { who: ZEYNEP, say: "Kaçıncı bu, Murat?" }
+  - { who: ANLATICI, say: "Demek bunu daha önce de yapmıştı. Ve hep geri dönmüştü." }
+  - { note: "Araba içi. Arka koltukta gri takımlı, beyaz sakallı bir adam; elinde kehribar bir tespih. Tespih tıkırtısı. Kapı tarafında kel, iri bir adam (Tayfun).", gap: 0.9, sfx: [ { type: beads, dur: 2.2 } ] }
+  - { who: ANLATICI, say: "Arka koltuktaki adamı tanıdım. Rüstem. Kaçak bahis, tefecilik... ve arkasında hiç kanıt bırakmayan bir adam. İki yıldır peşindeydim.", sfx: [ { type: braam, word: "Rüstem", gain: 0.45 } ] }
+  - { who: RÜSTEM, say: "Kaza güzeldi, evlat. Ama polis ölmedi. Borcun da silinmedi.", sfx: [ { type: beads, at: -0.3, dur: 1.2, gain: 0.6 } ] }
+  - { who: ANLATICI, say: "Demek kaza değildi. Rüstem, borcunu silme sözüyle Murat'ı bana çarpması için tutmuştu." }
+  - { note: "Rüstem telefonunu uzatır: okul kapısında, sarı yağmurluklu Defne'nin fotoğrafı.", gap: 0.7 }
+  - { who: RÜSTEM, say: "Polis yoğun bakımda. Kazadan bir hafta geçmeden ölecek. Taksiciler hastaneye de gider, değil mi? Yoksa kızını bir daha göremezsin.", sfx: [ { type: beads, at: -0.4, dur: 1.0, gain: 0.5 } ] }
+  - { who: ANLATICI, say: "Tespihin her tıkırtısı, geri sayan bir saat gibiydi. Dört günüm vardı.", sfx: [ { type: beads, at: -0.2, dur: 3.2, gain: 0.55 }, { type: ticks, word: "Dört", count: 4, gain: 0.5 } ] }
+  - { note: "Kapı açılır, Tayfun onu kaldırıma iter. Araba uzaklaşır, tespih sesi kesilir.", gap: 0.7, sfx: [ { type: slam, gain: 0.6 }, { type: engine, at: 0.4, dur: 2.0, gain: 0.5 } ] }
+  - { note: "Son 3 saniye — Kerem kaldırımda, yüzü kameraya dönük.", gap: 0.6 }
+  - { who: ANLATICI, say: "İki yıldır avladığım adam, benden bir polisi öldürmemi istiyordu. O polis... bendim.", cliff: true }

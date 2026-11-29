@@ -1,0 +1,113 @@
+# Bölüm 5: çekim listesi + 3D yönetmen planı (d: kısa sahne dili, bkz. viral/drama3d.py parse_d)
+shots:
+- at: 0
+  loc: trafik
+  chars:
+  - murat
+  move: hook
+  p: 'Handheld over-the-shoulder shot: MURAT running breathless between gridlocked yellow taxis on a crowded avenue.'
+  d: murat@center:run:exhausted | medium murat yaw=0.6
+- at: L2
+  loc: trafik
+  chars:
+  - murat
+  move: pan_right
+  p: 'Wide shot of the gridlocked avenue: MURAT weaving desperately between honking cars.'
+  d: murat@mid:run:exhausted | wide murat yaw=0.3
+- at: N2
+  loc: trafik
+  chars:
+  - murat
+  move: push_in
+  p: MURAT clings to a lamppost, bent over, coughing, sweat running down his face.
+  d: murat@sidewalk:lean_table:exhausted | medium murat
+- at: L3:Ya
+  loc: trafik
+  chars:
+  - murat
+  move: push_in
+  p: Close-up of MURAT running, face twisted with fear, the city a blur behind him.
+  d: murat@center:run:terror | close murat
+- at: N3
+  loc: okul
+  chars:
+  - defne
+  move: drift
+  p: At the school gate DEFNE in her yellow raincoat holds a big colorful lollipop, looking up innocently.
+  d: defne@center:stand:neutral:lollipop | medium defne
+- at: L5
+  loc: okul
+  chars:
+  - defne
+  move: push_in
+  focus:
+  - 0.5
+  - 0.6
+  p: Close-up of the bright lollipop in DEFNE's small hand.
+  d: defne@center:hold_out:neutral:lollipop | insert defne:handR dist=0.3
+- at: L5:Tayfun
+  loc: okul
+  chars:
+  - tayfun
+  move: push_in
+  p: 'Memory flash: TAYFUN, the huge bald man, crouches near the school gate offering candy, his face in cold shadow.'
+  d: tayfun@mid:kneel:cold:lollipop | medium tayfun filter=flashback
+- at: N4
+  loc: okul
+  chars:
+  - murat
+  - defne
+  move: drift
+  p: MURAT kneels on the pavement with his arms open; DEFNE takes a careful step back, wary.
+  d: murat@center:kneel_arms:plead + defne@mid2:stand:fear | two murat,defne
+- at: L6:Ama
+  loc: sokak
+  chars:
+  - murat
+  - defne
+  move: push_in
+  focus:
+  - 0.5
+  - 0.6
+  p: 'Close-up: DEFNE''s small hand briefly holding the tip of MURAT''s finger as they cross a street.'
+  d: murat@center:carry_child_hand:soft_smile + defne@mid:stand:neutral | insert murat:handR dist=0.45
+- at: N5
+  loc: ev_banyo
+  chars:
+  - murat
+  move: drift
+  p: '3 a.m.: MURAT walks like a sleepwalker into the dark bathroom, sweating.'
+  d: murat@center:walk:craving | medium murat
+- at: L7:Terliyordum
+  loc: ev_banyo
+  chars:
+  - murat
+  move: push_in
+  p: Close-up of MURAT sweating, eyes wild, fighting his own body's craving.
+  d: murat@center:stand:craving | close murat
+- at: L7:Ayaklarım
+  loc: ev_banyo
+  chars:
+  - murat
+  move: pan_down
+  p: MURAT pulls the washing machine away from the wall; a bottle is taped to its back.
+  d: murat@machine:grab:craving | medium murat yaw=0.8
+- at: N6
+  loc: ev_banyo
+  chars:
+  - murat
+  move: push_in
+  focus:
+  - 0.5
+  - 0.55
+  p: Close-up of trembling hands twisting open the bottle cap.
+  d: murat@machine:hold_out:craving:bottle | insert murat:handR dist=0.35
+- at: N7
+  loc: ev_banyo
+  chars:
+  - defne
+  wear:
+    defne: wearing pajamas, no raincoat
+  move: push_in
+  p: In the doorway DEFNE in pajamas stands at the edge of the light, staring with sad, knowing eyes.
+  d: defne/pajamas@door_in:stand:sad | close defne

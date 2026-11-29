@@ -1,0 +1,34 @@
+# Bölüm 13 — Namlu (Gün 7)
+n: 13
+title: "Namlu"
+day: "GÜN 7"
+next: "47 Saniye"
+pinned: "Murat'ın fedakârlığı yaptığını siler mi?"
+voices: { KEREM: murat, MURAT: kerem }
+hook_sfx: [ { type: gun_cock, gain: 0.9 }, braam ]
+lines:
+  - { note: "İlk 2 saniye — Tabancayı tutan bir el. Namlunun ucunda, Kerem'in kendi yüzü." }
+  - { who: ANLATICI, say: "Namlunun ucunda kendi yüzüm vardı." }
+  - { who: ANLATICI, say: "Başka bir adamın bedenindeyim. Ve bu adamın kızını kurtarmak için kendi bedenimi vurmam isteniyordu. Rüstem hiçbir zaman kendi eliyle öldürmezdi. Arkasında kanıt bırakmazdı. Polisi ben vuracaktım. Hapse ben girecektim. Onun elleri yine temiz kalacaktı.", gap: 0.35, sfx: [ { type: harbor, dur: 14.0, gain: 0.45 } ] }
+  - { note: "Murat kıpırdamadan Kerem'e bakar.", gap: 0.6 }
+  - { who: MURAT, say: "Vur. Kızımı kurtar.", fx: whisper, note: "MURAT (Kerem'in sesiyle, fısıltıyla)" }
+  - { note: "Defne bandı ağzından kaydırır.", gap: 0.6, sfx: [ { type: tape, gain: 0.6 } ] }
+  - { who: DEFNE, say: "Baba!" }
+  - { who: ANLATICI, say: "İkimiz de aynı anda döndük. Biri onun gerçek babasıydı. Diğeri, günlerdir ona iyi geceler diyen adam.", gap: 0.5 }
+  - { note: "Kerem derin bir nefes alır.", gap: 0.7, sfx: [ { type: heartbeat, count: 2, gain: 0.6 } ] }
+  - { who: KEREM, say: "Kuzguncuk.", note: "KEREM (Murat'ın sesiyle)" }
+  - { who: RÜSTEM, say: "Ne dedin?", gap: 0.5 }
+  - { who: ANLATICI, say: "Ayla'yla anlaştığımız kelime. Defterin sırtındaki mikrofon onu duydu." }
+  - { note: "Projektörler yanar.", gap: 0.3, sfx: [floodlight] }
+  - { who: AYLA, say: "Polis! Silahları bırakın!", fx: megaphone, note: "AYLA (megafonla)", gap: 0.7 }
+  - { note: "Tayfun tabancasını Defne'ye çevirir.", gap: 0.5 }
+  - { who: ANLATICI, say: "Tayfun'un namlusu Defne'ye döndü. Benim bedenim, benden önce koştu." }
+  - { note: "Murat, Defne'nin önüne atılır. Silah sesi. Aynı anda Kerem ateş eder; Tayfun'un omzu geriye savrulur.", gap: 0.2, sfx: [ { type: gunshot, gain: 1.0 }, { type: gunshot, at: 0.18, gain: 0.9 } ] }
+  - { who: ANLATICI, say: "Bu beden altı gündür tek damla içmemişti. Ve yıllardır ilk kez... eli titremedi.", gap: 1.2 }
+  - { note: "Murat yere yığılır; göğsünde kan. Defne başına diz çöker.", gap: 0.6 }
+  - { who: ANLATICI, say: "Kurşun benim göğsüme girdi. Ama acıyı başka bir adam çekti." }
+  - { who: DEFNE, say: "Baba...", gap: 0.6 }
+  - { who: ANLATICI, say: "Benim yüzüme “baba” dedi. Bu sefer doğru adama." }
+  - { note: "Motor sesi. Farlar. Rüstem'in arabası patinaj yaparak döner.", gap: 0.3, sfx: [ { type: engine, dur: 3.0, gain: 0.8 }, { type: screech, at: 0.5, dur: 1.6, gain: 0.6 } ] }
+  - { note: "Son 3 saniye — Farlar kameraya doğru büyür.", gap: 0.8 }
+  - { who: ANLATICI, say: "Ve Rüstem'in arabası doğruca üstümüze geliyordu.", cliff: true }

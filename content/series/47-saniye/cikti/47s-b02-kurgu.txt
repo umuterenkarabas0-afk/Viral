@@ -1,0 +1,32 @@
+47 Saniye — Bölüm 2: Siyah Kalem · 81.4 sn
+==========================================
+
+Zaman kodları videodaki saniyedir (dk:sn). GÖRÜNTÜ satırları, o görüntünün başlaması gereken anı gösterir.
+
+00:00.00              ▸ GÖRÜNTÜ: İlk 2 saniye — Bir telefon yüze doğru kalkar; yüz tanıma kilidi “tık” diye açılır. Ekrana yansıyan yüz Murat'ın.
+00:00.00                 ♪ unlock
+00:00.00                 ♪ braam
+00:00.10 – 00:03.50   ANLATICI: Telefon yüzümü tanıdı. Ben tanımıyordum.
+00:03.85 – 00:13.30   ANLATICI: Başka bir adamın bedeninde uyandım. Ertesi gün kendi isteğimle taburcu oldum ve onun evine gittim. Zeynep yol boyunca tek kelime etmedi.
+00:13.30              ▸ GÖRÜNTÜ: Dağınık bir salon. Boş rakı şişeleri, sehpada bahis kuponları, duvarda bir yumruk izi.
+00:13.30                 ♪ glass
+00:14.02 – 00:24.79   ANLATICI: Telefonda dört ayrı kaçak bahis hesabı vardı. Dolapta rakı. Duvarda bir yumruk izi. Bu evde herkes ses çıkarmadan yürüyordu.
+00:24.79              ▸ GÖRÜNTÜ: Buzdolabında bir çocuk resmi: anne, kız ve yüzü siyah kalemle karalanmış bir baba.
+00:25.51 – 00:41.26   ANLATICI: Buzdolabında bir resim vardı. Anne, kız... ve yüzü siyah kalemle karalanmış bir baba. O baba artık bendim. Defne resme baktığımı fark etti. Hemen odasına kaçtı.
+00:32.47                 ♪ braam
+00:39.11                 ♪ footsteps
+00:41.26              ▸ GÖRÜNTÜ: Gece. Koridor. Kerem, Defne'nin aralık kapısının önünde durur ve kapıyı iki kez, yavaşça çalar. Tık tık.
+00:41.26                 ♪ knock2
+00:42.96 – 00:44.81   ANLATICI: Yatmadan önce kapısını çaldım.
+00:45.17 – 00:46.01   KEREM (Murat'ın sesiyle): İyi geceler, Defne.
+00:46.01              ▸ GÖRÜNTÜ: Defne yatakta doğrulur. Önce kapıya, sonra ona bakar. Cevap vermez.
+00:47.13 – 00:50.65   ANLATICI: Cevap vermedi. Bana ilk kez gören biri gibi baktı.
+00:50.65              ▸ GÖRÜNTÜ: Salon. Kerem kanepeye uzanır, üstüne ince bir battaniye çeker.
+00:51.37 – 01:00.36   ANLATICI: O gece kanepede yattım. Bu benim evim değildi. O kadın benim karım değildi. Ve ne olursa olsun, öyle davranmayacaktım.
+01:00.36              ▸ GÖRÜNTÜ: Karanlıkta telefon titrer. Ekranda “R” adıyla kayıtlı birinden mesaj.
+01:00.36                 ♪ vibrate
+01:00.98 – 01:07.19   ANLATICI: Gece ikide telefon titredi. Adı sadece “R” diye kayıtlı biri yazmıştı.
+01:07.30                 ♪ msg
+01:07.55 – 01:09.50   MESAJ (ekranda ve seste): Polis yaşıyor. İş bitmedi.
+01:09.50              ▸ GÖRÜNTÜ: Son 3 saniye — Mesajın yakın planı; Kerem'in gözleri.
+01:10.12 – 01:18.83   ANLATICI: Bu bir kaza değildi. Biri beni öldürtmek istemişti. Ve kullandığı el... şimdi benimdi.

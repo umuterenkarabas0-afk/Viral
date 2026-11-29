@@ -1,0 +1,29 @@
+# Bölüm 8 — İhbar (Gün 4)
+n: 8
+title: "İhbar"
+day: "GÜN 4"
+next: "Kuzguncuk"
+pinned: "Murat neden ihbar etti: korku mu, kıskançlık mı?"
+voices: { KEREM: murat, MURAT: kerem }
+hook_sfx: [ { type: whoosh, gain: 0.7 }, { type: punch, at: 0.25 }, braam ]
+lines:
+  - { note: "İlk 2 saniye — Tayfun şırıngayla atılır; Kerem bileğini havada yakalar. Dar merdivende boğuşma." }
+  - { who: ANLATICI, say: "Bu beden dövüşmeyi bilmiyordu. Ama ben biliyordum." }
+  - { who: ANLATICI, say: "Başka bir adamın bedenindeyim. Ve kendi bedenimi, onu öldürmeye gelen adamdan korumak zorundaydım.", gap: 0.35 }
+  - { note: "Tayfun, Kerem'i duvara yapıştırır. Kerem nefes nefese.", gap: 0.5, sfx: [ { type: punch, gain: 0.8 } ] }
+  - { who: ANLATICI, say: "Tayfun benden iki kat iriydi. Ama yirmi yıllık polislik bana tek bir şey öğretmişti: Güçlü olan değil, önce düşünen kazanır." }
+  - { note: "Kerem, Tayfun'un ağırlığını ona karşı kullanır: dirsek, diz, basamak. Şırınga merdivenden aşağı yuvarlanır.", gap: 0.4, sfx: [ { type: punch, gain: 0.8 }, { type: punch, at: 0.35, gain: 0.7 }, { type: punch, at: 0.7, gain: 0.9 } ] }
+  - { who: ANLATICI, say: "Onun ağırlığını kendisine karşı kullandım. Şırınga merdivenden aşağı yuvarlandı.", sfx: [ { type: rattle, word: "Şırınga", gain: 0.6 } ] }
+  - { note: "Alarm. Tayfun doğrulup aşağı kaçar. Kerem nefessiz, peşinden gidemez.", gap: 0.5, sfx: [ { type: alarm, dur: 6.0, gain: 0.35 }, { type: footsteps, at: 0.3, dur: 2.0, rate: 0.25, gain: 0.6 } ] }
+  - { who: ANLATICI, say: "Tayfun kaçtı. Peşinden koşmak istedim. Bu beden izin vermedi. Ciğerlerim yanıyordu, dizlerim titriyordu. Ama kendi bedenim hâlâ nefes alıyordu." }
+  - { note: "Yukarıdan bir polis memuru koşarak gelir, silahını çeker.", gap: 0.4, sfx: [ { type: footsteps, dur: 1.4, rate: 0.22, gain: 0.6 }, { type: gun_cock, at: 1.2, gain: 0.7 } ] }
+  - { who: POLİS MEMURU, say: "Kıpırdama! Yere yat!", gap: 1.3 }
+  - { note: "Murat duvara yaslanmış, titriyor. Kerem ona bakar ve bekler.", gap: 0.6 }
+  - { who: ANLATICI, say: "Tek kelime etse yeterdi: “Bu adam beni kurtardı.”" }
+  - { who: ANLATICI, say: "Bekledim. O tek kelimeyi bekledim.", gap: 0.6, sfx: [ { type: heartbeat, count: 4, gain: 0.55 } ] }
+  - { note: "Murat'ın titreyen parmağı Kerem'i gösterir.", gap: 0.7 }
+  - { who: MURAT, say: "Bu adam... beni öldürmeye geldi.", note: "MURAT (Kerem'in sesiyle)", sfx: [ { type: braam, word: "öldürmeye", gain: 0.5 } ] }
+  - { who: ANLATICI, say: "Gözlerinde korkudan başka bir şey de vardı: kıskançlık. Günlerdir onun kızına iyi geceler diyen bendim. Polis bedeninde güvendeydi. Ve bunu kaybetmek istemiyordu." }
+  - { note: "Kelepçe sesi. Kerem'in yüzü yere bastırılır.", gap: 0.4, sfx: [cuffs] }
+  - { note: "Son 3 saniye — Yerdeki Kerem'in gözü, merdivenin başındaki kendi bedeninde.", gap: 0.5 }
+  - { who: ANLATICI, say: "Kendi bedenimi kurtardım. Ve kendi bedenim beni ihbar etti.", cliff: true }

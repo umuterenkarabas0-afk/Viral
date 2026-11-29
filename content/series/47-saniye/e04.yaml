@@ -1,0 +1,24 @@
+# Bölüm 4 — Şüpheli (Gün 3)
+n: 4
+title: "Şüpheli"
+day: "GÜN 3"
+next: "Saklanan Şişe"
+pinned: "Ayla'ya gerçeği söylemeli miydi?"
+voices: { KEREM: murat }
+hook_sfx: [ slap, braam ]
+lines:
+  - { note: "İlk 2 saniye — Sorgu odası. Bir kadın polis masaya bir dosya fırlatır; içinden Kerem'in yoğun bakım fotoğrafı kayar." }
+  - { who: ANLATICI, say: "Kendi cinayetimin şüphelisiydim." }
+  - { who: ANLATICI, say: "Başka bir adamın bedenindeyim. Karşımda yedi yıllık ortağım Ayla vardı. Ve beni tanımıyordu.", gap: 0.35 }
+  - { who: AYLA, say: "Kerem iki yıldır Rüstem'i araştırıyordu. O gece de onun bahis merkezini gözetliyordu. Sen Rüstem'e borçlusun. Ve gece üçte, tam onun arabasına çarpıyorsun. Tesadüf mü?", sfx: [ { type: slap, word: "Tesadüf", gain: 0.45 } ] }
+  - { who: ANLATICI, say: "Ona her şeyi anlatmak istedim. Ama “Ben komiserim” diyen bir sarhoşa kim inanırdı? Üstelik Rüstem'in telefonunda Defne'nin fotoğrafı vardı." }
+  - { who: KEREM, say: "Sarhoştum. Hatırlamıyorum.", note: "KEREM (Murat'ın sesiyle)", gap: 0.6 }
+  - { who: ANLATICI, say: "Bu odada yüzlerce yalan dinlemiştim. İlk kez ben söylüyordum." }
+  - { note: "Ayla masaya eğilir. Sağ eli hafifçe titrer.", gap: 0.7 }
+  - { who: ANLATICI, say: "Ayla'nın sağ eli titriyordu. Ağlamamak için kendini sıktığında hep öyle olurdu." }
+  - { who: AYLA, say: "Kerem ölürse seni ömür boyu içeride tutarım. Hâkim seni adli kontrolle bıraktı; şehirden çıkmak yok. Ama ben seni bırakmadım." }
+  - { note: "Emniyetin önü. Kerem dışarı çıkar. Karşı kaldırımda siyah bir araba. Telefonu titrer.", gap: 0.7, sfx: [ { type: traffic, dur: 4.0, gain: 0.5 } ] }
+  - { who: ANLATICI, say: "Karşı kaldırımdaki siyah arabayı tanıdım.", sfx: [ { type: vibrate, after: true } ] }
+  - { who: MESAJ, say: "Polisle güzel sohbet ettin mi, evlat? Kızın okuldan çıktı. Bak bakalım kiminle.", fx: message, note: "MESAJ (R)", gap: 0.7, sfx: [ { type: msg, at: -0.25 } ] }
+  - { note: "Son 3 saniye — Kerem'in yüzü; arkasında koşacağı uzun yol.", gap: 0.5 }
+  - { who: ANLATICI, say: "Okul üç kilometre uzaktaydı.", cliff: true }

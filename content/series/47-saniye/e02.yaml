@@ -1,0 +1,28 @@
+# Bölüm 2 — Siyah Kalem (Gün 2)
+n: 2
+title: "Siyah Kalem"
+day: "GÜN 2"
+next: "Tespih"
+pinned: "Defne babasının yüzünü neden karalamış olabilir?"
+voices: { KEREM: murat }
+hook_sfx: [ unlock, braam ]
+lines:
+  - { note: "İlk 2 saniye — Bir telefon yüze doğru kalkar; yüz tanıma kilidi “tık” diye açılır. Ekrana yansıyan yüz Murat'ın." }
+  - { who: ANLATICI, say: "Telefon yüzümü tanıdı. Ben tanımıyordum." }
+  - { who: ANLATICI, say: "Başka bir adamın bedeninde uyandım. Ertesi gün kendi isteğimle taburcu oldum ve onun evine gittim. Zeynep yol boyunca tek kelime etmedi.", gap: 0.35 }
+  - { note: "Dağınık bir salon. Boş rakı şişeleri, sehpada bahis kuponları, duvarda bir yumruk izi.", gap: 0.6, sfx: [ { type: glass, gain: 0.5 } ] }
+  - { who: ANLATICI, say: "Telefonda dört ayrı kaçak bahis hesabı vardı. Dolapta rakı. Duvarda bir yumruk izi. Bu evde herkes ses çıkarmadan yürüyordu." }
+  - { note: "Buzdolabında bir çocuk resmi: anne, kız ve yüzü siyah kalemle karalanmış bir baba.", gap: 0.6 }
+  - { who: ANLATICI, say: "Buzdolabında bir resim vardı. Anne, kız... ve yüzü siyah kalemle karalanmış bir baba. O baba artık bendim. Defne resme baktığımı fark etti. Hemen odasına kaçtı.", sfx: [ { type: braam, word: "karalanmış", gain: 0.4 }, { type: footsteps, word: "Hemen", gain: 0.5, dur: 1.2, rate: 0.22, hard: false } ] }
+  - { note: "Gece. Koridor. Kerem, Defne'nin aralık kapısının önünde durur ve kapıyı iki kez, yavaşça çalar. Tık tık.", gap: 0.8, sfx: [knock2] }
+  - { who: ANLATICI, say: "Yatmadan önce kapısını çaldım.", gap: 0.9 }
+  - { who: KEREM, say: "İyi geceler, Defne.", note: "KEREM (Murat'ın sesiyle)" }
+  - { note: "Defne yatakta doğrulur. Önce kapıya, sonra ona bakar. Cevap vermez.", gap: 1.0 }
+  - { who: ANLATICI, say: "Cevap vermedi. Bana ilk kez gören biri gibi baktı." }
+  - { note: "Salon. Kerem kanepeye uzanır, üstüne ince bir battaniye çeker.", gap: 0.6 }
+  - { who: ANLATICI, say: "O gece kanepede yattım. Bu benim evim değildi. O kadın benim karım değildi. Ve ne olursa olsun, öyle davranmayacaktım." }
+  - { note: "Karanlıkta telefon titrer. Ekranda “R” adıyla kayıtlı birinden mesaj.", gap: 0.5, sfx: [vibrate] }
+  - { who: ANLATICI, say: "Gece ikide telefon titredi. Adı sadece “R” diye kayıtlı biri yazmıştı.", tts: "Gece ikide telefon titredi. Adı sadece “Re” diye kayıtlı biri yazmıştı." }
+  - { who: MESAJ, say: "Polis yaşıyor. İş bitmedi.", fx: message, note: "MESAJ (ekranda ve seste)", sfx: [ { type: msg, at: -0.25 } ] }
+  - { note: "Son 3 saniye — Mesajın yakın planı; Kerem'in gözleri.", gap: 0.5 }
+  - { who: ANLATICI, say: "Bu bir kaza değildi. Biri beni öldürtmek istemişti. Ve kullandığı el... şimdi benimdi.", cliff: true }

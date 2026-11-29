@@ -1,0 +1,174 @@
+name: Çok sesli seslendirme (ElevenLabs)
+
+# Bir hikâye dizisini (content/series/<dizi>/) karakter sesleriyle seslendirir: anlatıcı + her karakterin kendi
+# ElevenLabs sesi, ilk 2 saniyede kanca, efekt/müzik miksi (−14 LUFS), kelime senkronlu altyazı, kurgu tablosu ve
+# altyazılı 9:16 önizleme videosu. Çıktılar GitHub Release + Actions artifact olarak yayınlanır.
+#
+# Çalıştırma: Actions → "Çok sesli seslendirme" → Run workflow
+#        ya da content/series/<dizi>/seslendir.yaml dosyasını değiştirip push edin.
+on:
+  push:
+    branches: ["claude/**"]     # ana dalda istek dosyası birleştirilince yeniden kredi harcanmasın (orada: Run workflow)
+    paths:
+      - "content/series/*/seslendir.yaml"
+  workflow_dispatch:
+    inputs:
+      series:
+        description: "Dizi klasörü (content/series altında)"
+        default: "47-saniye"
+      episodes:
+        description: "Bölümler, virgülle (boş = hepsi)"
+        default: ""
+      qa:
+        description: "Speech-to-Text kalite kontrolü (true / false)"
+        default: "true"
+      recast:
+        description: "Sesi yeniden seçilecek roller, virgülle (ör. defne)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voiceover-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY || secrets.ELEVENLABS_KEY || secrets.ELEVEN_API_KEY || secrets.XI_API_KEY }}
+      VO_WORKERS: "3"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: İsteği oku
+        id: cfg
+        env:
+          EV: ${{ github.event_name }}
+          IN_SERIES: ${{ github.event.inputs.series }}
+          IN_EPS: ${{ github.event.inputs.episodes }}
+          IN_QA: ${{ github.event.inputs.qa }}
+          IN_RECAST: ${{ github.event.inputs.recast }}
+        run: |
+          if [ "$EV" = "workflow_dispatch" ]; then
+            S="$IN_SERIES"; E="$IN_EPS"; Q="$IN_QA"; R="$IN_RECAST"
+          else
+            F=$(git diff --name-only HEAD~1 HEAD -- 'content/series/*/seslendir.yaml' | head -n1)
+            [ -n "$F" ] || F=$(ls content/series/*/seslendir.yaml | head -n1)
+            S=$(basename "$(dirname "$F")")
+            E=$(python3 -c "import yaml,sys; d=yaml.safe_load(open('$F', encoding='utf-8')) or {}; print(d.get('bolumler') or '')")
+            Q=$(python3 -c "import yaml,sys; d=yaml.safe_load(open('$F', encoding='utf-8')) or {}; print(str(d.get('kalite_kontrolu', True)).lower())")
+            R=$(python3 -c "import yaml,sys; d=yaml.safe_load(open('$F', encoding='utf-8')) or {}; print(d.get('yeniden_sec') or '')")
+          fi
+          [ -d "content/series/$S" ] || { echo "dizi bulunamadı: $S"; exit 1; }
+          [ -n "$ELEVENLABS_API_KEY" ] || { echo "::error::ELEVENLABS_API_KEY repo secret'ı yok"; exit 1; }
+          echo "series=$S" >> "$GITHUB_OUTPUT"
+          echo "episodes=$E" >> "$GITHUB_OUTPUT"
+          echo "qa=$Q" >> "$GITHUB_OUTPUT"
+          echo "recast=$R" >> "$GITHUB_OUTPUT"
+          echo "dizi=$S bölümler=${E:-hepsi} kalite_kontrolü=$Q yeniden_seç=${R:-yok}"
+
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+
+      - uses: actions/setup-node@v4
+        with: { node-version: "22", cache: npm }
+
+      - name: Bağımlılıklar
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install numpy scipy PyYAML fonttools brotli
+          npm ci --omit=optional --no-audit --no-fund
+
+      - name: Testler
+        run: python -m unittest tests.test_voiceover
+
+      - name: Seslendirme önbelleği (aynı satır için ikinci kez kredi harcanmaz)
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/tts
+          key: el-vo-${{ steps.cfg.outputs.series }}-${{ github.run_id }}
+          restore-keys: |
+            el-vo-${{ steps.cfg.outputs.series }}-
+            el-vo-
+
+      - name: Seslendir
+        run: |
+          QA=--qa; [ "${{ steps.cfg.outputs.qa }}" = "false" ] && QA=--no-qa
+          python -m viral.voiceover run "content/series/${{ steps.cfg.outputs.series }}" \
+            --episodes "${{ steps.cfg.outputs.episodes }}" --recast "${{ steps.cfg.outputs.recast }}" $QA --out output
+
+      - name: Önbelleği kaydet
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/tts
+          key: el-vo-${{ steps.cfg.outputs.series }}-${{ github.run_id }}
+
+      - name: Paketle
+        if: always()
+        id: pkg
+        run: |
+          S="${{ steps.cfg.outputs.series }}"
+          D="output/$S"
+          [ -d "$D" ] || { echo "çıktı yok"; exit 0; }
+          mkdir -p dist
+          ( cd "$D" && zip -q -r "../../dist/$S-seslendirme.zip" b*/ rapor.md rapor.json -x "*/_tmp/*" )
+          cp "$D/rapor.md" dist/rapor.md 2>/dev/null || true
+          for d in "$D"/b*/; do
+            cp "$d"*-miks.mp3 "$d"*-onizleme.mp4 "$d"*-altyazi.srt "$d"*-kurgu.txt "$d"*-paylasim.txt dist/ 2>/dev/null || true
+          done
+          # repoya: oyuncu kilidi + rapor + metin çıktıları (ses/video Release'te)
+          C="content/series/$S/cikti"
+          mkdir -p "$C"
+          cp "$D/rapor.md" "$D/rapor.json" "$C/" 2>/dev/null || true
+          for d in "$D"/b*/; do
+            cp "$d"*-kurgu.txt "$d"*-altyazi.srt "$d"*-paylasim.txt "$C/" 2>/dev/null || true
+            b=$(basename "$d"); cp "$d/timeline.json" "$C/$b-timeline.json" 2>/dev/null || true
+          done
+          ls -la dist | head -80
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seslendirme-${{ steps.cfg.outputs.series }}-${{ github.run_number }}
+          path: |
+            output/${{ steps.cfg.outputs.series }}/b*/*.mp3
+            output/${{ steps.cfg.outputs.series }}/b*/*.mp4
+            output/${{ steps.cfg.outputs.series }}/b*/*.srt
+            output/${{ steps.cfg.outputs.series }}/b*/*.ass
+            output/${{ steps.cfg.outputs.series }}/b*/*.txt
+            output/${{ steps.cfg.outputs.series }}/b*/*.csv
+            output/${{ steps.cfg.outputs.series }}/b*/*.jpg
+            output/${{ steps.cfg.outputs.series }}/rapor.*
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: GitHub Release'e yükle
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          S="${{ steps.cfg.outputs.series }}"; TAG="$S-seslendirme"
+          ls dist/*.mp3 >/dev/null 2>&1 || { echo "yüklenecek ses yok"; exit 0; }
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/* --clobber
+            gh release edit "$TAG" --notes-file dist/rapor.md
+          else
+            gh release create "$TAG" dist/* --target "${{ github.sha }}" --title "$S — ElevenLabs seslendirme" --notes-file dist/rapor.md
+          fi
+          echo "https://github.com/${{ github.repository }}/releases/tag/$TAG"
+
+      - name: Oyuncu kilidini ve raporu kaydet
+        if: always()
+        run: |
+          S="${{ steps.cfg.outputs.series }}"
+          git config user.name "viral-bot"; git config user.email "viral-bot@users.noreply.github.com"
+          git add "content/series/$S/voices.lock.json" "content/series/$S/cikti" 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Seslendirme: $S oyuncu kilidi + rapor [skip ci]"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

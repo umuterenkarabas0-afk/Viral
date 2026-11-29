@@ -1,0 +1,1059 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Ensemde bir el hissettim.",
+   "start": 0.1,
+   "end": 1.7424528301886792,
+   "display_words": [
+    "Ensemde",
+    "bir",
+    "el",
+    "hissettim."
+   ],
+   "word_spans": [
+    [
+     0.1,
+     0.691509433962264
+    ],
+    [
+     0.7679245283018867,
+     0.9433962264150942
+    ],
+    [
+     1.0094339622641508,
+     1.129245283018868
+    ],
+    [
+     1.1839622641509435,
+     1.7424528301886792
+    ]
+   ],
+   "fx": null,
+   "hook": true,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.988,
+   "attempt": 0
+  },
+  {
+   "i": 1,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Başka bir adamın bedenindeyim. Ve bu adamın borçları kapıya dayanmıştı.",
+   "start": 2.0924528301886793,
+   "end": 6.670754716981132,
+   "display_words": [
+    "Başka",
+    "bir",
+    "adamın",
+    "bedenindeyim.",
+    "Ve",
+    "bu",
+    "adamın",
+    "borçları",
+    "kapıya",
+    "dayanmıştı."
+   ],
+   "word_spans": [
+    [
+     2.0924528301886793,
+     2.4981132075471697
+    ],
+    [
+     2.530188679245283,
+     2.639622641509434
+    ],
+    [
+     2.6839622641509435,
+     2.9245283018867925
+    ],
+    [
+     2.968867924528302,
+     3.5707547169811322
+    ],
+    [
+     4.436792452830188,
+     4.589622641509434
+    ],
+    [
+     4.65566037735849,
+     4.7650943396226415
+    ],
+    [
+     4.830188679245284,
+     5.137735849056604
+    ],
+    [
+     5.19245283018868,
+     5.6415094339622645
+    ],
+    [
+     5.69622641509434,
+     5.991509433962264
+    ],
+    [
+     6.046226415094339,
+     6.670754716981132
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 2,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "O sabah ellerim titriyordu. Bu beden içki istiyordu. Bütün şişeleri lavaboya boşalttım. Her şişe boşaldıkça bu beden bana küfrediyordu.",
+   "start": 7.390754716981132,
+   "end": 17.74075471698113,
+   "display_words": [
+    "O",
+    "sabah",
+    "ellerim",
+    "titriyordu.",
+    "Bu",
+    "beden",
+    "içki",
+    "istiyordu.",
+    "Bütün",
+    "şişeleri",
+    "lavaboya",
+    "boşalttım.",
+    "Her",
+    "şişe",
+    "boşaldıkça",
+    "bu",
+    "beden",
+    "bana",
+    "küfrediyordu."
+   ],
+   "word_spans": [
+    [
+     7.390754716981132,
+     7.500188679245283
+    ],
+    [
+     7.620943396226415,
+     7.960566037735848
+    ],
+    [
+     8.02566037735849,
+     8.442641509433962
+    ],
+    [
+     8.486037735849056,
+     9.099245283018867
+    ],
+    [
+     9.82188679245283,
+     9.964339622641509
+    ],
+    [
+     10.008679245283018,
+     10.270943396226414
+    ],
+    [
+     10.358679245283017,
+     10.643584905660376
+    ],
+    [
+     10.665283018867925,
+     11.22377358490566
+    ],
+    [
+     11.848301886792452,
+     12.16622641509434
+    ],
+    [
+     12.220943396226414,
+     12.713396226415094
+    ],
+    [
+     12.77943396226415,
+     13.18509433962264
+    ],
+    [
+     13.228490566037735,
+     13.808679245283017
+    ],
+    [
+     14.542641509433963,
+     14.739811320754717
+    ],
+    [
+     14.817169811320753,
+     15.046415094339622
+    ],
+    [
+     15.090754716981131,
+     15.889811320754717
+    ],
+    [
+     16.098301886792452,
+     16.24075471698113
+    ],
+    [
+     16.295471698113207,
+     16.61339622641509
+    ],
+    [
+     16.689811320754714,
+     16.908679245283018
+    ],
+    [
+     16.974716981132076,
+     17.74075471698113
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 3,
+   "who": "ZEYNEP",
+   "role": "zeynep",
+   "text": "Kaçıncı bu, Murat?",
+   "start": 18.10075471698113,
+   "end": 18.96584905660377,
+   "display_words": [
+    "Kaçıncı",
+    "bu,",
+    "Murat?"
+   ],
+   "word_spans": [
+    [
+     18.10075471698113,
+     18.49509433962264
+    ],
+    [
+     18.528113207547168,
+     18.61584905660377
+    ],
+    [
+     18.659245283018866,
+     18.96584905660377
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "g8f0cja80b2A5Qs9FNMI",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 4,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Demek bunu daha önce de yapmıştı. Ve hep geri dönmüştü.",
+   "start": 19.32584905660377,
+   "end": 23.466415094339617,
+   "display_words": [
+    "Demek",
+    "bunu",
+    "daha",
+    "önce",
+    "de",
+    "yapmıştı.",
+    "Ve",
+    "hep",
+    "geri",
+    "dönmüştü."
+   ],
+   "word_spans": [
+    [
+     19.32584905660377,
+     19.753207547169808
+    ],
+    [
+     19.928679245283014,
+     20.180566037735844
+    ],
+    [
+     20.30037735849056,
+     20.508867924528296
+    ],
+    [
+     20.541886792452825,
+     20.716415094339617
+    ],
+    [
+     20.77207547169811,
+     20.83716981132075
+    ],
+    [
+     20.858867924528298,
+     21.395660377358485
+    ],
+    [
+     21.954150943396222,
+     22.129622641509428
+    ],
+    [
+     22.184339622641502,
+     22.436226415094335
+    ],
+    [
+     22.61169811320754,
+     22.86358490566037
+    ],
+    [
+     22.8966037735849,
+     23.466415094339617
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 5,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Arka koltuktaki adamı tanıdım. Rüstem. Kaçak bahis, tefecilik... ve arkasında hiç kanıt bırakmayan bir adam. İki yıldır peşindeydim.",
+   "start": 24.486415094339616,
+   "end": 37.24679245283018,
+   "display_words": [
+    "Arka",
+    "koltuktaki",
+    "adamı",
+    "tanıdım.",
+    "Rüstem.",
+    "Kaçak",
+    "bahis,",
+    "tefecilik...",
+    "ve",
+    "arkasında",
+    "hiç",
+    "kanıt",
+    "bırakmayan",
+    "bir",
+    "adam.",
+    "İki",
+    "yıldır",
+    "peşindeydim."
+   ],
+   "word_spans": [
+    [
+     24.486415094339616,
+     24.82603773584905
+    ],
+    [
+     24.869433962264143,
+     25.526981132075466
+    ],
+    [
+     25.59301886792452,
+     25.921320754716973
+    ],
+    [
+     25.97603773584905,
+     26.348679245283012
+    ],
+    [
+     27.465660377358482,
+     28.035471698113202
+    ],
+    [
+     28.67037735849056,
+     29.07603773584905
+    ],
+    [
+     29.152452830188672,
+     29.590188679245276
+    ],
+    [
+     30.57603773584905,
+     31.321320754716975
+    ],
+    [
+     31.923207547169802,
+     32.12037735849056
+    ],
+    [
+     32.208113207547164,
+     32.88735849056603
+    ],
+    [
+     33.09490566037735,
+     33.37981132075471
+    ],
+    [
+     33.500566037735844,
+     33.74113207547169
+    ],
+    [
+     33.79584905660377,
+     34.267547169811316
+    ],
+    [
+     34.332641509433955,
+     34.442075471698104
+    ],
+    [
+     34.475094339622636,
+     34.70528301886792
+    ],
+    [
+     35.96471698113207,
+     36.26094339622641
+    ],
+    [
+     36.28264150943396,
+     36.56754716981131
+    ],
+    [
+     36.622264150943394,
+     37.24679245283018
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 6,
+   "who": "RÜSTEM",
+   "role": "rustem",
+   "text": "Kaza güzeldi, evlat. Ama polis ölmedi. Borcun da silinmedi.",
+   "start": 37.60679245283018,
+   "end": 42.076792452830176,
+   "display_words": [
+    "Kaza",
+    "güzeldi,",
+    "evlat.",
+    "Ama",
+    "polis",
+    "ölmedi.",
+    "Borcun",
+    "da",
+    "silinmedi."
+   ],
+   "word_spans": [
+    [
+     37.60679245283018,
+     38.05979245283018
+    ],
+    [
+     38.15279245283018,
+     38.77979245283018
+    ],
+    [
+     38.87179245283018,
+     39.38279245283018
+    ],
+    [
+     39.47579245283018,
+     39.75479245283018
+    ],
+    [
+     39.80079245283018,
+     40.11479245283018
+    ],
+    [
+     40.207792452830176,
+     40.683792452830176
+    ],
+    [
+     40.82279245283018,
+     41.25279245283018
+    ],
+    [
+     41.29879245283018,
+     41.37979245283018
+    ],
+    [
+     41.43779245283018,
+     42.076792452830176
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.92,
+   "attempt": 0
+  },
+  {
+   "i": 7,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Demek kaza değildi. Rüstem, borcunu silme sözüyle Murat'ı bana çarpması için tutmuştu.",
+   "start": 42.436792452830176,
+   "end": 48.942452830188664,
+   "display_words": [
+    "Demek",
+    "kaza",
+    "değildi.",
+    "Rüstem,",
+    "borcunu",
+    "silme",
+    "sözüyle",
+    "Murat'ı",
+    "bana",
+    "çarpması",
+    "için",
+    "tutmuştu."
+   ],
+   "word_spans": [
+    [
+     42.436792452830176,
+     42.78773584905659
+    ],
+    [
+     42.84245283018867,
+     43.18113207547169
+    ],
+    [
+     43.30188679245282,
+     43.74056603773584
+    ],
+    [
+     44.4632075471698,
+     44.96698113207546
+    ],
+    [
+     45.29528301886791,
+     45.79905660377357
+    ],
+    [
+     45.8320754716981,
+     46.149999999999984
+    ],
+    [
+     46.18301886792452,
+     46.88396226415093
+    ],
+    [
+     47.05849056603772,
+     47.442452830188664
+    ],
+    [
+     47.497169811320745,
+     47.69433962264149
+    ],
+    [
+     47.749056603773575,
+     48.15377358490565
+    ],
+    [
+     48.208490566037725,
+     48.395283018867914
+    ],
+    [
+     48.438679245283005,
+     48.942452830188664
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 8,
+   "who": "RÜSTEM",
+   "role": "rustem",
+   "text": "Polis yoğun bakımda. Kazadan bir hafta geçmeden ölecek. Taksiciler hastaneye de gider, değil mi? Yoksa kızını bir daha göremezsin.",
+   "start": 49.762452830188664,
+   "end": 58.42245283018866,
+   "display_words": [
+    "Polis",
+    "yoğun",
+    "bakımda.",
+    "Kazadan",
+    "bir",
+    "hafta",
+    "geçmeden",
+    "ölecek.",
+    "Taksiciler",
+    "hastaneye",
+    "de",
+    "gider,",
+    "değil",
+    "mi?",
+    "Yoksa",
+    "kızını",
+    "bir",
+    "daha",
+    "göremezsin."
+   ],
+   "word_spans": [
+    [
+     49.762452830188664,
+     50.15745283018867
+    ],
+    [
+     50.21545283018867,
+     50.41245283018866
+    ],
+    [
+     50.47045283018866,
+     50.981452830188665
+    ],
+    [
+     51.17845283018866,
+     51.89845283018867
+    ],
+    [
+     51.98045283018867,
+     52.10745283018866
+    ],
+    [
+     52.14245283018867,
+     52.374452830188666
+    ],
+    [
+     52.42145283018866,
+     52.94345283018866
+    ],
+    [
+     53.024452830188665,
+     53.47745283018867
+    ],
+    [
+     53.95345283018867,
+     54.661452830188665
+    ],
+    [
+     54.70845283018866,
+     55.195452830188664
+    ],
+    [
+     55.24245283018867,
+     55.31245283018866
+    ],
+    [
+     55.37045283018866,
+     55.637452830188664
+    ],
+    [
+     55.71845283018867,
+     55.90445283018867
+    ],
+    [
+     55.96245283018867,
+     56.124452830188666
+    ],
+    [
+     56.22945283018866,
+     56.612452830188666
+    ],
+    [
+     56.670452830188665,
+     57.00745283018866
+    ],
+    [
+     57.05345283018866,
+     57.146452830188665
+    ],
+    [
+     57.16945283018866,
+     57.332452830188664
+    ],
+    [
+     57.390452830188664,
+     58.09845283018866
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.92,
+   "attempt": 0
+  },
+  {
+   "i": 9,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Tespihin her tıkırtısı, geri sayan bir saat gibiydi. Dört günüm vardı.",
+   "start": 58.78245283018866,
+   "end": 64.3352830188679,
+   "display_words": [
+    "Tespihin",
+    "her",
+    "tıkırtısı,",
+    "geri",
+    "sayan",
+    "bir",
+    "saat",
+    "gibiydi.",
+    "Dört",
+    "günüm",
+    "vardı."
+   ],
+   "word_spans": [
+    [
+     58.78245283018866,
+     59.58245283018866
+    ],
+    [
+     59.78999999999998,
+     59.98716981132073
+    ],
+    [
+     60.063584905660356,
+     60.76452830188677
+    ],
+    [
+     61.060754716981116,
+     61.312641509433945
+    ],
+    [
+     61.356037735849036,
+     61.61924528301885
+    ],
+    [
+     61.69566037735847,
+     61.84943396226413
+    ],
+    [
+     61.90415094339621,
+     62.144716981132056
+    ],
+    [
+     62.19943396226413,
+     62.68150943396225
+    ],
+    [
+     63.30603773584904,
+     63.59094339622639
+    ],
+    [
+     63.645660377358475,
+     63.90792452830187
+    ],
+    [
+     63.963584905660355,
+     64.3352830188679
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 10,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "İki yıldır avladığım adam, benden bir polisi öldürmemi istiyordu. O polis... bendim.",
+   "start": 65.7552830188679,
+   "end": 73.17037735849054,
+   "display_words": [
+    "İki",
+    "yıldır",
+    "avladığım",
+    "adam,",
+    "benden",
+    "bir",
+    "polisi",
+    "öldürmemi",
+    "istiyordu.",
+    "O",
+    "polis...",
+    "bendim."
+   ],
+   "word_spans": [
+    [
+     65.7552830188679,
+     66.09490566037734
+    ],
+    [
+     66.11660377358488,
+     66.3684905660377
+    ],
+    [
+     66.43452830188677,
+     66.81754716981129
+    ],
+    [
+     66.88358490566036,
+     67.15716981132073
+    ],
+    [
+     67.49679245283016,
+     67.86943396226413
+    ],
+    [
+     67.9241509433962,
+     68.0552830188679
+    ],
+    [
+     68.10999999999997,
+     68.39490566037733
+    ],
+    [
+     68.43830188679243,
+     68.90999999999997
+    ],
+    [
+     68.94301886792451,
+     69.55622641509432
+    ],
+    [
+     70.78264150943394,
+     70.90339622641507
+    ],
+    [
+     71.03452830188677,
+     71.53830188679242
+    ],
+    [
+     72.72132075471696,
+     73.17037735849054
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": true,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  }
+ ],
+ "notes": [
+  {
+   "t": 0.0,
+   "text": "İlk 2 saniye — Apartman kapısından çıkan adamın ensesini kocaman bir el kavrar; siyah bir arabaya itilir. Kapı çarpar."
+  },
+  {
+   "t": 6.670754716981132,
+   "text": "Kısa geri dönüş, aynı sabah: titreyen eller, lavaboya boşalan rakı şişeleri. Kapı eşiğinde Zeynep, kolları kavuşturulmuş."
+  },
+  {
+   "t": 23.466415094339617,
+   "text": "Araba içi. Arka koltukta gri takımlı, beyaz sakallı bir adam; elinde kehribar bir tespih. Tespih tıkırtısı. Kapı tarafında kel, iri bir adam (Tayfun)."
+  },
+  {
+   "t": 48.942452830188664,
+   "text": "Rüstem telefonunu uzatır: okul kapısında, sarı yağmurluklu Defne'nin fotoğrafı."
+  },
+  {
+   "t": 64.3352830188679,
+   "text": "Kapı açılır, Tayfun onu kaldırıma iter. Araba uzaklaşır, tespih sesi kesilir."
+  },
+  {
+   "t": 65.0352830188679,
+   "text": "Son 3 saniye — Kerem kaldırımda, yüzü kameraya dönük."
+  }
+ ],
+ "sfx": [
+  {
+   "gain": 0.6,
+   "type": "whoosh",
+   "t": 0.0
+  },
+  {
+   "gain": 0.8,
+   "type": "slam",
+   "at": 0.35,
+   "t": 0.35
+  },
+  {
+   "gain": 0.5,
+   "type": "braam",
+   "t": 0.0
+  },
+  {
+   "type": "pour",
+   "dur": 2.4,
+   "gain": 0.6,
+   "t": 6.670754716981132
+  },
+  {
+   "type": "glass",
+   "word": "şişeleri",
+   "gain": 0.5,
+   "t": 12.220943396226414
+  },
+  {
+   "type": "beads",
+   "dur": 2.2,
+   "t": 23.466415094339617
+  },
+  {
+   "type": "braam",
+   "word": "Rüstem",
+   "gain": 0.45,
+   "t": 27.465660377358482
+  },
+  {
+   "type": "beads",
+   "at": -0.3,
+   "dur": 1.2,
+   "gain": 0.6,
+   "t": 37.30679245283018
+  },
+  {
+   "type": "beads",
+   "at": -0.4,
+   "dur": 1.0,
+   "gain": 0.5,
+   "t": 49.362452830188666
+  },
+  {
+   "type": "beads",
+   "at": -0.2,
+   "dur": 3.2,
+   "gain": 0.55,
+   "t": 58.58245283018866
+  },
+  {
+   "type": "ticks",
+   "word": "Dört",
+   "count": 4,
+   "gain": 0.5,
+   "t": 63.30603773584904
+  },
+  {
+   "type": "slam",
+   "gain": 0.6,
+   "t": 64.3352830188679
+  },
+  {
+   "type": "engine",
+   "at": 0.4,
+   "dur": 2.0,
+   "gain": 0.5,
+   "t": 64.7352830188679
+  }
+ ],
+ "duration": 75.77,
+ "end_sfx": true,
+ "report": {
+  "n": 3,
+  "title": "Tespih",
+  "tag": "47s-b03",
+  "youtube_title": "Ensemde bir el hissettim | 47 Saniye #3",
+  "duration": 75.77,
+  "lines": 11,
+  "hook": {
+   "text": "Ensemde bir el hissettim.",
+   "start": 0.1,
+   "first_sentence_end": 1.74,
+   "end": 1.74,
+   "speed": 0.988,
+   "ok": true
+  },
+  "chars": 865,
+  "qa": {
+   "1": {
+    "wer": 0.0,
+    "heard": "Ensemde bir el hissettim.",
+    "bad": false,
+    "attempt": 0
+   },
+   "2": {
+    "wer": 0.0,
+    "heard": "Başka bir adamın bedenindeyim ve bu adamın borçları kapıya dayanmıştı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "3": {
+    "wer": 0.0,
+    "heard": "O sabah ellerim titriyordu. Bu beden içki istiyordu. Bütün şişeleri lavaboya boşalttım. Her şişe boşaldıkça bu beden bana küfrediyordu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "4": {
+    "wer": 0.0,
+    "heard": "Kaçıncı bu Murat?",
+    "bad": false,
+    "attempt": 0
+   },
+   "5": {
+    "wer": 0.0,
+    "heard": "Demek bunu daha önce de yapmıştı ve hep geri dönmüştü.",
+    "bad": false,
+    "attempt": 0
+   },
+   "6": {
+    "wer": 0.0,
+    "heard": "Arka koltuktaki adamı tanıdım. Rüstem kaçak bahis, tefecilik ve arkasında hiç kanıt bırakmayan bir adam. İki yıldır peşindeydim.",
+    "bad": false,
+    "attempt": 0
+   },
+   "7": {
+    "wer": 0.0,
+    "heard": "Kaza güzeldi evlat ama polis ölmedi. Borcun da silinmedi.",
+    "bad": false,
+    "attempt": 0
+   },
+   "8": {
+    "wer": 0.0,
+    "heard": "Demek kaza değildi. Rüstem borcunu silme sözüyle Murat'ı bana çarpması için tutmuştu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "9": {
+    "wer": 0.0,
+    "heard": "Polis yoğun bakımda. Kazadan bir hafta geçmeden ölecek. Taksiciler hastaneye de gider değil mi? Yoksa kızını bir daha göremezsin.",
+    "bad": false,
+    "attempt": 0
+   },
+   "10": {
+    "wer": 0.0,
+    "heard": "Tespihin her tıkırtısı geri sayan bir saat gibiydi. Dört günüm vardı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "11": {
+    "wer": 0.0,
+    "heard": "İki yıldır avladığım adam benden bir polisi öldürmemi istiyordu. O polis bendim.",
+    "bad": false,
+    "attempt": 0
+   }
+  },
+  "wer_mean": 0.0,
+  "roles": [
+   "kerem",
+   "rustem",
+   "zeynep"
+  ]
+ }
+}

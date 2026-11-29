@@ -1,0 +1,31 @@
+# Bölüm 6 — Söz (Gün 4)
+n: 6
+title: "Söz"
+day: "GÜN 4"
+next: "Merdiven"
+pinned: "Sence Kerem'in bedeninde kim uyandı?"
+voices: { KEREM: murat }
+hook_sfx: [ { type: glass, gain: 0.8 }, braam ]
+lines:
+  - { note: "İlk 2 saniye — Karanlık mutfak. Titreyen elde açık bir şişe. Kapı aralığında pijamalı küçük bir kız." }
+  - { who: ANLATICI, say: "Elimde bir şişe. Karşımda sekiz yaşında bir kız." }
+  - { who: ANLATICI, say: "Başka bir adamın bedenindeyim. Ve bu beden içmek istiyordu.", gap: 0.35 }
+  - { note: "Kerem, Defne'nin gözü önünde şişeyi lavaboya boşaltır.", gap: 0.5, sfx: [ { type: pour, dur: 2.0, gain: 0.6 } ] }
+  - { who: KEREM, say: "Bir daha yok.", note: "KEREM (Murat'ın sesiyle)", gap: 0.9 }
+  - { who: DEFNE, say: "Hep öyle diyorsun. Sonra yine içiyorsun." }
+  - { who: ANLATICI, say: "Bu cümleyi tanıyordum. Ben de babama söylemiştim." }
+  - { note: "Soluk renkli geri dönüş: küçük bir çocuk yatağında. Kapı hızla açılır; eşikte sarhoş bir adamın gölgesi.", gap: 0.6, sfx: [ { type: doorbang, gain: 0.8 } ] }
+  - { who: ANLATICI, say: "Babam da içerdi. Odama hiç kapıyı çalmadan girerdi. O yüzden ben, ömrüm boyunca her kapıyı çaldım. Bir gün baba olursam asla onun gibi olmayacağıma yemin ettim. Hiç baba olmadım. Ta ki üç gün öncesine kadar.", sfx: [ { type: knock2, word: "çaldım", gain: 0.5 } ] }
+  - { note: "Şimdi: Kerem mutfak zemininde titrer. Defne gidip yorganını getirir, omzuna örter.", gap: 0.8 }
+  - { who: ANLATICI, say: "O gece mutfak zemininde titredim. Defne gidip yorganını getirdi." }
+  - { note: "Montaj, GÜN 4: bahis hesapları tek tek siliniyor; tıraş; sabah koşusu; kopuk bisiklet zinciri yerine takılıyor.", gap: 0.6, sfx: [ { type: whoosh, gain: 0.5 } ] }
+  - { who: ANLATICI, say: "Ertesi gün bu adamı düzeltmeye başladım. Bahis hesaplarını sildim. Tıraş oldum. Defne'nin aylardır kopuk duran bisiklet zincirini taktım. Bu eller motordan anlıyordu. En azından bir işe yarıyorlardı.", sfx: [ { type: chain, word: "zincirini", gain: 0.6 } ] }
+  - { note: "Defne bisiklete biner ve ilk kez gülümser.", gap: 0.6, sfx: [ { type: bell, gain: 0.6 } ] }
+  - { who: ANLATICI, say: "İlk kez güldü." }
+  - { note: "Kapı eşiğinde Zeynep, kolları kavuşturulmuş.", gap: 0.6 }
+  - { who: ZEYNEP, say: "On yıldır bu evde bir çivi çakmadın. Sen kimsin?" }
+  - { who: ANLATICI, say: "Bir an her şeyi anlatacaktım." }
+  - { note: "Telefon titrer: SON DAKİKA bildirimi.", gap: 0.4, sfx: [vibrate, { type: newsting, at: 0.3 }] }
+  - { who: SPİKER, say: "Kazada yaralanan Komiser Kerem Yaman komadan uyandı.", fx: phone, gap: 0.6 }
+  - { note: "Son 3 saniye — Kerem ekrana bakakalır.", gap: 0.5 }
+  - { who: ANLATICI, say: "Ben buradaydım. Peki benim bedenimde uyanan... kimdi?", cliff: true }

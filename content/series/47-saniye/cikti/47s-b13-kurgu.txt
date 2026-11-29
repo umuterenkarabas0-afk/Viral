@@ -1,0 +1,40 @@
+47 Saniye — Bölüm 13: Namlu · 78.3 sn
+=====================================
+
+Zaman kodları videodaki saniyedir (dk:sn). GÖRÜNTÜ satırları, o görüntünün başlaması gereken anı gösterir.
+
+00:00.00              ▸ GÖRÜNTÜ: İlk 2 saniye — Tabancayı tutan bir el. Namlunun ucunda, Kerem'in kendi yüzü.
+00:00.00                 ♪ gun_cock
+00:00.00                 ♪ braam
+00:00.10 – 00:01.94   ANLATICI: Namlunun ucunda kendi yüzüm vardı.
+00:02.29                 ♪ harbor
+00:02.29 – 00:21.91   ANLATICI: Başka bir adamın bedenindeyim. Ve bu adamın kızını kurtarmak için kendi bedenimi vurmam isteniyordu. Rüstem hiçbir zaman kendi eliyle öldürmezdi. Arkasında kanıt bırakmazdı. Polisi ben vuracaktım. Hapse ben girecektim. Onun elleri yine temiz kalacaktı.
+00:21.91              ▸ GÖRÜNTÜ: Murat kıpırdamadan Kerem'e bakar.
+00:22.63 – 00:24.74   MURAT (Kerem'in sesiyle, fısıltıyla): Vur. Kızımı kurtar.
+00:24.74              ▸ GÖRÜNTÜ: Defne bandı ağzından kaydırır.
+00:24.74                 ♪ tape
+00:25.46 – 00:26.00   DEFNE: Baba!
+00:26.50 – 00:36.17   ANLATICI: İkimiz de aynı anda döndük. Biri onun gerçek babasıydı. Diğeri, günlerdir ona iyi geceler diyen adam.
+00:36.17              ▸ GÖRÜNTÜ: Kerem derin bir nefes alır.
+00:36.17                 ♪ heartbeat
+00:36.99 – 00:37.49   KEREM (Murat'ın sesiyle): Kuzguncuk.
+00:37.99 – 00:38.59   RÜSTEM: Ne dedin?
+00:38.95 – 00:43.70   ANLATICI: Ayla'yla anlaştığımız kelime. Defterin sırtındaki mikrofon onu duydu.
+00:43.70              ▸ GÖRÜNTÜ: Projektörler yanar.
+00:43.70                 ♪ floodlight
+00:44.70 – 00:46.81   AYLA (megafonla): Polis! Silahları bırakın!
+00:46.81              ▸ GÖRÜNTÜ: Tayfun tabancasını Defne'ye çevirir.
+00:47.43 – 00:52.53   ANLATICI: Tayfun'un namlusu Defne'ye döndü. Benim bedenim, benden önce koştu.
+00:52.53              ▸ GÖRÜNTÜ: Murat, Defne'nin önüne atılır. Silah sesi. Aynı anda Kerem ateş eder; Tayfun'un omzu geriye savrulur.
+00:52.53                 ♪ gunshot
+00:52.71                 ♪ gunshot
+00:53.93 – 01:01.03   ANLATICI: Bu beden altı gündür tek damla içmemişti. Ve yıllardır ilk kez... eli titremedi.
+01:01.03              ▸ GÖRÜNTÜ: Murat yere yığılır; göğsünde kan. Defne başına diz çöker.
+01:01.75 – 01:05.90   ANLATICI: Kurşun benim göğsüme girdi. Ama acıyı başka bir adam çekti.
+01:06.50 – 01:07.05   DEFNE: Baba...
+01:07.41 – 01:10.91   ANLATICI: Benim yüzüme “baba” dedi. Bu sefer doğru adama.
+01:10.91              ▸ GÖRÜNTÜ: Motor sesi. Farlar. Rüstem'in arabası patinaj yaparak döner.
+01:10.91                 ♪ engine
+01:11.21              ▸ GÖRÜNTÜ: Son 3 saniye — Farlar kameraya doğru büyür.
+01:11.41                 ♪ screech
+01:12.13 – 01:15.67   ANLATICI: Ve Rüstem'in arabası doğruca üstümüze geliyordu.

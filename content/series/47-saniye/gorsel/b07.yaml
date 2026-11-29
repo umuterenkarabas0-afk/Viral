@@ -1,0 +1,100 @@
+# Bölüm 7: çekim listesi + 3D yönetmen planı (d: kısa sahne dili, bkz. viral/drama3d.py parse_d)
+shots:
+- at: 0
+  loc: hastane_merdiven
+  chars:
+  - kerem
+  wear:
+    kerem: wearing a hospital gown and a hospital wristband, no jacket
+  move: hook
+  p: 'In a hospital fire-escape stairwell, a man in a hospital gown lights a cigarette, the flame illuminating his face: it is KEREM.'
+  d: kerem/gown@landing:smoke:calm:cigarette | close kerem
+- at: L2
+  loc: hastane_merdiven
+  chars:
+  - murat_tiras
+  - kerem
+  wear:
+    kerem: wearing a hospital gown, smoking
+  move: drift
+  p: MURAT stands frozen at the top of the stairs, staring down at KEREM in a hospital gown who is smoking on the landing below.
+  d: murat_tiras@step_low:stand:shock + kerem/gown@landing:smoke:calm:cigarette | ots murat_tiras>kerem
+- at: N2
+  loc: araba_ici
+  chars:
+  - rustem
+  move: push_in
+  p: 'Evening flashback: RÜSTEM on a phone call in his car, prayer beads in his other hand, calm and cold.'
+  d: rustem@rear_l:phone:cold:phone | close rustem filter=flashback
+- at: L4
+  move: drift
+  p: 'Night: two men in dark coats wait in a black car outside the glowing entrance of an Istanbul hospital.'
+  d: '| free 3,1.6,6>0,1,-6'
+  loc: kavsak_gece
+- at: L4:Kendi
+  loc: hastane_koridor
+  move: push_in
+  p: A uniformed police officer stands guard outside a hospital room door in a quiet night corridor.
+  d: officer@mid:stand:cold | medium officer
+- at: N3
+  loc: hastane_merdiven
+  chars:
+  - kerem
+  wear:
+    kerem: wearing a hospital gown
+  move: crash_in
+  p: KEREM in a hospital gown drops his cigarette and backs away in fear against the railing.
+  d: kerem/gown@landing:cower:fear | medium kerem
+- at: L6
+  loc: hastane_merdiven
+  chars:
+  - murat_tiras
+  - kerem
+  wear:
+    kerem: wearing a hospital gown
+  move: drift
+  p: 'Two-shot on the stairwell: MURAT and KEREM in a hospital gown face each other, like a man facing his own reflection.'
+  d: murat_tiras@mid:stand:determined + kerem/gown@landing:stand:fear | two murat_tiras,kerem
+- at: L9
+  loc: hastane_merdiven
+  chars:
+  - kerem
+  - murat_tiras
+  wear:
+    kerem: wearing a hospital gown
+  move: push_in
+  p: KEREM in a hospital gown grabs MURAT's collar, desperate, pleading, tears in his eyes.
+  d: kerem/gown@mid2:grab:plead + murat_tiras@mid:stand:cold | ots murat_tiras>kerem
+- at: L10
+  loc: hastane_merdiven
+  chars:
+  - murat_tiras
+  move: push_in
+  p: Close-up of MURAT, calm and stern.
+  d: murat_tiras@mid:stand:determined | close murat_tiras
+- at: L11
+  loc: hastane_merdiven
+  chars:
+  - kerem
+  wear:
+    kerem: wearing a hospital gown
+  move: push_in
+  p: Close-up of KEREM's face showing shame, looking away.
+  d: kerem/gown@landing:stand:guilty | close kerem
+- at: N4
+  loc: hastane_merdiven
+  chars:
+  - tayfun
+  move: pan_up
+  p: 'View down through the stairwell railings: TAYFUN climbing the stairs, his bald head under the flickering light.'
+  d: tayfun@step_low:walk:cold | high tayfun h=1.2
+- at: N5
+  loc: hastane_merdiven
+  chars:
+  - tayfun
+  move: push_in
+  focus:
+  - 0.5
+  - 0.55
+  p: 'Extreme close-up: a medical syringe glints in TAYFUN''s huge hand under the red emergency light.'
+  d: tayfun@step_low:hold_out:cold:syringe | insert tayfun:handR dist=0.3

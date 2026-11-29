@@ -1,0 +1,38 @@
+47 Saniye — Bölüm 12: Ayna · 80.4 sn
+====================================
+
+Zaman kodları videodaki saniyedir (dk:sn). GÖRÜNTÜ satırları, o görüntünün başlaması gereken anı gösterir.
+
+00:00.00              ▸ GÖRÜNTÜ: İlk 2 saniye — Elektrik sayacı dolabı açılır, içinden bir yedek anahtar alınır. Karanlık bir dairenin kapısı aralanır.
+00:00.00                 ♪ keys
+00:00.00                 ♪ braam
+00:00.10 – 00:01.80   ANLATICI: Kendi evime hırsız gibi girdim.
+00:00.60                 ♪ door
+00:02.15 – 00:10.40   ANLATICI: Başka bir adamın bedenindeyim. Ve Rüstem, bu adamın kızını kaçırmıştı. Yedek anahtarımı hep sayaç dolabında saklardım.
+00:10.40              ▸ GÖRÜNTÜ: Kısa geri dönüş: görüntülü arama. Karanlık bir odada, ağzı bantlı Defne. Tespih tıkırtısı.
+00:10.40                 ♪ ring
+00:11.12 – 00:25.07   RÜSTEM (görüntülü aramada): Tayfun'a el kaldırdın, evlat. Polisle merdivende fısıldaştın. Demek onu bana getirebilirsin. Polisi ve defterini getir. Gece yarısı, eski tersane. Tek bir mavi ışık görürsem...
+00:11.40                 ♪ beads
+00:25.77 – 00:28.30   ANLATICI: Zeynep yanımda, sesini çıkarmadan ağlıyordu.
+00:28.30              ▸ GÖRÜNTÜ: Kerem'in kendi dairesi. Banyo. Kerem aynayı duvardan söker; arkasına bantlanmış siyah bir defter.
+00:28.30                 ♪ tape
+00:29.02 – 00:39.71   ANLATICI: İki yıldır her şeyi o deftere yazmıştım. Rüstem'in bütün ağı o defterdeydi. Ve onu nereye sakladığımı dünyada bir tek ben biliyordum.
+00:39.71              ▸ GÖRÜNTÜ: Kerem aynaya bakar. Kendi aynasında Murat'ın yüzü.
+00:39.71                 ♪ braam
+00:40.63 – 00:42.37   ANLATICI: Kendi aynamda bir yabancı vardı.
+00:42.37              ▸ GÖRÜNTÜ: Ayla'nın arabası. Kerem defterin her sayfasını telefonla çeker. Ayla defterin sırtına mercimek büyüklüğünde bir mikrofon yerleştirir.
+00:42.37                 ♪ shutter
+00:42.99 – 00:49.01   ANLATICI: Her sayfanın fotoğrafını Ayla'ya verdim. Ayla da defterin sırtına bir mikrofon gizledi.
+00:49.37 – 00:56.16   AYLA: “Kuzguncuk” dediğin an içerideyiz. Ama bu çılgınlık, Kerem.
+00:56.52 – 00:57.29   KEREM (Murat'ın sesiyle): Başka yolu yok.
+00:57.65 – 01:02.60   MURAT (Kerem'in sesiyle): Polisi istiyor. Polis benim. Ben de geliyorum.
+01:02.60              ▸ GÖRÜNTÜ: Gece yarısı. Eski tersane, sis. Kerem ve yanında Murat yürür. Tayfun ikisinin de üstünü arar.
+01:02.60                 ♪ harbor
+01:02.60                 ♪ footsteps
+01:03.42 – 01:13.78   ANLATICI: Tersanenin her köşesinde bir adam vardı. Rüstem yalnız gelmezdi. Üstümüzü aradılar. Defteri aramadılar.
+01:13.78              ▸ GÖRÜNTÜ: Rüstem defteri karıştırır. Arkasında, Tayfun'un yanında, ağzı bantlı Defne. Rüstem cebinden bir tabanca çıkarır ve kabzasını Kerem'e uzatır.
+01:13.78                 ♪ paper
+01:14.38              ▸ GÖRÜNTÜ: Son 3 saniye — Kabza Kerem'e dönük. Rüstem başıyla Kerem'in kendi bedenini gösterir.
+01:14.58                 ♪ beads
+01:15.50 – 01:17.83   RÜSTEM: Önce polis, evlat. Kendi elinle.
+01:15.58                 ♪ gun_cock

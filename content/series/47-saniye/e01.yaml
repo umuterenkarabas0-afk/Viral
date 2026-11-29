@@ -1,0 +1,30 @@
+# Bölüm 1 — Yabancı (Gün 1). Satırlar hikâyeden birebir; `note` = görüntü yönergesi (kurgu tablosuna saniyesiyle yazılır).
+n: 1
+title: "Yabancı"
+day: "GÜN 1"
+next: "Siyah Kalem"
+pinned: "Sen başka birinin bedeninde uyansan ilk ne yapardın?"
+voices: { KEREM: murat }          # Kerem, Murat'ın bedeninde: ağzından Murat'ın sesi çıkar
+hook_sfx: [ { type: monitor, count: 3 }, braam ]
+lines:
+  - { note: "İlk 2 saniye — Hastane banyosu. Buğulu ayna. Bir el buğuyu siler: aynada dağınık sakallı, yorgun bir yabancı. Arkada kalp monitörünün bip sesi." }
+  - { who: ANLATICI, say: "Aynadaki adam ben değildim." }
+  - { note: "Adam yüzüne dokunur; yansıma da dokunur. Kamera sol eline iner: parmağında bir alyans.", gap: 0.8, sfx: [ { type: monitor, count: 2, gain: 0.5 } ] }
+  - { who: ANLATICI, say: "Parmağımda bir alyans vardı. Ben hiç evlenmedim. Parmaklarım sigaradan sararmıştı." }
+  - { note: "Kapı aralanır, bir hemşire başını uzatır.", gap: 0.5, sfx: [door] }
+  - { who: HEMŞİRE, say: "Murat Bey? Kalbiniz kırk yedi saniye durdu. Çok şanslısınız.", sfx: [ { type: braam, word: "kırk", gain: 0.45 } ] }
+  - { who: ANLATICI, say: "Bana Murat diyordu. Oysa benim adım Kerem Yaman. Kırk iki yaşında bir komiserim. Son hatırladığım şey, kırmızıda geçip üstüme gelen sarı bir taksiydi.", sfx: [ { type: carcrash, word: "taksiydi", gain: 0.55 } ] }
+  - { note: "Odaya yorgun bir kadın girer. Eteğine yapışmış sekiz yaşında bir kız.", gap: 0.7, sfx: [footsteps] }
+  - { who: ZEYNEP, say: "Defne, babana geçmiş olsun de." }
+  - { note: "Defne tek kelime etmez, annesinin arkasına saklanır.", gap: 0.8 }
+  - { who: ANLATICI, say: "Küçük kız annesinin arkasına saklandı. Eteğini o kadar sıkı tutuyordu ki parmak boğumları beyazlamıştı. Benden korkuyordu." }
+  - { who: ZEYNEP, say: "Kanında alkol çıkmış, Murat. Taksiyle bir polisin arabasına çarpmışsın. Adam yoğun bakımda." }
+  - { who: ANLATICI, say: "Taksi. Sarı taksi.", sfx: [ { type: heartbeat, count: 3, gain: 0.6 } ] }
+  - { who: ANLATICI, say: "Ağzımı açtım. Çıkan ses benim değildi.", gap: 0.5 }
+  - { who: KEREM, say: "Ben... sizi tanımıyorum.", note: "KEREM (Murat'ın sesiyle)" }
+  - { who: ZEYNEP, say: "Keşke ben de seni hiç tanımasaydım." }
+  - { note: "Koridordaki televizyon. Haber bandı: KAZADA YARALANAN KOMİSER YOĞUN BAKIMDA. Ekranda Kerem'in kendi fotoğrafı.", gap: 0.7, sfx: [newsting] }
+  - { who: ANLATICI, say: "Koridordaki televizyonda kendi fotoğrafımı gördüm. Rozetimle çekilmiş, gülümseyen bir fotoğraf." }
+  - { who: SPİKER, say: "...Komiser Kerem Yaman'ın hayati tehlikesi sürüyor.", fx: tv }
+  - { note: "Son 3 saniye — Yakın plan: Murat'ın yüzünde Kerem'in dehşeti.", gap: 0.5 }
+  - { who: ANLATICI, say: "Bana çarpan adamın bedeninde uyanmıştım. Peki benim bedenimde... kim vardı?", cliff: true }

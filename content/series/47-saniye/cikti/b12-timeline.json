@@ -1,0 +1,1075 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Kendi evime hırsız gibi girdim.",
+   "start": 0.1,
+   "end": 1.79811320754717,
+   "display_words": [
+    "Kendi",
+    "evime",
+    "hırsız",
+    "gibi",
+    "girdim."
+   ],
+   "word_spans": [
+    [
+     0.1,
+     0.4726415094339622
+    ],
+    [
+     0.49433962264150944,
+     0.7679245283018867
+    ],
+    [
+     0.8122641509433962,
+     1.1735849056603773
+    ],
+    [
+     1.228301886792453,
+     1.4037735849056603
+    ],
+    [
+     1.4471698113207547,
+     1.79811320754717
+    ]
+   ],
+   "fx": null,
+   "hook": true,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.988,
+   "attempt": 0
+  },
+  {
+   "i": 1,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Başka bir adamın bedenindeyim. Ve Rüstem, bu adamın kızını kaçırmıştı. Yedek anahtarımı hep sayaç dolabında saklardım.",
+   "start": 2.14811320754717,
+   "end": 10.395283018867925,
+   "display_words": [
+    "Başka",
+    "bir",
+    "adamın",
+    "bedenindeyim.",
+    "Ve",
+    "Rüstem,",
+    "bu",
+    "adamın",
+    "kızını",
+    "kaçırmıştı.",
+    "Yedek",
+    "anahtarımı",
+    "hep",
+    "sayaç",
+    "dolabında",
+    "saklardım."
+   ],
+   "word_spans": [
+    [
+     2.14811320754717,
+     2.4990566037735853
+    ],
+    [
+     2.5311320754716986,
+     2.6518867924528307
+    ],
+    [
+     2.695283018867925,
+     2.958490566037736
+    ],
+    [
+     3.0132075471698117,
+     3.637735849056604
+    ],
+    [
+     4.44811320754717,
+     4.612264150943396
+    ],
+    [
+     4.678301886792453,
+     5.170754716981133
+    ],
+    [
+     5.5,
+     5.642452830188679
+    ],
+    [
+     5.697169811320755,
+     5.992452830188679
+    ],
+    [
+     6.068867924528302,
+     6.35377358490566
+    ],
+    [
+     6.408490566037736,
+     7.011320754716982
+    ],
+    [
+     7.54811320754717,
+     7.865094339622641
+    ],
+    [
+     7.919811320754717,
+     8.55566037735849
+    ],
+    [
+     8.796226415094338,
+     8.983018867924528
+    ],
+    [
+     9.059433962264151,
+     9.34433962264151
+    ],
+    [
+     9.399056603773584,
+     9.793396226415094
+    ],
+    [
+     9.836792452830188,
+     10.395283018867925
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 2,
+   "who": "RÜSTEM",
+   "role": "rustem",
+   "text": "Tayfun'a el kaldırdın, evlat. Polisle merdivende fısıldaştın. Demek onu bana getirebilirsin. Polisi ve defterini getir. Gece yarısı, eski tersane. Tek bir mavi ışık görürsem...",
+   "start": 11.115283018867924,
+   "end": 25.065283018867923,
+   "display_words": [
+    "Tayfun'a",
+    "el",
+    "kaldırdın,",
+    "evlat.",
+    "Polisle",
+    "merdivende",
+    "fısıldaştın.",
+    "Demek",
+    "onu",
+    "bana",
+    "getirebilirsin.",
+    "Polisi",
+    "ve",
+    "defterini",
+    "getir.",
+    "Gece",
+    "yarısı,",
+    "eski",
+    "tersane.",
+    "Tek",
+    "bir",
+    "mavi",
+    "ışık",
+    "görürsem..."
+   ],
+   "word_spans": [
+    [
+     11.115283018867924,
+     11.661283018867923
+    ],
+    [
+     11.742283018867925,
+     11.870283018867925
+    ],
+    [
+     11.951283018867924,
+     12.589283018867924
+    ],
+    [
+     12.787283018867925,
+     13.274283018867923
+    ],
+    [
+     13.553283018867925,
+     14.006283018867924
+    ],
+    [
+     14.099283018867924,
+     14.656283018867924
+    ],
+    [
+     14.714283018867924,
+     15.550283018867923
+    ],
+    [
+     16.154283018867922,
+     16.572283018867925
+    ],
+    [
+     16.665283018867925,
+     16.850283018867923
+    ],
+    [
+     16.885283018867923,
+     17.094283018867923
+    ],
+    [
+     17.152283018867923,
+     18.046283018867925
+    ],
+    [
+     18.650283018867924,
+     19.079283018867926
+    ],
+    [
+     19.126283018867923,
+     19.242283018867923
+    ],
+    [
+     19.277283018867927,
+     19.799283018867925
+    ],
+    [
+     19.83428301886792,
+     20.194283018867925
+    ],
+    [
+     20.484283018867924,
+     20.821283018867923
+    ],
+    [
+     20.879283018867923,
+     21.436283018867925
+    ],
+    [
+     21.610283018867925,
+     21.970283018867924
+    ],
+    [
+     22.01728301886792,
+     22.667283018867924
+    ],
+    [
+     23.213283018867926,
+     23.468283018867922
+    ],
+    [
+     23.549283018867925,
+     23.71228301886792
+    ],
+    [
+     23.793283018867925,
+     24.072283018867925
+    ],
+    [
+     24.130283018867924,
+     24.408283018867923
+    ],
+    [
+     24.443283018867923,
+     25.035283018867922
+    ]
+   ],
+   "fx": "phone",
+   "hook": false,
+   "cliff": false,
+   "voice_note": "RÜSTEM (görüntülü aramada)",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.92,
+   "attempt": 0
+  },
+  {
+   "i": 3,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Zeynep yanımda, sesini çıkarmadan ağlıyordu.",
+   "start": 25.765283018867922,
+   "end": 28.295471698113204,
+   "display_words": [
+    "Zeynep",
+    "yanımda,",
+    "sesini",
+    "çıkarmadan",
+    "ağlıyordu."
+   ],
+   "word_spans": [
+    [
+     25.765283018867922,
+     26.19264150943396
+    ],
+    [
+     26.2577358490566,
+     26.71811320754717
+    ],
+    [
+     26.817169811320753,
+     27.167169811320754
+    ],
+    [
+     27.211509433962263,
+     27.715283018867922
+    ],
+    [
+     27.769999999999996,
+     28.295471698113204
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 4,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "İki yıldır her şeyi o deftere yazmıştım. Rüstem'in bütün ağı o defterdeydi. Ve onu nereye sakladığımı dünyada bir tek ben biliyordum.",
+   "start": 29.015471698113206,
+   "end": 39.70509433962264,
+   "display_words": [
+    "İki",
+    "yıldır",
+    "her",
+    "şeyi",
+    "o",
+    "deftere",
+    "yazmıştım.",
+    "Rüstem'in",
+    "bütün",
+    "ağı",
+    "o",
+    "defterdeydi.",
+    "Ve",
+    "onu",
+    "nereye",
+    "sakladığımı",
+    "dünyada",
+    "bir",
+    "tek",
+    "ben",
+    "biliyordum."
+   ],
+   "word_spans": [
+    [
+     29.015471698113206,
+     29.34377358490566
+    ],
+    [
+     29.366415094339622,
+     29.74943396226415
+    ],
+    [
+     29.95698113207547,
+     30.11075471698113
+    ],
+    [
+     30.187169811320754,
+     30.439056603773583
+    ],
+    [
+     30.526792452830186,
+     30.60320754716981
+    ],
+    [
+     30.669245283018867,
+     31.063584905660377
+    ],
+    [
+     31.085283018867923,
+     31.589056603773585
+    ],
+    [
+     32.652264150943395,
+     33.19943396226415
+    ],
+    [
+     33.28716981132075,
+     33.670188679245285
+    ],
+    [
+     33.79094339622641,
+     34.05415094339622
+    ],
+    [
+     34.261698113207544,
+     34.41547169811321
+    ],
+    [
+     34.49188679245283,
+     35.26924528301887
+    ],
+    [
+     36.26641509433962,
+     36.4088679245283
+    ],
+    [
+     36.44188679245283,
+     36.59471698113207
+    ],
+    [
+     36.64943396226415,
+     36.91264150943396
+    ],
+    [
+     36.967358490566035,
+     37.74471698113207
+    ],
+    [
+     37.95320754716981,
+     38.511698113207544
+    ],
+    [
+     38.58811320754717,
+     38.7522641509434
+    ],
+    [
+     38.80698113207547,
+     38.96075471698113
+    ],
+    [
+     39.03716981132075,
+     39.17962264150943
+    ],
+    [
+     39.23433962264151,
+     39.70509433962264
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 5,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Kendi aynamda bir yabancı vardı.",
+   "start": 40.625094339622635,
+   "end": 42.3666037735849,
+   "display_words": [
+    "Kendi",
+    "aynamda",
+    "bir",
+    "yabancı",
+    "vardı."
+   ],
+   "word_spans": [
+    [
+     40.625094339622635,
+     40.97603773584905
+    ],
+    [
+     41.00811320754716,
+     41.36943396226415
+    ],
+    [
+     41.42509433962263,
+     41.55622641509433
+    ],
+    [
+     41.61094339622641,
+     41.98358490566037
+    ],
+    [
+     42.015660377358486,
+     42.3666037735849
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 6,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Her sayfanın fotoğrafını Ayla'ya verdim. Ayla da defterin sırtına bir mikrofon gizledi.",
+   "start": 42.986603773584896,
+   "end": 49.010188679245275,
+   "display_words": [
+    "Her",
+    "sayfanın",
+    "fotoğrafını",
+    "Ayla'ya",
+    "verdim.",
+    "Ayla",
+    "da",
+    "defterin",
+    "sırtına",
+    "bir",
+    "mikrofon",
+    "gizledi."
+   ],
+   "word_spans": [
+    [
+     42.986603773584896,
+     43.21679245283018
+    ],
+    [
+     43.28188679245282,
+     43.68754716981131
+    ],
+    [
+     43.73094339622641,
+     44.322452830188666
+    ],
+    [
+     44.41018867924527,
+     44.79415094339622
+    ],
+    [
+     44.84886792452829,
+     45.177169811320745
+    ],
+    [
+     46.14132075471697,
+     46.49132075471697
+    ],
+    [
+     46.54603773584905,
+     46.754528301886786
+    ],
+    [
+     46.92999999999999,
+     47.41113207547169
+    ],
+    [
+     47.465849056603766,
+     47.82811320754716
+    ],
+    [
+     47.904528301886785,
+     48.04698113207546
+    ],
+    [
+     48.10169811320754,
+     48.51773584905659
+    ],
+    [
+     48.572452830188666,
+     49.010188679245275
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 7,
+   "who": "AYLA",
+   "role": "ayla",
+   "text": "“Kuzguncuk” dediğin an içerideyiz. Ama bu çılgınlık, Kerem.",
+   "start": 49.370188679245274,
+   "end": 56.16264150943395,
+   "display_words": [
+    "“Kuzguncuk”",
+    "dediğin",
+    "an",
+    "içerideyiz.",
+    "Ama",
+    "bu",
+    "çılgınlık,",
+    "Kerem."
+   ],
+   "word_spans": [
+    [
+     49.45792452830188,
+     50.180566037735844
+    ],
+    [
+     50.246603773584894,
+     50.65132075471697
+    ],
+    [
+     50.73905660377358,
+     50.848490566037725
+    ],
+    [
+     50.91452830188678,
+     51.7909433962264
+    ],
+    [
+     52.62301886792452,
+     53.116415094339615
+    ],
+    [
+     53.433396226415084,
+     53.620188679245274
+    ],
+    [
+     53.6966037735849,
+     54.55132075471697
+    ],
+    [
+     55.262641509433955,
+     55.84283018867924
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Hvrobr8BhLPfiaSv2cHi",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 8,
+   "who": "KEREM",
+   "role": "murat",
+   "text": "Başka yolu yok.",
+   "start": 56.52264150943395,
+   "end": 57.28679245283018,
+   "display_words": [
+    "Başka",
+    "yolu",
+    "yok."
+   ],
+   "word_spans": [
+    [
+     56.52264150943395,
+     56.84056603773584
+    ],
+    [
+     56.873584905660366,
+     57.059433962264144
+    ],
+    [
+     57.09245283018867,
+     57.2566037735849
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": "KEREM (Murat'ın sesiyle)",
+   "voice_id": "7NsHHn1WozBtRQHAEAjL",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 9,
+   "who": "MURAT",
+   "role": "kerem",
+   "text": "Polisi istiyor. Polis benim. Ben de geliyorum.",
+   "start": 57.64679245283018,
+   "end": 62.59773584905659,
+   "display_words": [
+    "Polisi",
+    "istiyor.",
+    "Polis",
+    "benim.",
+    "Ben",
+    "de",
+    "geliyorum."
+   ],
+   "word_spans": [
+    [
+     57.64679245283018,
+     58.05245283018867
+    ],
+    [
+     58.107169811320745,
+     58.6109433962264
+    ],
+    [
+     59.837358490566025,
+     60.22037735849055
+    ],
+    [
+     60.341132075471684,
+     60.66943396226414
+    ],
+    [
+     61.78735849056603,
+     61.9732075471698
+    ],
+    [
+     62.027924528301874,
+     62.09396226415093
+    ],
+    [
+     62.170377358490555,
+     62.59773584905659
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": "MURAT (Kerem'in sesiyle)",
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 10,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Tersanenin her köşesinde bir adam vardı. Rüstem yalnız gelmezdi. Üstümüzü aradılar. Defteri aramadılar.",
+   "start": 63.41773584905659,
+   "end": 73.77905660377357,
+   "display_words": [
+    "Tersanenin",
+    "her",
+    "köşesinde",
+    "bir",
+    "adam",
+    "vardı.",
+    "Rüstem",
+    "yalnız",
+    "gelmezdi.",
+    "Üstümüzü",
+    "aradılar.",
+    "Defteri",
+    "aramadılar."
+   ],
+   "word_spans": [
+    [
+     63.41773584905659,
+     64.2498113207547
+    ],
+    [
+     64.45830188679244,
+     64.62245283018866
+    ],
+    [
+     64.68849056603773,
+     65.15924528301886
+    ],
+    [
+     65.21396226415094,
+     65.34509433962263
+    ],
+    [
+     65.41113207547168,
+     65.6743396226415
+    ],
+    [
+     65.75075471698112,
+     66.1120754716981
+    ],
+    [
+     67.37150943396225,
+     67.77716981132075
+    ],
+    [
+     67.85358490566037,
+     68.17150943396226
+    ],
+    [
+     68.23660377358489,
+     68.82811320754716
+    ],
+    [
+     69.94603773584905,
+     70.48188679245281
+    ],
+    [
+     70.55924528301885,
+     71.11773584905659
+    ],
+    [
+     72.54132075471696,
+     73.04509433962262
+    ],
+    [
+     73.11113207547169,
+     73.77905660377357
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 11,
+   "who": "RÜSTEM",
+   "role": "rustem",
+   "text": "Önce polis, evlat. Kendi elinle.",
+   "start": 75.49905660377357,
+   "end": 77.83305660377357,
+   "display_words": [
+    "Önce",
+    "polis,",
+    "evlat.",
+    "Kendi",
+    "elinle."
+   ],
+   "word_spans": [
+    [
+     75.49905660377357,
+     75.81205660377357
+    ],
+    [
+     75.89405660377356,
+     76.27705660377357
+    ],
+    [
+     76.35805660377356,
+     76.83405660377356
+    ],
+    [
+     76.93905660377357,
+     77.29905660377356
+    ],
+    [
+     77.34505660377357,
+     77.83305660377357
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": true,
+   "voice_note": null,
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.92,
+   "attempt": 0
+  }
+ ],
+ "notes": [
+  {
+   "t": 0.0,
+   "text": "İlk 2 saniye — Elektrik sayacı dolabı açılır, içinden bir yedek anahtar alınır. Karanlık bir dairenin kapısı aralanır."
+  },
+  {
+   "t": 10.395283018867925,
+   "text": "Kısa geri dönüş: görüntülü arama. Karanlık bir odada, ağzı bantlı Defne. Tespih tıkırtısı."
+  },
+  {
+   "t": 28.295471698113204,
+   "text": "Kerem'in kendi dairesi. Banyo. Kerem aynayı duvardan söker; arkasına bantlanmış siyah bir defter."
+  },
+  {
+   "t": 39.70509433962264,
+   "text": "Kerem aynaya bakar. Kendi aynasında Murat'ın yüzü."
+  },
+  {
+   "t": 42.3666037735849,
+   "text": "Ayla'nın arabası. Kerem defterin her sayfasını telefonla çeker. Ayla defterin sırtına mercimek büyüklüğünde bir mikrofon yerleştirir."
+  },
+  {
+   "t": 62.59773584905659,
+   "text": "Gece yarısı. Eski tersane, sis. Kerem ve yanında Murat yürür. Tayfun ikisinin de üstünü arar."
+  },
+  {
+   "t": 73.77905660377357,
+   "text": "Rüstem defteri karıştırır. Arkasında, Tayfun'un yanında, ağzı bantlı Defne. Rüstem cebinden bir tabanca çıkarır ve kabzasını Kerem'e uzatır."
+  },
+  {
+   "t": 74.37905660377356,
+   "text": "Son 3 saniye — Kabza Kerem'e dönük. Rüstem başıyla Kerem'in kendi bedenini gösterir."
+  }
+ ],
+ "sfx": [
+  {
+   "gain": 0.8,
+   "type": "keys",
+   "t": 0.0
+  },
+  {
+   "gain": 0.5,
+   "type": "door",
+   "at": 0.6,
+   "t": 0.6
+  },
+  {
+   "gain": 0.5,
+   "type": "braam",
+   "t": 0.0
+  },
+  {
+   "type": "ring",
+   "dur": 1.2,
+   "gain": 0.5,
+   "t": 10.395283018867925
+  },
+  {
+   "type": "beads",
+   "at": 1.0,
+   "dur": 1.4,
+   "t": 11.395283018867925
+  },
+  {
+   "type": "tape",
+   "gain": 0.7,
+   "t": 28.295471698113204
+  },
+  {
+   "type": "braam",
+   "gain": 0.4,
+   "t": 39.70509433962264
+  },
+  {
+   "type": "shutter",
+   "count": 4,
+   "gain": 0.6,
+   "t": 42.3666037735849
+  },
+  {
+   "type": "harbor",
+   "dur": 9.0,
+   "gain": 0.5,
+   "t": 62.59773584905659
+  },
+  {
+   "type": "footsteps",
+   "dur": 2.6,
+   "rate": 0.55,
+   "gain": 0.5,
+   "t": 62.59773584905659
+  },
+  {
+   "type": "paper",
+   "gain": 0.7,
+   "t": 73.77905660377357
+  },
+  {
+   "type": "beads",
+   "at": 0.8,
+   "dur": 1.2,
+   "gain": 0.5,
+   "t": 74.57905660377357
+  },
+  {
+   "type": "gun_cock",
+   "at": 1.8,
+   "gain": 0.7,
+   "t": 75.57905660377357
+  }
+ ],
+ "duration": 80.433,
+ "end_sfx": true,
+ "report": {
+  "n": 12,
+  "title": "Ayna",
+  "tag": "47s-b12",
+  "youtube_title": "Kendi evime hırsız gibi girdim | 47 Saniye #12",
+  "duration": 80.433,
+  "lines": 12,
+  "hook": {
+   "text": "Kendi evime hırsız gibi girdim.",
+   "start": 0.1,
+   "first_sentence_end": 1.8,
+   "end": 1.8,
+   "speed": 0.988,
+   "ok": true
+  },
+  "chars": 876,
+  "qa": {
+   "1": {
+    "wer": 0.0,
+    "heard": "Kendi evime hırsız gibi girdim.",
+    "bad": false,
+    "attempt": 0
+   },
+   "2": {
+    "wer": 0.0,
+    "heard": "Başka bir adamın bedenindeyim ve Rüstem bu adamın kızını kaçırmıştı. Yedek anahtarımı hep sayaç dolabında saklardım.",
+    "bad": false,
+    "attempt": 0
+   },
+   "3": {
+    "wer": 0.0,
+    "heard": "Tayfun'a el kaldırdın evlat. Polisle merdivende fısıldaştın. Demek onu bana getirebilirsin. Polisi ve defterini getir. Gece yarısı, eski tersane. Tek bir mavi ışık görürsem...",
+    "bad": false,
+    "attempt": 0
+   },
+   "4": {
+    "wer": 0.0,
+    "heard": "Zeynep yanımda sesini çıkarmadan ağlıyordu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "5": {
+    "wer": 0.0,
+    "heard": "İki yıldır her şeyi o deftere yazmıştım. Rüstem'in bütün ağı o defterdeydi ve onu nereye sakladığımı dünyada bir tek ben biliyordum.",
+    "bad": false,
+    "attempt": 0
+   },
+   "6": {
+    "wer": 0.0,
+    "heard": "Kendi aynamda bir yabancı vardı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "7": {
+    "wer": 0.0,
+    "heard": "Her sayfanın fotoğrafını Ayla'ya verdim. Ayla da defterin sırtına bir mikrofon gizledi.",
+    "bad": false,
+    "attempt": 0
+   },
+   "8": {
+    "wer": 0.0,
+    "heard": "Kuzguncuk dediğin an içerideyiz. Ama bu çılgınlık Kerem.",
+    "bad": false,
+    "attempt": 0
+   },
+   "9": {
+    "wer": 0.0,
+    "heard": "Başka yolu yok.",
+    "bad": false,
+    "attempt": 0
+   },
+   "10": {
+    "wer": 0.0,
+    "heard": "Polisi istiyor. Polis benim. Ben de geliyorum.",
+    "bad": false,
+    "attempt": 0
+   },
+   "11": {
+    "wer": 0.0,
+    "heard": "Tersanenin her köşesinde bir adam vardı. Rüstem yalnız gelmezdi. Üstümüzü aradılar. Defteri aramadılar.",
+    "bad": false,
+    "attempt": 0
+   },
+   "12": {
+    "wer": 0.0,
+    "heard": "Önce polis evlat. Kendi elinle",
+    "bad": false,
+    "attempt": 0
+   }
+  },
+  "wer_mean": 0.0,
+  "roles": [
+   "ayla",
+   "kerem",
+   "murat",
+   "rustem"
+  ]
+ }
+}

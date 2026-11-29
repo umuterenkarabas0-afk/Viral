@@ -1,0 +1,27 @@
+# Bölüm 7 — Merdiven (Gün 4). Murat artık Kerem'in bedeninde: MURAT'ın repliği KEREM'in sesiyle.
+n: 7
+title: "Merdiven"
+day: "GÜN 4"
+next: "İhbar"
+pinned: "Murat'ı affeder miydin?"
+voices: { KEREM: murat, MURAT: kerem }
+hook_sfx: [ lighter, braam ]
+lines:
+  - { note: "İlk 2 saniye — Hastane yangın merdiveni. Hasta önlüklü bir adam sigara yakar. Yüzü, Kerem'in kendi yüzü." }
+  - { who: ANLATICI, say: "Bedenim sigara içiyordu." }
+  - { who: ANLATICI, say: "Ben hayatımda hiç sigara içmedim. Başka bir adamın bedenindeyim. Ve şimdi kendi bedenimle göz gözeydim.", gap: 0.35 }
+  - { note: "Kısa geri dönüş, aynı akşam: telefon, tespih tıkırtısı.", gap: 0.6, sfx: [ { type: beads, dur: 1.6 } ] }
+  - { who: RÜSTEM, say: "Polis uyandı, evlat. Konuşmadan bitireceksin. Bu gece.", fx: phone, note: "RÜSTEM (telefonda)" }
+  - { who: ANLATICI, say: "Rüstem'in adamları hastanenin önünde bekliyordu. İçeri girdim. Kendimi öldürmeye değil... kendimi görmeye. Kendi odamın kapısında bir polis bekliyordu. Ama yangın merdiveninden sigara kokusu geliyordu.", sfx: [ { type: hospital, dur: 5.0, gain: 0.5 } ] }
+  - { note: "Merdiven boşluğu. Kerem'in bedeni (içinde Murat) onu görünce sigarayı düşürür, geri çekilir.", gap: 0.8, sfx: [ { type: braam, gain: 0.45 } ] }
+  - { who: MURAT, say: "Sen... benim yüzümü taşıyorsun.", note: "MURAT (Kerem'in sesiyle)" }
+  - { who: ANLATICI, say: "Kendi sesimi ilk kez dışarıdan duydum. Korkuyordu." }
+  - { who: MURAT, say: "Uyandığımda kapıda polis vardı. Beni tutuklamak için değil... korumak için." }
+  - { who: KEREM, say: "Neden çarptın bana?", note: "KEREM (Murat'ın sesiyle)" }
+  - { who: MURAT, say: "Rüstem borcumu silecekti. Yapmazsam kızıma... Sadece çarpacaktım. Ölmeni istemedim. Ver bedenimi! Onlar benim ailem!" }
+  - { who: KEREM, say: "Kızın senden korkuyor, Murat.", gap: 0.6 }
+  - { who: ANLATICI, say: "Kendi yüzümde daha önce hiç görmediğim bir ifade vardı: utanç." }
+  - { note: "Alt kattan ayak sesleri. Tırabzanların arasından Tayfun görünür; yukarı çıkıyor.", gap: 0.5, sfx: [ { type: footsteps, dur: 3.0, rate: 0.5 } ] }
+  - { who: ANLATICI, say: "Rüstem bana güvenmemişti. Bir yedek planı vardı." }
+  - { note: "Son 3 saniye — Tayfun'un elindeki şırınganın iğnesi merdiven ışığında parlar.", gap: 0.5, sfx: [ { type: shing, gain: 0.6 } ] }
+  - { who: ANLATICI, say: "Merdivenden biri çıkıyordu. Elinde bir şırınga vardı.", cliff: true }

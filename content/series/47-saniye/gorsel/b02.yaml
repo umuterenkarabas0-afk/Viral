@@ -1,0 +1,105 @@
+# Bölüm 2: çekim listesi + 3D yönetmen planı (d: kısa sahne dili, bkz. viral/drama3d.py parse_d)
+shots:
+- at: 0
+  chars:
+  - murat
+  move: hook
+  p: 'Close-up in a dim room: a smartphone is raised toward MURAT''s tired bearded face, the screen glowing as face-unlock activates; his face is reflected in the dark glass.'
+  d: murat@center:phone_up:shock:phone | close murat yaw=0.1
+  loc: ev_salon
+- at: L2
+  loc: sokak
+  chars:
+  - murat
+  - zeynep
+  move: drift
+  p: MURAT and ZEYNEP walk in silence up a narrow street toward an old apartment building; she walks a step ahead, never looking at him.
+  d: zeynep@mid:walk:cold + murat@mid2:walk:sad | two zeynep,murat
+- at: N2
+  loc: ev_salon
+  chars:
+  - murat
+  move: pull_out
+  p: 'Wide shot: MURAT stands in the doorway of the messy living room, taking in the empty rakı bottles, the betting slips on the table and the fist-sized hole in the wall.'
+  d: murat@door_in:stand:sad | wide murat yaw=0.6
+- at: L3:Duvarda
+  loc: ev_salon
+  move: push_in
+  p: Close-up of a fist-sized hole in the cracked plaster wall above a coffee table with empty rakı bottles and betting slips.
+  d: '| insert hole dist=0.7'
+- at: N3
+  loc: ev_mutfak
+  move: push_in
+  focus:
+  - 0.5
+  - 0.45
+  p: 'Close-up of a child''s crayon drawing taped to the fridge: a mother, a little girl, and a father whose face has been angrily scribbled over with black crayon.'
+  d: '| insert drawing dist=0.55'
+- at: L4:Defne
+  loc: ev_koridor
+  chars:
+  - defne
+  wear:
+    defne: wearing pajamas, no raincoat
+  move: drift
+  p: DEFNE in pajamas peeks from the dark hallway, notices him staring at the drawing, and turns to run to her room.
+  d: defne/pajamas@far:stand:fear | medium defne
+- at: N4
+  loc: ev_koridor
+  chars:
+  - murat
+  move: push_in
+  p: 'Night: MURAT stands before a child''s bedroom door that is ajar, gently knocking twice with his knuckles, a strip of warm light falling on his face.'
+  d: murat@door_in:knock:sad | medium murat yaw=1.0
+- at: N5
+  loc: defne_oda
+  chars:
+  - defne
+  wear:
+    defne: wearing pajamas, no raincoat
+  move: push_in
+  p: DEFNE sits up in her small bed, clutching the blanket, staring warily at the door in the nightlight glow.
+  d: defne/pajamas@bed_sit:sit:fear | medium defne yaw=0.3
+- at: N6
+  loc: ev_salon
+  chars:
+  - murat
+  move: drift
+  p: MURAT lies on the worn sofa under a thin blanket in the dark living room, eyes open, staring at the ceiling.
+  d: murat@sofa_lie:lie:sad | close murat yaw=1.2 h=0.5
+- at: L8:Ve
+  loc: ev_salon
+  chars:
+  - murat
+  move: push_in
+  p: Close-up of MURAT's face in the dark, jaw set, a quiet decision in his eyes.
+  d: murat@sofa_lie:lie:determined | close murat yaw=1.0 h=0.4
+- at: N7
+  loc: ev_salon
+  move: push_in
+  p: 'Close-up: a smartphone vibrating on the coffee table in the dark, its screen glowing with a new message notification, nothing readable.'
+  d: '| insert table dist=0.6'
+- at: L10
+  chars:
+  - murat
+  move: push_in
+  p: Extreme close-up of a glowing phone screen in the dark showing a short message bubble (unreadable), MURAT's eyes reflected in the glass.
+  d: murat@center:phone:fear:phone | close murat yaw=0.2
+  loc: ev_salon
+- at: N8
+  chars:
+  - murat
+  move: push_in
+  focus:
+  - 0.5
+  - 0.42
+  p: Extreme close-up of MURAT's eyes in the dark, lit only by the phone, slowly filling with horror.
+  d: murat@center:phone:terror:phone | xclose murat
+  loc: ev_salon
+- at: L11:Ve
+  chars:
+  - murat
+  move: pan_down
+  p: MURAT looks down at his own open hands in the phone light, as if they were the hands of a stranger, a killer's hands.
+  d: murat@center:look_hand:terror | medium murat yaw=0.3
+  loc: ev_salon

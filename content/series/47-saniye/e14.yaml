@@ -1,0 +1,33 @@
+# Bölüm 14 — 47 Saniye (Gün 7)
+n: 14
+title: "47 Saniye"
+day: "GÜN 7"
+next: "Kapıyı Çalan Adam"
+pinned: "Hangi kalp geri döndü? Tahminini yaz."
+voices: { KEREM: murat, MURAT: kerem }
+hook_sfx: [ { type: screech, dur: 1.4, gain: 0.7 }, braam ]
+end_sfx: false     # son: tek monitör bip sesi (aşağıda), alışılmış kapanış vurgusu yok
+lines:
+  - { note: "İlk 2 saniye — Farların içinde, küçük bir kıza doğru atılan bir adam." }
+  - { who: ANLATICI, say: "Bu sefer arabanın önüne ben atladım." }
+  - { who: ANLATICI, say: "Başka bir adamın bedenindeyim. Altı gün önce bir araba beni öldürmeye çalışmıştı. Bu gece, Murat'ın kızını kurtarmak için önüne ben çıktım. Defne'yi kenara ittim. Sonra dünya bir kez daha döndü.", gap: 0.35 }
+  - { note: "Kerem, Defne'yi kenara iter. Darbe. Cam kırılır. Kerem asfalta savrulur. Araba bir konteynere çarpar.", gap: 0.3, sfx: [ { type: carcrash, gain: 1.0 }, { type: carcrash, at: 1.1, gain: 0.7 } ] }
+  - { note: "Ayla ve ekibi arabayı sarar, Rüstem'i yere yatırır. Tespihi kopar; taneler asfalta dağılır.", gap: 2.0, sfx: [ { type: scatter, at: 0.6, gain: 0.8 } ] }
+  - { who: AYLA, say: "Kerem'in selamı var.", note: "AYLA (kelepçeyi takarken)", sfx: [ { type: cuffs, at: -0.4, gain: 0.6 } ] }
+  - { who: RÜSTEM, say: "Hangi Kerem? Polis şurada yatıyor." }
+  - { who: AYLA, say: "O polis değil.", gap: 0.6 }
+  - { who: ANLATICI, say: "Rüstem'in tespihi koptu. Taneler asfalta dağıldı. İki yıllık av bitmişti. Ama benim için gece daha bitmemişti." }
+  - { note: "Ambulans. Acil servis. Yan yana iki sedye: birinde Murat, ötekinde Kerem.", gap: 0.6, sfx: [ { type: hospital, dur: 8.0, gain: 0.45 }, { type: monitor, count: 6, gain: 0.45 } ] }
+  - { who: ANLATICI, say: "Aynı acil. Yan yana iki sedye. Altı gün önceki gibi. İki sedyenin arasından elimi uzattım ve kendi elimi tuttum." }
+  - { note: "İki monitör aynı anda düz çizgiye geçer. Uzun bip sesi.", gap: 0.3, sfx: [ { type: flatline, dur: 3.2, gain: 0.7 } ] }
+  - { who: DOKTOR, say: "İkisi birden gidiyor!", gap: 0.9 }
+  - { who: ANLATICI, say: "Doktorlar bağırıyordu. Sesleri suyun altından geliyor gibiydi." }
+  - { note: "Beyazlık. Sonsuz, beyaz bir koridor.", gap: 0.6, sfx: [ { type: white, dur: 12.0, gain: 0.6 } ] }
+  - { who: ANLATICI, say: "Beyazlığın içinde bir ses duydum. Kendi sesimdi. Ama konuşan Murat'tı." }
+  - { note: "İki adam karşı karşıya: Kerem, Murat'ın yüzüyle; Murat, Kerem'in yüzüyle.", gap: 0.7 }
+  - { who: MURAT, say: "Onlara iyi bak.", note: "MURAT (Kerem'in sesiyle)", fx: ethereal }
+  - { who: KEREM, say: "Hayır. Bu sefer sen bakacaksın.", note: "KEREM (Murat'ın sesiyle)", fx: ethereal, gap: 0.6 }
+  - { note: "İkisi birbirinin yanından geçer; her biri kendi yönüne yürür.", gap: 0.9 }
+  - { who: ANLATICI, say: "Kırk yedi saniye. Sonra bir monitör ötmeye başladı.", sfx: [ { type: monitor, after: true, count: 2, gain: 0.8 } ] }
+  - { note: "Son 3 saniye — İki monitör: biri atıyor, öteki hâlâ düz.", gap: 1.3, sfx: [ { type: flatline, dur: 3.0, gain: 0.35 } ] }
+  - { who: ANLATICI, say: "Sadece biri.", cliff: true, sfx: [ { type: monitor, after: true, count: 2, gain: 0.7 } ] }

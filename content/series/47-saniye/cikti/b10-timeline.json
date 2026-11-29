@@ -1,0 +1,1094 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Kapıda benim yüzüm vardı.",
+   "start": 0.1,
+   "end": 1.5235849056603772,
+   "display_words": [
+    "Kapıda",
+    "benim",
+    "yüzüm",
+    "vardı."
+   ],
+   "word_spans": [
+    [
+     0.1,
+     0.5056603773584906
+    ],
+    [
+     0.570754716981132,
+     0.8009433962264151
+    ],
+    [
+     0.8669811320754716,
+     1.129245283018868
+    ],
+    [
+     1.1839622641509435,
+     1.5235849056603772
+    ]
+   ],
+   "fx": null,
+   "hook": true,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.988,
+   "attempt": 0
+  },
+  {
+   "i": 1,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Başka bir adamın bedenindeyim. Ve o adam, benim bedenimle, karısının kapısındaydı.",
+   "start": 1.873584905660377,
+   "end": 8.967924528301886,
+   "display_words": [
+    "Başka",
+    "bir",
+    "adamın",
+    "bedenindeyim.",
+    "Ve",
+    "o",
+    "adam,",
+    "benim",
+    "bedenimle,",
+    "karısının",
+    "kapısındaydı."
+   ],
+   "word_spans": [
+    [
+     1.873584905660377,
+     2.2792452830188674
+    ],
+    [
+     2.3113207547169807,
+     2.432075471698113
+    ],
+    [
+     2.4764150943396226,
+     2.7386792452830186
+    ],
+    [
+     2.783018867924528,
+     3.3962264150943393
+    ],
+    [
+     4.382075471698112,
+     4.556603773584905
+    ],
+    [
+     4.6773584905660375,
+     4.765094339622641
+    ],
+    [
+     4.841509433962264,
+     5.170754716981132
+    ],
+    [
+     5.466037735849056,
+     5.750943396226415
+    ],
+    [
+     5.838679245283019,
+     6.5179245283018865
+    ],
+    [
+     6.791509433962264,
+     7.250943396226415
+    ],
+    [
+     7.316981132075471,
+     8.029245283018867
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 2,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Merdivenden çıkarken sesini duydum. Kapıyı yumrukluyordu. Murat'ın bu evde bildiği tek kapı çalma şekli buydu. Merdivenleri ikişer ikişer çıktım. Bu beden artık beni dinliyordu.",
+   "start": 9.487924528301885,
+   "end": 23.441698113207543,
+   "display_words": [
+    "Merdivenden",
+    "çıkarken",
+    "sesini",
+    "duydum.",
+    "Kapıyı",
+    "yumrukluyordu.",
+    "Murat'ın",
+    "bu",
+    "evde",
+    "bildiği",
+    "tek",
+    "kapı",
+    "çalma",
+    "şekli",
+    "buydu.",
+    "Merdivenleri",
+    "ikişer",
+    "ikişer",
+    "çıktım.",
+    "Bu",
+    "beden",
+    "artık",
+    "beni",
+    "dinliyordu."
+   ],
+   "word_spans": [
+    [
+     9.487924528301885,
+     10.200188679245281
+    ],
+    [
+     10.265283018867922,
+     10.813396226415094
+    ],
+    [
+     10.878490566037733,
+     11.207735849056602
+    ],
+    [
+     11.240754716981131,
+     11.557735849056602
+    ],
+    [
+     12.182264150943395,
+     12.576603773584903
+    ],
+    [
+     12.63132075471698,
+     13.453018867924527
+    ],
+    [
+     14.515283018867922,
+     14.986037735849056
+    ],
+    [
+     15.073773584905659,
+     15.204905660377356
+    ],
+    [
+     15.259622641509432,
+     15.54452830188679
+    ],
+    [
+     15.621886792452829,
+     16.05962264150943
+    ],
+    [
+     16.11433962264151,
+     16.30018867924528
+    ],
+    [
+     16.37754716981132,
+     16.672830188679242
+    ],
+    [
+     16.7388679245283,
+     17.02377358490566
+    ],
+    [
+     17.067169811320753,
+     17.35207547169811
+    ],
+    [
+     17.395471698113205,
+     17.7577358490566
+    ],
+    [
+     18.578490566037733,
+     19.443584905660376
+    ],
+    [
+     19.65207547169811,
+     20.11245283018868
+    ],
+    [
+     20.167169811320754,
+     20.5388679245283
+    ],
+    [
+     20.61622641509434,
+     20.987924528301882
+    ],
+    [
+     21.61245283018868,
+     21.754905660377357
+    ],
+    [
+     21.799245283018866,
+     22.1388679245283
+    ],
+    [
+     22.225660377358487,
+     22.565283018867923
+    ],
+    [
+     22.619999999999997,
+     22.806792452830187
+    ],
+    [
+     22.839811320754716,
+     23.441698113207543
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 3,
+   "who": "ZEYNEP",
+   "role": "zeynep",
+   "text": "Komiserim? Kocam yüzünden mi geldiniz?",
+   "start": 24.061698113207544,
+   "end": 26.080566037735846,
+   "display_words": [
+    "Komiserim?",
+    "Kocam",
+    "yüzünden",
+    "mi",
+    "geldiniz?"
+   ],
+   "word_spans": [
+    [
+     24.061698113207544,
+     24.598490566037732
+    ],
+    [
+     24.83905660377358,
+     25.135283018867923
+    ],
+    [
+     25.16830188679245,
+     25.474905660377356
+    ],
+    [
+     25.507924528301885,
+     25.573018867924524
+    ],
+    [
+     25.606037735849053,
+     26.011698113207544
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "g8f0cja80b2A5Qs9FNMI",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 4,
+   "who": "MURAT",
+   "role": "kerem",
+   "text": "Zeynep... benim. Murat. Evinde kalan o adam ben değilim.",
+   "start": 26.440566037735845,
+   "end": 33.198113207547166,
+   "display_words": [
+    "Zeynep...",
+    "benim.",
+    "Murat.",
+    "Evinde",
+    "kalan",
+    "o",
+    "adam",
+    "ben",
+    "değilim."
+   ],
+   "word_spans": [
+    [
+     26.440566037735845,
+     27.03207547169811
+    ],
+    [
+     28.19339622641509,
+     28.565094339622636
+    ],
+    [
+     29.792452830188676,
+     30.263207547169806
+    ],
+    [
+     31.522641509433956,
+     31.883962264150938
+    ],
+    [
+     31.938679245283016,
+     32.19056603773584
+    ],
+    [
+     32.311320754716974,
+     32.35471698113207
+    ],
+    [
+     32.39905660377358,
+     32.63962264150943
+    ],
+    [
+     32.705660377358484,
+     32.848113207547165
+    ],
+    [
+     32.90283018867924,
+     33.198113207547166
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": "MURAT (Kerem'in sesiyle)",
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 5,
+   "who": "ZEYNEP",
+   "role": "zeynep",
+   "text": "Ne saçmalıyorsunuz? Kocamı dün gece sizin yüzünüzden gözaltına aldılar!",
+   "start": 33.558113207547166,
+   "end": 37.10528301886792,
+   "display_words": [
+    "Ne",
+    "saçmalıyorsunuz?",
+    "Kocamı",
+    "dün",
+    "gece",
+    "sizin",
+    "yüzünüzden",
+    "gözaltına",
+    "aldılar!"
+   ],
+   "word_spans": [
+    [
+     33.558113207547166,
+     33.71188679245282
+    ],
+    [
+     33.74396226415094,
+     34.52226415094339
+    ],
+    [
+     34.78452830188679,
+     35.11377358490566
+    ],
+    [
+     35.14584905660377,
+     35.266603773584905
+    ],
+    [
+     35.29962264150943,
+     35.46377358490566
+    ],
+    [
+     35.50811320754717,
+     35.69396226415094
+    ],
+    [
+     35.71566037735849,
+     36.164716981132074
+    ],
+    [
+     36.1977358490566,
+     36.646792452830184
+    ],
+    [
+     36.66849056603773,
+     37.08452830188679
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "g8f0cja80b2A5Qs9FNMI",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 6,
+   "who": "MURAT",
+   "role": "kerem",
+   "text": "Defne doğduğunda kulağına bir şey fısıldadım. Sadece sen duydun: “Baban seni hiç üzmeyecek.”",
+   "start": 37.46528301886792,
+   "end": 45.059622641509435,
+   "display_words": [
+    "Defne",
+    "doğduğunda",
+    "kulağına",
+    "bir",
+    "şey",
+    "fısıldadım.",
+    "Sadece",
+    "sen",
+    "duydun:",
+    "“Baban",
+    "seni",
+    "hiç",
+    "üzmeyecek.”"
+   ],
+   "word_spans": [
+    [
+     37.46528301886792,
+     37.85962264150943
+    ],
+    [
+     37.90301886792452,
+     38.49452830188679
+    ],
+    [
+     38.57188679245283,
+     38.94358490566037
+    ],
+    [
+     38.99830188679245,
+     39.13037735849056
+    ],
+    [
+     39.18509433962264,
+     39.30490566037736
+    ],
+    [
+     39.33792452830188,
+     39.874716981132075
+    ],
+    [
+     41.13415094339622,
+     41.60584905660377
+    ],
+    [
+     41.67094339622641,
+     41.84641509433962
+    ],
+    [
+     41.88981132075472,
+     42.28415094339622
+    ],
+    [
+     43.24830188679245,
+     43.686037735849055
+    ],
+    [
+     43.76339622641509,
+     43.99358490566038
+    ],
+    [
+     44.03698113207547,
+     44.23415094339622
+    ],
+    [
+     44.354905660377355,
+     45.01150943396226
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 7,
+   "who": "ZEYNEP",
+   "role": "zeynep",
+   "text": "Bunu... kimseye söylemedim.",
+   "start": 45.97962264150943,
+   "end": 47.951320754716974,
+   "display_words": [
+    "Bunu...",
+    "kimseye",
+    "söylemedim."
+   ],
+   "word_spans": [
+    [
+     46.2966037735849,
+     46.35698113207547
+    ],
+    [
+     46.866415094339615,
+     47.300377358490564
+    ],
+    [
+     47.33811320754717,
+     47.866415094339615
+    ]
+   ],
+   "fx": "whisper",
+   "hook": false,
+   "cliff": false,
+   "voice_note": "ZEYNEP (fısıltıyla)",
+   "voice_id": "g8f0cja80b2A5Qs9FNMI",
+   "model": "eleven_v3",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 8,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Murat o sözü hiç tutmamıştı. Ama Zeynep o fısıltıyı hiç unutmamıştı.",
+   "start": 48.311320754716974,
+   "end": 53.766037735849046,
+   "display_words": [
+    "Murat",
+    "o",
+    "sözü",
+    "hiç",
+    "tutmamıştı.",
+    "Ama",
+    "Zeynep",
+    "o",
+    "fısıltıyı",
+    "hiç",
+    "unutmamıştı."
+   ],
+   "word_spans": [
+    [
+     48.311320754716974,
+     48.848113207547165
+    ],
+    [
+     49.055660377358485,
+     49.187735849056594
+    ],
+    [
+     49.24245283018867,
+     49.516037735849046
+    ],
+    [
+     49.560377358490555,
+     49.73490566037735
+    ],
+    [
+     49.82264150943396,
+     50.458490566037725
+    ],
+    [
+     51.18113207547169,
+     51.433018867924524
+    ],
+    [
+     51.499056603773575,
+     51.915094339622634
+    ],
+    [
+     52.06792452830188,
+     52.18867924528301
+    ],
+    [
+     52.25471698113207,
+     52.768867924528294
+    ],
+    [
+     52.80188679245282,
+     52.999056603773575
+    ],
+    [
+     53.08679245283018,
+     53.766037735849046
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 9,
+   "who": "MURAT",
+   "role": "kerem",
+   "text": "Bana bak, Zeynep. Gözlerime bak.",
+   "start": 54.126037735849046,
+   "end": 57.47509433962263,
+   "display_words": [
+    "Bana",
+    "bak,",
+    "Zeynep.",
+    "Gözlerime",
+    "bak."
+   ],
+   "word_spans": [
+    [
+     54.126037735849046,
+     54.399622641509424
+    ],
+    [
+     54.46566037735848,
+     54.75056603773584
+    ],
+    [
+     55.30905660377358,
+     55.93358490566037
+    ],
+    [
+     56.59018867924527,
+     57.13830188679244
+    ],
+    [
+     57.18169811320754,
+     57.46660377358489
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 10,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Kendi gözlerim, bir kadına yalvarıyordu.",
+   "start": 57.83509433962263,
+   "end": 61.35396226415093,
+   "display_words": [
+    "Kendi",
+    "gözlerim,",
+    "bir",
+    "kadına",
+    "yalvarıyordu."
+   ],
+   "word_spans": [
+    [
+     57.83509433962263,
+     58.174716981132065
+    ],
+    [
+     58.22943396226414,
+     58.721886792452814
+    ],
+    [
+     58.96339622641508,
+     59.14924528301886
+    ],
+    [
+     59.20396226415093,
+     59.488867924528286
+    ],
+    [
+     59.52188679245282,
+     60.22283018867923
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 11,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Dün bana “Sen kimsin?” diye sormuştu. Cevap şimdi kapısındaydı.",
+   "start": 62.17396226415093,
+   "end": 67.90226415094338,
+   "display_words": [
+    "Dün",
+    "bana",
+    "“Sen",
+    "kimsin?”",
+    "diye",
+    "sormuştu.",
+    "Cevap",
+    "şimdi",
+    "kapısındaydı."
+   ],
+   "word_spans": [
+    [
+     62.17396226415093,
+     62.46924528301886
+    ],
+    [
+     62.53528301886791,
+     62.907924528301876
+    ],
+    [
+     63.2909433962264,
+     63.57584905660376
+    ],
+    [
+     63.663584905660365,
+     64.18905660377357
+    ],
+    [
+     64.90132075471696,
+     65.12018867924527
+    ],
+    [
+     65.18622641509432,
+     65.7777358490566
+    ],
+    [
+     66.45698113207546,
+     66.79566037735847
+    ],
+    [
+     66.87301886792451,
+     67.12490566037735
+    ],
+    [
+     67.16830188679243,
+     67.90226415094338
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 12,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Ve koridorun ucunda, her şeyi duyan biri vardı. Elindeki boya kalemleri yere düştü.",
+   "start": 68.62226415094338,
+   "end": 74.43830188679243,
+   "display_words": [
+    "Ve",
+    "koridorun",
+    "ucunda,",
+    "her",
+    "şeyi",
+    "duyan",
+    "biri",
+    "vardı.",
+    "Elindeki",
+    "boya",
+    "kalemleri",
+    "yere",
+    "düştü."
+   ],
+   "word_spans": [
+    [
+     68.62226415094338,
+     68.87415094339622
+    ],
+    [
+     68.92886792452829,
+     69.37792452830188
+    ],
+    [
+     69.4543396226415,
+     69.95811320754716
+    ],
+    [
+     70.28735849056602,
+     70.44018867924527
+    ],
+    [
+     70.50622641509432,
+     70.67037735849055
+    ],
+    [
+     70.70339622641508,
+     70.97698113207545
+    ],
+    [
+     71.03169811320753,
+     71.21849056603772
+    ],
+    [
+     71.25056603773584,
+     71.60150943396225
+    ],
+    [
+     72.54301886792452,
+     73.0798113207547
+    ],
+    [
+     73.12415094339622,
+     73.32132075471696
+    ],
+    [
+     73.37603773584904,
+     73.84679245283017
+    ],
+    [
+     73.86849056603772,
+     74.04396226415092
+    ],
+    [
+     74.08735849056602,
+     74.43830188679243
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 13,
+   "who": "ZEYNEP",
+   "role": "zeynep",
+   "text": "Hanginiz... benim kocam?",
+   "start": 75.15830188679243,
+   "end": 76.38471698113206,
+   "display_words": [
+    "Hanginiz...",
+    "benim",
+    "kocam?"
+   ],
+   "word_spans": [
+    [
+     75.15830188679243,
+     75.64037735849054
+    ],
+    [
+     75.89226415094338,
+     76.0998113207547
+    ],
+    [
+     76.13283018867922,
+     76.37433962264149
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": true,
+   "voice_note": null,
+   "voice_id": "g8f0cja80b2A5Qs9FNMI",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  }
+ ],
+ "notes": [
+  {
+   "t": 0.0,
+   "text": "İlk 2 saniye — Apartman merdiveni. Kerem son basamakta durur. Açık kapının önündeki adam yan döner; bileğinde hastane bilekliği var. Yüzü, Kerem'in kendi yüzü."
+  },
+  {
+   "t": 8.967924528301886,
+   "text": "Kısa geri dönüş: Kerem merdivenleri koşarak çıkarken yukarıdan gelen ses. Kapı yumruklanıyor: güm, güm, güm."
+  },
+  {
+   "t": 23.441698113207543,
+   "text": "Kapıda şaşkın bir Zeynep."
+  },
+  {
+   "t": 45.059622641509435,
+   "text": "Zeynep'in eli ağzına gider."
+  },
+  {
+   "t": 61.35396226415093,
+   "text": "Zeynep merdivenin başındaki Kerem'i fark eder. Bakışı ikisi arasında gidip gelir: kocasının bedeni, kocasının sözleri."
+  },
+  {
+   "t": 67.90226415094338,
+   "text": "Koridorun ucunda, elinde boya kalemleriyle Defne."
+  },
+  {
+   "t": 74.43830188679243,
+   "text": "Son 3 saniye — Zeynep'in titreyen yüzü."
+  }
+ ],
+ "sfx": [
+  {
+   "gain": 0.8,
+   "type": "footsteps",
+   "dur": 0.6,
+   "rate": 0.28,
+   "t": 0.0
+  },
+  {
+   "gain": 0.5,
+   "type": "braam",
+   "t": 0.0
+  },
+  {
+   "type": "pound",
+   "count": 3,
+   "t": 8.967924528301886
+  },
+  {
+   "type": "footsteps",
+   "at": 0.2,
+   "dur": 3.0,
+   "rate": 0.24,
+   "gain": 0.5,
+   "t": 9.167924528301885
+  },
+  {
+   "type": "pound",
+   "word": "yumrukluyordu",
+   "count": 3,
+   "gain": 0.6,
+   "t": 12.63132075471698
+  },
+  {
+   "type": "door",
+   "t": 23.441698113207543
+  },
+  {
+   "type": "heartbeat",
+   "count": 3,
+   "gain": 0.5,
+   "t": 61.35396226415093
+  },
+  {
+   "type": "crayons",
+   "word": "düştü",
+   "gain": 0.8,
+   "t": 74.08735849056602
+  }
+ ],
+ "duration": 78.985,
+ "end_sfx": true,
+ "report": {
+  "n": 10,
+  "title": "Kapıdaki Yüz",
+  "tag": "47s-b10",
+  "youtube_title": "Kapıda benim yüzüm vardı | 47 Saniye #10",
+  "duration": 78.985,
+  "lines": 14,
+  "hook": {
+   "text": "Kapıda benim yüzüm vardı.",
+   "start": 0.1,
+   "first_sentence_end": 1.52,
+   "end": 1.52,
+   "speed": 0.988,
+   "ok": true
+  },
+  "chars": 889,
+  "qa": {
+   "1": {
+    "wer": 0.0,
+    "heard": "Kapıda benim yüzüm vardı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "2": {
+    "wer": 0.0,
+    "heard": "Başka bir adamın bedenindeyim ve o adam benim bedenimle karısının kapısındaydı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "3": {
+    "wer": 0.0,
+    "heard": "Merdivenden çıkarken sesini duydum. Kapıyı yumrukluyordu. Murat'ın bu evde bildiği tek kapı çalma şekli buydu. Merdivenleri ikişer ikişer çıktım. Bu beden artık beni dinliyordu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "4": {
+    "wer": 0.0,
+    "heard": "Komiserim. Kocam yüzünden mi geldiniz?",
+    "bad": false,
+    "attempt": 0
+   },
+   "5": {
+    "wer": 0.0,
+    "heard": "Zeynep. Benim. Murat. Evinde kalan o adam ben değilim.",
+    "bad": false,
+    "attempt": 0
+   },
+   "6": {
+    "wer": 0.0,
+    "heard": "Ne saçmalıyorsunuz? Kocamı dün gece sizin yüzünüzden gözaltına aldılar.",
+    "bad": false,
+    "attempt": 0
+   },
+   "7": {
+    "wer": 0.0,
+    "heard": "Defne doğduğunda kulağına bir şey fısıldadım. Sadece sen duydun. Baban seni hiç üzmeyecek.",
+    "bad": false,
+    "attempt": 0
+   },
+   "8": {
+    "wer": 0.0,
+    "heard": "Bunu kimseye söylemedim.",
+    "bad": false,
+    "attempt": 0
+   },
+   "9": {
+    "wer": 0.0,
+    "heard": "Murat o sözü hiç tutmamıştı ama Zeynep o fısıltıyı hiç unutmamıştı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "10": {
+    "wer": 0.0,
+    "heard": "Bana bak Zeynep. Gözlerime bak.",
+    "bad": false,
+    "attempt": 0
+   },
+   "11": {
+    "wer": 0.0,
+    "heard": "Kendi gözlerim bir kadına yalvarıyordu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "12": {
+    "wer": 0.0,
+    "heard": "Dün bana \"Sen kimsin?\" diye sormuştu. Cevap şimdi kapısındaydı",
+    "bad": false,
+    "attempt": 0
+   },
+   "13": {
+    "wer": 0.0,
+    "heard": "ve koridorun ucunda her şeyi duyan biri vardı. Elindeki boya kalemleri yere düştü.",
+    "bad": false,
+    "attempt": 0
+   },
+   "14": {
+    "wer": 0.0,
+    "heard": "Hanginiz benim kocam?",
+    "bad": false,
+    "attempt": 0
+   }
+  },
+  "wer_mean": 0.0,
+  "roles": [
+   "kerem",
+   "zeynep"
+  ]
+ }
+}

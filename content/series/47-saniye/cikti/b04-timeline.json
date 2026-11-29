@@ -1,0 +1,975 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Kendi cinayetimin şüphelisiydim.",
+   "start": 0.1,
+   "end": 1.8415094339622642,
+   "display_words": [
+    "Kendi",
+    "cinayetimin",
+    "şüphelisiydim."
+   ],
+   "word_spans": [
+    [
+     0.1,
+     0.4830188679245283
+    ],
+    [
+     0.5273584905660378,
+     1.0971698113207546
+    ],
+    [
+     1.1518867924528302,
+     1.8415094339622642
+    ]
+   ],
+   "fx": null,
+   "hook": true,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.988,
+   "attempt": 0
+  },
+  {
+   "i": 1,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Başka bir adamın bedenindeyim. Karşımda yedi yıllık ortağım Ayla vardı. Ve beni tanımıyordu.",
+   "start": 2.1915094339622643,
+   "end": 9.40943396226415,
+   "display_words": [
+    "Başka",
+    "bir",
+    "adamın",
+    "bedenindeyim.",
+    "Karşımda",
+    "yedi",
+    "yıllık",
+    "ortağım",
+    "Ayla",
+    "vardı.",
+    "Ve",
+    "beni",
+    "tanımıyordu."
+   ],
+   "word_spans": [
+    [
+     2.1915094339622643,
+     2.574528301886793
+    ],
+    [
+     2.607547169811321,
+     2.738679245283019
+    ],
+    [
+     2.771698113207547,
+     3.0462264150943397
+    ],
+    [
+     3.1009433962264152,
+     3.7141509433962265
+    ],
+    [
+     4.6773584905660375,
+     5.280188679245283
+    ],
+    [
+     5.367924528301886,
+     5.619811320754717
+    ],
+    [
+     5.663207547169812,
+     5.937735849056604
+    ],
+    [
+     6.002830188679246,
+     6.386792452830188
+    ],
+    [
+     6.517924528301887,
+     6.813207547169811
+    ],
+    [
+     6.85754716981132,
+     7.230188679245283
+    ],
+    [
+     8.29245283018868,
+     8.423584905660377
+    ],
+    [
+     8.478301886792451,
+     8.664150943396226
+    ],
+    [
+     8.719811320754717,
+     9.40943396226415
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 2,
+   "who": "AYLA",
+   "role": "ayla",
+   "text": "Kerem iki yıldır Rüstem'i araştırıyordu. O gece de onun bahis merkezini gözetliyordu. Sen Rüstem'e borçlusun. Ve gece üçte, tam onun arabasına çarpıyorsun. Tesadüf mü?",
+   "start": 9.769433962264149,
+   "end": 26.01471698113207,
+   "display_words": [
+    "Kerem",
+    "iki",
+    "yıldır",
+    "Rüstem'i",
+    "araştırıyordu.",
+    "O",
+    "gece",
+    "de",
+    "onun",
+    "bahis",
+    "merkezini",
+    "gözetliyordu.",
+    "Sen",
+    "Rüstem'e",
+    "borçlusun.",
+    "Ve",
+    "gece",
+    "üçte,",
+    "tam",
+    "onun",
+    "arabasına",
+    "çarpıyorsun.",
+    "Tesadüf",
+    "mü?"
+   ],
+   "word_spans": [
+    [
+     9.769433962264149,
+     10.218490566037733
+    ],
+    [
+     10.306226415094336,
+     10.63452830188679
+    ],
+    [
+     10.6788679245283,
+     11.040188679245281
+    ],
+    [
+     11.094905660377357,
+     11.64207547169811
+    ],
+    [
+     11.68641509433962,
+     12.82509433962264
+    ],
+    [
+     13.350566037735847,
+     13.43830188679245
+    ],
+    [
+     13.559056603773582,
+     13.83264150943396
+    ],
+    [
+     13.898679245283017,
+     14.052452830188678
+    ],
+    [
+     14.161886792452828,
+     14.468490566037733
+    ],
+    [
+     14.544905660377356,
+     14.84018867924528
+    ],
+    [
+     14.927924528301883,
+     15.476037735849054
+    ],
+    [
+     15.509056603773582,
+     16.461886792452827
+    ],
+    [
+     17.370377358490565,
+     17.743018867924526
+    ],
+    [
+     17.83075471698113,
+     18.367547169811317
+    ],
+    [
+     18.43264150943396,
+     19.210943396226412
+    ],
+    [
+     19.955283018867924,
+     20.119433962264146
+    ],
+    [
+     20.196792452830188,
+     20.53641509433962
+    ],
+    [
+     20.645849056603772,
+     21.226037735849054
+    ],
+    [
+     21.532641509433958,
+     21.850566037735845
+    ],
+    [
+     21.959999999999997,
+     22.211886792452827
+    ],
+    [
+     22.32132075471698,
+     22.93452830188679
+    ],
+    [
+     23.000566037735844,
+     23.865660377358488
+    ],
+    [
+     24.665660377358485,
+     25.46471698113207
+    ],
+    [
+     25.574150943396223,
+     25.782641509433958
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Hvrobr8BhLPfiaSv2cHi",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 3,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Ona her şeyi anlatmak istedim. Ama “Ben komiserim” diyen bir sarhoşa kim inanırdı? Üstelik Rüstem'in telefonunda Defne'nin fotoğrafı vardı.",
+   "start": 26.37471698113207,
+   "end": 35.85962264150943,
+   "display_words": [
+    "Ona",
+    "her",
+    "şeyi",
+    "anlatmak",
+    "istedim.",
+    "Ama",
+    "“Ben",
+    "komiserim”",
+    "diyen",
+    "bir",
+    "sarhoşa",
+    "kim",
+    "inanırdı?",
+    "Üstelik",
+    "Rüstem'in",
+    "telefonunda",
+    "Defne'nin",
+    "fotoğrafı",
+    "vardı."
+   ],
+   "word_spans": [
+    [
+     26.37471698113207,
+     26.637924528301884
+    ],
+    [
+     26.725660377358487,
+     26.889811320754713
+    ],
+    [
+     26.966226415094336,
+     27.141698113207543
+    ],
+    [
+     27.185094339622637,
+     27.63415094339622
+    ],
+    [
+     27.67849056603773,
+     28.006792452830183
+    ],
+    [
+     28.335094339622636,
+     28.67471698113207
+    ],
+    [
+     29.003018867924524,
+     29.22283018867924
+    ],
+    [
+     29.342641509433957,
+     29.912452830188673
+    ],
+    [
+     30.295471698113204,
+     30.602075471698107
+    ],
+    [
+     30.689811320754714,
+     30.853962264150937
+    ],
+    [
+     30.919999999999995,
+     31.413396226415088
+    ],
+    [
+     31.468113207547166,
+     31.62094339622641
+    ],
+    [
+     31.686981132075466,
+     32.13603773584905
+    ],
+    [
+     32.815283018867916,
+     33.27471698113207
+    ],
+    [
+     33.395471698113205,
+     33.855849056603766
+    ],
+    [
+     33.899245283018864,
+     34.51245283018867
+    ],
+    [
+     34.57849056603773,
+     34.99452830188679
+    ],
+    [
+     35.04924528301886,
+     35.519999999999996
+    ],
+    [
+     35.542641509433956,
+     35.85962264150943
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 4,
+   "who": "KEREM",
+   "role": "murat",
+   "text": "Sarhoştum. Hatırlamıyorum.",
+   "start": 36.45962264150943,
+   "end": 37.37943396226415,
+   "display_words": [
+    "Sarhoştum.",
+    "Hatırlamıyorum."
+   ],
+   "word_spans": [
+    [
+     36.45962264150943,
+     36.86528301886793
+    ],
+    [
+     36.93037735849057,
+     37.37943396226415
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": "KEREM (Murat'ın sesiyle)",
+   "voice_id": "7NsHHn1WozBtRQHAEAjL",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 5,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Bu odada yüzlerce yalan dinlemiştim. İlk kez ben söylüyordum.",
+   "start": 37.73943396226415,
+   "end": 42.208301886792455,
+   "display_words": [
+    "Bu",
+    "odada",
+    "yüzlerce",
+    "yalan",
+    "dinlemiştim.",
+    "İlk",
+    "kez",
+    "ben",
+    "söylüyordum."
+   ],
+   "word_spans": [
+    [
+     37.73943396226415,
+     37.92528301886792
+    ],
+    [
+     37.94792452830189,
+     38.37433962264151
+    ],
+    [
+     38.582830188679246,
+     39.11962264150944
+    ],
+    [
+     39.15264150943396,
+     39.41490566037736
+    ],
+    [
+     39.46962264150943,
+     40.03943396226415
+    ],
+    [
+     40.71867924528302,
+     41.003584905660375
+    ],
+    [
+     41.025283018867924,
+     41.23377358490566
+    ],
+    [
+     41.32056603773585,
+     41.49603773584906
+    ],
+    [
+     41.57245283018868,
+     42.208301886792455
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 6,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Ayla'nın sağ eli titriyordu. Ağlamamak için kendini sıktığında hep öyle olurdu.",
+   "start": 43.028301886792455,
+   "end": 48.62547169811321,
+   "display_words": [
+    "Ayla'nın",
+    "sağ",
+    "eli",
+    "titriyordu.",
+    "Ağlamamak",
+    "için",
+    "kendini",
+    "sıktığında",
+    "hep",
+    "öyle",
+    "olurdu."
+   ],
+   "word_spans": [
+    [
+     43.028301886792455,
+     43.49905660377359
+    ],
+    [
+     43.56509433962265,
+     43.7622641509434
+    ],
+    [
+     43.816981132075476,
+     43.95943396226416
+    ],
+    [
+     43.99245283018868,
+     44.62735849056604
+    ],
+    [
+     45.56981132075472,
+     46.12830188679246
+    ],
+    [
+     46.17169811320755,
+     46.3688679245283
+    ],
+    [
+     46.445283018867926,
+     46.78490566037736
+    ],
+    [
+     46.82924528301887,
+     47.5188679245283
+    ],
+    [
+     47.72735849056604,
+     47.946226415094344
+    ],
+    [
+     48.033962264150944,
+     48.20943396226416
+    ],
+    [
+     48.241509433962264,
+     48.62547169811321
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 7,
+   "who": "AYLA",
+   "role": "ayla",
+   "text": "Kerem ölürse seni ömür boyu içeride tutarım. Hâkim seni adli kontrolle bıraktı; şehirden çıkmak yok. Ama ben seni bırakmadım.",
+   "start": 48.98547169811321,
+   "end": 60.80622641509434,
+   "display_words": [
+    "Kerem",
+    "ölürse",
+    "seni",
+    "ömür",
+    "boyu",
+    "içeride",
+    "tutarım.",
+    "Hâkim",
+    "seni",
+    "adli",
+    "kontrolle",
+    "bıraktı;",
+    "şehirden",
+    "çıkmak",
+    "yok.",
+    "Ama",
+    "ben",
+    "seni",
+    "bırakmadım."
+   ],
+   "word_spans": [
+    [
+     48.98547169811321,
+     49.37981132075472
+    ],
+    [
+     49.46754716981132,
+     50.09207547169812
+    ],
+    [
+     50.266603773584905,
+     50.660943396226415
+    ],
+    [
+     50.77037735849056,
+     51.11
+    ],
+    [
+     51.17603773584906,
+     51.449622641509436
+    ],
+    [
+     51.52698113207547,
+     52.05245283018868
+    ],
+    [
+     52.10716981132076,
+     52.61094339622642
+    ],
+    [
+     53.158113207547174,
+     53.65150943396226
+    ],
+    [
+     53.73924528301887,
+     54.02415094339623
+    ],
+    [
+     54.14396226415094,
+     54.60433962264151
+    ],
+    [
+     54.680754716981134,
+     55.29396226415094
+    ],
+    [
+     55.36,
+     56.00622641509434
+    ],
+    [
+     56.389245283018866,
+     56.970377358490566
+    ],
+    [
+     57.04679245283019,
+     57.53924528301887
+    ],
+    [
+     57.64867924528302,
+     57.94490566037736
+    ],
+    [
+     58.55811320754717,
+     59.018490566037734
+    ],
+    [
+     59.138301886792455,
+     59.35811320754717
+    ],
+    [
+     59.467547169811326,
+     59.697735849056606
+    ],
+    [
+     59.7411320754717,
+     60.48547169811321
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Hvrobr8BhLPfiaSv2cHi",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 8,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Karşı kaldırımdaki siyah arabayı tanıdım.",
+   "start": 61.626226415094344,
+   "end": 63.663018867924535,
+   "display_words": [
+    "Karşı",
+    "kaldırımdaki",
+    "siyah",
+    "arabayı",
+    "tanıdım."
+   ],
+   "word_spans": [
+    [
+     61.626226415094344,
+     61.98754716981132
+    ],
+    [
+     62.03188679245284,
+     62.623396226415096
+    ],
+    [
+     62.65547169811321,
+     62.962075471698114
+    ],
+    [
+     63.00641509433963,
+     63.291320754716985
+    ],
+    [
+     63.33471698113208,
+     63.663018867924535
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 9,
+   "who": "MESAJ",
+   "role": "rustem",
+   "text": "Polisle güzel sohbet ettin mi, evlat? Kızın okuldan çıktı. Bak bakalım kiminle.",
+   "start": 64.36301886792454,
+   "end": 69.47101886792454,
+   "display_words": [
+    "Polisle",
+    "güzel",
+    "sohbet",
+    "ettin",
+    "mi,",
+    "evlat?",
+    "Kızın",
+    "okuldan",
+    "çıktı.",
+    "Bak",
+    "bakalım",
+    "kiminle."
+   ],
+   "word_spans": [
+    [
+     64.36301886792454,
+     64.82701886792454
+    ],
+    [
+     64.93201886792454,
+     65.25701886792454
+    ],
+    [
+     65.33801886792453,
+     65.73301886792454
+    ],
+    [
+     65.81401886792453,
+     66.05801886792453
+    ],
+    [
+     66.11601886792454,
+     66.20901886792454
+    ],
+    [
+     66.26701886792453,
+     66.73101886792453
+    ],
+    [
+     66.83601886792454,
+     67.14901886792454
+    ],
+    [
+     67.20701886792453,
+     67.61401886792454
+    ],
+    [
+     67.67201886792454,
+     68.07801886792454
+    ],
+    [
+     68.15901886792454,
+     68.40301886792454
+    ],
+    [
+     68.49601886792453,
+     68.91401886792454
+    ],
+    [
+     68.99501886792454,
+     69.47101886792454
+    ]
+   ],
+   "fx": "message",
+   "hook": false,
+   "cliff": false,
+   "voice_note": "MESAJ (R)",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.92,
+   "attempt": 0
+  },
+  {
+   "i": 10,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Okul üç kilometre uzaktaydı.",
+   "start": 70.09101886792455,
+   "end": 71.84384905660379,
+   "display_words": [
+    "Okul",
+    "üç",
+    "kilometre",
+    "uzaktaydı."
+   ],
+   "word_spans": [
+    [
+     70.09101886792455,
+     70.43064150943398
+    ],
+    [
+     70.55139622641511,
+     70.71554716981134
+    ],
+    [
+     70.78064150943398,
+     71.219320754717
+    ],
+    [
+     71.25233962264153,
+     71.84384905660379
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": true,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  }
+ ],
+ "notes": [
+  {
+   "t": 0.0,
+   "text": "İlk 2 saniye — Sorgu odası. Bir kadın polis masaya bir dosya fırlatır; içinden Kerem'in yoğun bakım fotoğrafı kayar."
+  },
+  {
+   "t": 42.208301886792455,
+   "text": "Ayla masaya eğilir. Sağ eli hafifçe titrer."
+  },
+  {
+   "t": 60.80622641509434,
+   "text": "Emniyetin önü. Kerem dışarı çıkar. Karşı kaldırımda siyah bir araba. Telefonu titrer."
+  },
+  {
+   "t": 69.47101886792454,
+   "text": "Son 3 saniye — Kerem'in yüzü; arkasında koşacağı uzun yol."
+  }
+ ],
+ "sfx": [
+  {
+   "gain": 0.8,
+   "type": "slap",
+   "t": 0.0
+  },
+  {
+   "gain": 0.5,
+   "type": "braam",
+   "t": 0.0
+  },
+  {
+   "type": "slap",
+   "word": "Tesadüf",
+   "gain": 0.45,
+   "t": 24.665660377358485
+  },
+  {
+   "type": "traffic",
+   "dur": 4.0,
+   "gain": 0.5,
+   "t": 60.80622641509434
+  },
+  {
+   "type": "vibrate",
+   "after": true,
+   "t": 63.71301886792453
+  },
+  {
+   "type": "msg",
+   "at": -0.25,
+   "t": 64.11301886792454
+  }
+ ],
+ "duration": 74.444,
+ "end_sfx": true,
+ "report": {
+  "n": 4,
+  "title": "Şüpheli",
+  "tag": "47s-b04",
+  "youtube_title": "Kendi cinayetimin şüphelisiydim | 47 Saniye #4",
+  "duration": 74.444,
+  "lines": 11,
+  "hook": {
+   "text": "Kendi cinayetimin şüphelisiydim.",
+   "start": 0.1,
+   "first_sentence_end": 1.84,
+   "end": 1.84,
+   "speed": 0.988,
+   "ok": true
+  },
+  "chars": 869,
+  "qa": {
+   "1": {
+    "wer": 0.0,
+    "heard": "Kendi cinayetimin şüphelisiydim.",
+    "bad": false,
+    "attempt": 0
+   },
+   "2": {
+    "wer": 0.0,
+    "heard": "Başka bir adamın bedenindeyim. Karşımda yedi yıllık ortağım Ayla vardı ve beni tanımıyordu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "3": {
+    "wer": 0.0,
+    "heard": "Kerem iki yıldır Rüstem'i araştırıyordu. O gece de onun bahis merkezini gözetliyordu. Sen Rüstem'e borçlusun ve gece üçte tam onun arabasına çarpıyorsun. Tesadüf mü?",
+    "bad": false,
+    "attempt": 0
+   },
+   "4": {
+    "wer": 0.0,
+    "heard": "Ona her şeyi anlatmak istedim ama ben komiserim diyen bir sarhoşa kim inanırdı? Üstelik Rüstem'in telefonunda Defne'nin fotoğrafı vardı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "5": {
+    "wer": 0.0,
+    "heard": "Sarhoştum, hatırlamıyorum.",
+    "bad": false,
+    "attempt": 0
+   },
+   "6": {
+    "wer": 0.0,
+    "heard": "Bu odada yüzlerce yalan dinlemiştim. İlk kez ben söylüyordum.",
+    "bad": false,
+    "attempt": 0
+   },
+   "7": {
+    "wer": 0.0,
+    "heard": "Ayla'nın sağ eli titriyordu. Ağlamamak için kendini sıktığında hep öyle olurdu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "8": {
+    "wer": 0.105,
+    "heard": "Kerem ölürse seni ömür boyu içeride tutarım. Hakim seni adli kontrole bıraktı. Şehirden çıkmak yok. Ama ben seni bırakmadım.",
+    "bad": false,
+    "attempt": 0
+   },
+   "9": {
+    "wer": 0.0,
+    "heard": "Karşı kaldırımdaki siyah arabayı tanıdım.",
+    "bad": false,
+    "attempt": 0
+   },
+   "10": {
+    "wer": 0.0,
+    "heard": "Polisle güzel sohbet ettin mi evlat? Kızın okuldan çıktı. Bak bakalım kiminle?",
+    "bad": false,
+    "attempt": 0
+   },
+   "11": {
+    "wer": 0.0,
+    "heard": "Okul üç kilometre uzaktaydı.",
+    "bad": false,
+    "attempt": 0
+   }
+  },
+  "wer_mean": 0.01,
+  "roles": [
+   "ayla",
+   "kerem",
+   "murat",
+   "rustem"
+  ]
+ }
+}

@@ -1,0 +1,120 @@
+# 47 Saniye — 15 bölümlük YouTube Shorts gerilim dizisi: çok sesli seslendirme ayarları
+# Kaynak hikâye: https://claude.ai/artifact/Hz2GiDfmYuFpnbCNMT5E8m
+#
+# Üretim:  python -m viral.voiceover run content/series/47-saniye            (ElevenLabs, ELEVENLABS_API_KEY)
+#          python -m viral.voiceover run content/series/47-saniye --engine piper --episodes 1   (ücretsiz deneme)
+#
+# SES KURALI (hikâyeden): ANLATICI her zaman Kerem'in kendi sesidir. Bir bedenin ağzından çıkan ses o bedenin
+# sahibinin sesidir. Bu yüzden 1–14. bölümlerde KEREM'in yüksek sesle söylediği her şey MURAT'ın sesiyle,
+# 7–14. bölümlerde MURAT'ın söyledikleri KEREM'in sesiyle okunur (bölüm dosyalarındaki `voices:` eşlemesi).
+id: 47-saniye
+title: "47 Saniye"
+model: eleven_multilingual_v2
+speed: 0.96            # ElevenLabs okuma hızı (dramatik)
+tempo: 1.06            # üretilen sesin perdesi korunarak hızlandırılması (kredisiz ince ayar; bölüm ~70–75 sn)
+loudness: -14          # YouTube Shorts / Reels standardı (LUFS)
+hook:
+  first_word_at: 0.10  # kanca cümlesi ilk karede başlar: logo, giriş, sessizlik yok
+  max_end: 2.0         # kanca cümlesi 2. saniyede bitmiş olmalı (gerekirse hızlandırılır)
+  speed: 1.04
+episodes: [e01.yaml, e02.yaml, e03.yaml, e04.yaml, e05.yaml, e06.yaml, e07.yaml, e08.yaml, e09.yaml, e10.yaml,
+           e11.yaml, e12.yaml, e13.yaml, e14.yaml, e15.yaml, e16-sezon2.yaml]
+
+# Altyazıdaki konuşan etiketi → varsayılan ses rolü (bölüm dosyası `voices:` ile ezilir)
+speakers:
+  ANLATICI: kerem
+  KEREM: kerem
+  MURAT: murat
+  ZEYNEP: zeynep
+  DEFNE: defne
+  RÜSTEM: rustem
+  MESAJ: rustem        # "R" imzalı mesajlar Rüstem'in sesiyle, telefon filtresiyle
+  AYLA: ayla
+  HEMŞİRE: hemsire
+  SPİKER: spiker
+  POLİS MEMURU: memur
+  DOKTOR: doktor
+
+# Ses rolleri. `voice_id` verilirse doğrudan o kullanılır; yoksa ElevenLabs ses kütüphanesinde anadili
+# Türkçe sesler arasından aranır, en uygunu hesaba eklenir ve voices.lock.json'a yazılır (bütün bölümlerde aynı ses).
+roles:
+  kerem:
+    label: "Kerem Yaman (42) — anlatıcı, komiser"
+    gender: male
+    age: [middle_aged]
+    want: [narrat, story, deep, calm, serious, low, baritone, audiobook, drama, documentary, anlatıcı, derin]
+    avoid: [child, kid, cartoon, advert, asmr, meditation, energetic, excited, young, old, comedy, funny]
+    settings: { stability: 0.46, similarity_boost: 0.8, style: 0.32 }
+    speed: 0.95
+  murat:
+    label: "Murat Demir (38) — taksici (Kerem 1–14. bölümlerde bu sesle konuşur)"
+    gender: male
+    age: [middle_aged, young]
+    want: [raspy, husky, rough, gravel, hoarse, casual, conversational, emotional, character, street, tired, boğuk]
+    avoid: [child, kid, cartoon, advert, asmr, meditation, news, old, narrator, audiobook, deep, calm]
+    settings: { stability: 0.40, similarity_boost: 0.8, style: 0.42 }
+  rustem:
+    label: "Rüstem (55) — tefeci; hiç bağırmaz, herkese 'evlat' der"
+    gender: male
+    age: [old, middle_aged]
+    want: [deep, calm, mature, old, wise, villain, menacing, dark, slow, gravel, authoritative, olgun]
+    avoid: [child, kid, cartoon, young, energetic, excited, advert, asmr, funny]
+    settings: { stability: 0.58, similarity_boost: 0.82, style: 0.26 }
+    speed: 0.92
+    tempo: 1.0           # Rüstem acele etmez
+  ayla:
+    label: "Ayla Sert (39) — komiser yardımcısı"
+    gender: female
+    age: [middle_aged, young]
+    want: [confident, serious, strong, firm, professional, clear, mature, drama, emotional, narrat]
+    avoid: [child, kid, cartoon, asmr, meditation, seductive, cute, old, advert]
+    settings: { stability: 0.44, similarity_boost: 0.8, style: 0.4 }
+  zeynep:
+    label: "Zeynep Demir (35) — Murat'ın karısı; yorgun, kırgın, dimdik"
+    gender: female
+    age: [middle_aged, young]
+    want: [emotional, warm, conversational, natural, tired, drama, mature, soft, real]
+    avoid: [child, kid, cartoon, asmr, seductive, news, advert, old]
+    settings: { stability: 0.40, similarity_boost: 0.8, style: 0.45 }
+  defne:
+    label: "Defne Demir (8) — korkan, her şeyi fark eden kız"
+    gender: female
+    age: [young]
+    search: [çocuk, kız, child, girl, cute]
+    want: [child, kid, girl, kız, çocuk, little, young, genç, cute, sweet, innocent, high, soft, childlike, playful]
+    avoid: [seductive, asmr, mature, old, deep, news, advert, professional, corporate, documentary]
+    settings: { stability: 0.5, similarity_boost: 0.8, style: 0.35 }
+    speed: 1.0
+    pitch: 1.5           # yarım ton: kütüphanede Türkçe çocuk sesi yok; genç kadın sesi bir tık inceltilir
+  hemsire:
+    label: "Hemşire"
+    gender: female
+    age: [young, middle_aged]
+    want: [conversational, natural, soft, kind, friendly, calm, clear]
+    avoid: [child, cartoon, asmr, seductive, old]
+    settings: { stability: 0.5, similarity_boost: 0.8, style: 0.25 }
+  spiker:
+    label: "Haber spikeri (TV / telefon bildirimi)"
+    gender: male
+    age: [middle_aged, young]
+    use_cases: [news, informative_educational]
+    want: [news, haber, broadcast, announcer, professional, formal, clear, informative]
+    avoid: [child, cartoon, asmr, raspy, emotional]
+    settings: { stability: 0.62, similarity_boost: 0.8, style: 0.12 }
+  memur:
+    label: "Polis memuru"
+    gender: male
+    age: [young, middle_aged]
+    want: [strong, loud, firm, confident, conversational, energetic]
+    avoid: [child, cartoon, asmr, old, calm, soft]
+    settings: { stability: 0.38, similarity_boost: 0.8, style: 0.5 }
+  doktor:
+    label: "Acil doktoru"
+    gender: male
+    age: [middle_aged, young]
+    want: [conversational, natural, firm, clear, professional]
+    avoid: [child, cartoon, asmr, old]
+    settings: { stability: 0.42, similarity_boost: 0.8, style: 0.4 }
+
+# Sesli efektler (filtreler): phone = telefon hoparlörü, message = okunan mesaj (fısıltılı telefon),
+# tv = koridordaki televizyon, megaphone = megafon, whisper = fısıltı (alçak, yakın)

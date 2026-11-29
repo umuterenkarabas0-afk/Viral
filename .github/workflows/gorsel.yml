@@ -1,0 +1,97 @@
+name: Çizimli mini dizi videosu (ElevenLabs görsel)
+
+# Seslendirilmiş bir dizinin bölümlerini çizimli videoya çevirir: karakter referans çizimleri + sahne çizimleri
+# (ElevenLabs /v1/flows/image) → seslendirmeye oturan kurgu (kamera hareketi, sarsıntı, flaş) + altyazı → MP4.
+# Her bölüm bitince "<dizi>-video" Release'ine yüklenir. Üretilen çizimler repoya kaydedilir (tekrar kredi harcanmaz).
+on:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - "content/series/*/gorsel/istek.yaml"
+  workflow_dispatch:
+    inputs:
+      series:
+        description: "Dizi klasörü"
+        default: "47-saniye"
+      episodes:
+        description: "Bölümler, virgülle (boş = hepsi)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gorsel-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY || secrets.ELEVENLABS_KEY || secrets.ELEVEN_API_KEY || secrets.XI_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+
+      - name: İsteği oku
+        id: cfg
+        env:
+          EV: ${{ github.event_name }}
+          IN_SERIES: ${{ github.event.inputs.series }}
+          IN_EPS: ${{ github.event.inputs.episodes }}
+        run: |
+          if [ "$EV" = "workflow_dispatch" ]; then S="$IN_SERIES"; E="$IN_EPS"; else
+            F=$(git diff --name-only HEAD~1 HEAD -- 'content/series/*/gorsel/istek.yaml' | head -n1)
+            [ -n "$F" ] || F=$(ls content/series/*/gorsel/istek.yaml | head -n1)
+            S=$(basename "$(dirname "$(dirname "$F")")")
+            E=$(python3 -c "import yaml; d=yaml.safe_load(open('$F', encoding='utf-8')) or {}; print(d.get('bolumler') or '')")
+          fi
+          [ -n "$ELEVENLABS_API_KEY" ] || { echo "::error::ELEVENLABS_API_KEY yok"; exit 1; }
+          echo "series=$S" >> "$GITHUB_OUTPUT"; echo "episodes=$E" >> "$GITHUB_OUTPUT"
+          echo "dizi=$S bölümler=${E:-hepsi}"
+
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22", cache: npm }
+
+      - name: Bağımlılıklar
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install numpy scipy PyYAML fonttools brotli opencv-python-headless
+          npm ci --omit=optional --no-audit --no-fund
+
+      - name: Seslendirmeyi indir
+        run: |
+          mkdir -p audio
+          gh release download "${{ steps.cfg.outputs.series }}-seslendirme" --pattern '*-miks.mp3' --dir audio --clobber
+          ls audio
+
+      - name: Çiz ve kurgula
+        run: |
+          python -m viral.visuals run "content/series/${{ steps.cfg.outputs.series }}" --episodes "${{ steps.cfg.outputs.episodes }}" \
+            --audio-dir audio --out output/video --publish "${{ steps.cfg.outputs.series }}-video"
+
+      - name: Çizimleri repoya kaydet
+        if: always()
+        run: |
+          S="${{ steps.cfg.outputs.series }}"
+          cp output/video/rapor.json "content/series/$S/gorsel/rapor.json" 2>/dev/null || true
+          git config user.name "viral-bot"; git config user.email "viral-bot@users.noreply.github.com"
+          git add "content/series/$S/gorsel" || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Çizimler: $S [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: video-${{ steps.cfg.outputs.series }}-${{ github.run_number }}
+          path: |
+            output/video/b*/*.mp4
+            output/video/b*/*.jpg
+            output/video/rapor.json
+          if-no-files-found: ignore
+          retention-days: 30

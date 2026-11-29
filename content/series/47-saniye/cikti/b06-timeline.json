@@ -1,0 +1,1138 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Elimde bir şişe. Karşımda sekiz yaşında bir kız.",
+   "start": 0.1,
+   "end": 3.6490566037735848,
+   "display_words": [
+    "Elimde",
+    "bir",
+    "şişe.",
+    "Karşımda",
+    "sekiz",
+    "yaşında",
+    "bir",
+    "kız."
+   ],
+   "word_spans": [
+    [
+     0.1,
+     0.4830188679245283
+    ],
+    [
+     0.5273584905660378,
+     0.6471698113207547
+    ],
+    [
+     0.7132075471698113,
+     1.0641509433962264
+    ],
+    [
+     1.699056603773585,
+     2.3235849056603777
+    ],
+    [
+     2.4,
+     2.739622641509434
+    ],
+    [
+     2.7943396226415094,
+     3.1452830188679246
+    ],
+    [
+     3.2,
+     3.342452830188679
+    ],
+    [
+     3.4075471698113207,
+     3.6490566037735848
+    ]
+   ],
+   "fx": null,
+   "hook": true,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.988,
+   "attempt": 0
+  },
+  {
+   "i": 1,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Başka bir adamın bedenindeyim. Ve bu beden içmek istiyordu.",
+   "start": 3.999056603773585,
+   "end": 8.522641509433962,
+   "display_words": [
+    "Başka",
+    "bir",
+    "adamın",
+    "bedenindeyim.",
+    "Ve",
+    "bu",
+    "beden",
+    "içmek",
+    "istiyordu."
+   ],
+   "word_spans": [
+    [
+     3.999056603773585,
+     4.360377358490566
+    ],
+    [
+     4.393396226415094,
+     4.514150943396226
+    ],
+    [
+     4.557547169811321,
+     4.831132075471698
+    ],
+    [
+     4.8858490566037736,
+     5.532075471698113
+    ],
+    [
+     6.814150943396227,
+     7.054716981132075
+    ],
+    [
+     7.120754716981132,
+     7.241509433962264
+    ],
+    [
+     7.306603773584905,
+     7.591509433962264
+    ],
+    [
+     7.64622641509434,
+     7.942452830188678
+    ],
+    [
+     7.997169811320755,
+     8.522641509433962
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 2,
+   "who": "KEREM",
+   "role": "murat",
+   "text": "Bir daha yok.",
+   "start": 9.922641509433962,
+   "end": 10.932075471698113,
+   "display_words": [
+    "Bir",
+    "daha",
+    "yok."
+   ],
+   "word_spans": [
+    [
+     9.922641509433962,
+     10.09811320754717
+    ],
+    [
+     10.119811320754717,
+     10.35
+    ],
+    [
+     10.393396226415094,
+     10.634905660377358
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": "KEREM (Murat'ın sesiyle)",
+   "voice_id": "7NsHHn1WozBtRQHAEAjL",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 3,
+   "who": "DEFNE",
+   "role": "defne",
+   "text": "Hep öyle diyorsun. Sonra yine içiyorsun.",
+   "start": 11.292075471698112,
+   "end": 13.986415094339621,
+   "display_words": [
+    "Hep",
+    "öyle",
+    "diyorsun.",
+    "Sonra",
+    "yine",
+    "içiyorsun."
+   ],
+   "word_spans": [
+    [
+     11.292075471698112,
+     11.555283018867923
+    ],
+    [
+     11.664716981132074,
+     11.839245283018867
+    ],
+    [
+     11.894905660377358,
+     12.387358490566037
+    ],
+    [
+     12.57320754716981,
+     12.934528301886791
+    ],
+    [
+     13.000566037735847,
+     13.285471698113206
+    ],
+    [
+     13.307169811320755,
+     13.986415094339621
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "oPC5I9GKjMReiaM29gjY",
+   "model": "eleven_multilingual_v2",
+   "speed": 1.0,
+   "attempt": 0
+  },
+  {
+   "i": 4,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Bu cümleyi tanıyordum. Ben de babama söylemiştim.",
+   "start": 14.346415094339621,
+   "end": 18.053962264150943,
+   "display_words": [
+    "Bu",
+    "cümleyi",
+    "tanıyordum.",
+    "Ben",
+    "de",
+    "babama",
+    "söylemiştim."
+   ],
+   "word_spans": [
+    [
+     14.346415094339621,
+     14.510566037735847
+    ],
+    [
+     14.565283018867923,
+     14.871886792452829
+    ],
+    [
+     14.937924528301885,
+     15.529433962264148
+    ],
+    [
+     16.755849056603772,
+     16.94264150943396
+    ],
+    [
+     16.997358490566036,
+     17.062452830188676
+    ],
+    [
+     17.106792452830188,
+     17.41339622641509
+    ],
+    [
+     17.456792452830186,
+     18.037924528301886
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 5,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Babam da içerdi. Odama hiç kapıyı çalmadan girerdi. O yüzden ben, ömrüm boyunca her kapıyı çaldım. Bir gün baba olursam asla onun gibi olmayacağıma yemin ettim. Hiç baba olmadım. Ta ki üç gün öncesine kadar.",
+   "start": 18.773962264150946,
+   "end": 33.58245283018868,
+   "display_words": [
+    "Babam",
+    "da",
+    "içerdi.",
+    "Odama",
+    "hiç",
+    "kapıyı",
+    "çalmadan",
+    "girerdi.",
+    "O",
+    "yüzden",
+    "ben,",
+    "ömrüm",
+    "boyunca",
+    "her",
+    "kapıyı",
+    "çaldım.",
+    "Bir",
+    "gün",
+    "baba",
+    "olursam",
+    "asla",
+    "onun",
+    "gibi",
+    "olmayacağıma",
+    "yemin",
+    "ettim.",
+    "Hiç",
+    "baba",
+    "olmadım.",
+    "Ta",
+    "ki",
+    "üç",
+    "gün",
+    "öncesine",
+    "kadar."
+   ],
+   "word_spans": [
+    [
+     18.773962264150946,
+     19.135283018867927
+    ],
+    [
+     19.201320754716985,
+     19.266415094339624
+    ],
+    [
+     19.310754716981133,
+     19.7711320754717
+    ],
+    [
+     20.449433962264152,
+     20.800377358490568
+    ],
+    [
+     20.855094339622642,
+     21.00792452830189
+    ],
+    [
+     21.073962264150946,
+     21.337169811320756
+    ],
+    [
+     21.370188679245285,
+     21.79660377358491
+    ],
+    [
+     21.840943396226418,
+     22.245660377358494
+    ],
+    [
+     22.80415094339623,
+     22.881509433962265
+    ],
+    [
+     22.957924528301888,
+     23.297547169811324
+    ],
+    [
+     23.36358490566038,
+     23.571132075471702
+    ],
+    [
+     23.82301886792453,
+     24.11924528301887
+    ],
+    [
+     24.162641509433964,
+     24.502264150943397
+    ],
+    [
+     24.61169811320755,
+     24.76547169811321
+    ],
+    [
+     24.820188679245284,
+     25.093773584905662
+    ],
+    [
+     25.148490566037736,
+     25.509811320754718
+    ],
+    [
+     26.62679245283019,
+     26.813584905660377
+    ],
+    [
+     26.87867924528302,
+     27.010754716981133
+    ],
+    [
+     27.054150943396227,
+     27.218301886792453
+    ],
+    [
+     27.262641509433962,
+     27.722075471698112
+    ],
+    [
+     27.875849056603776,
+     28.20415094339623
+    ],
+    [
+     28.248490566037738,
+     28.39094339622642
+    ],
+    [
+     28.43433962264151,
+     28.57679245283019
+    ],
+    [
+     28.59849056603774,
+     29.123962264150947
+    ],
+    [
+     29.146603773584907,
+     29.354150943396228
+    ],
+    [
+     29.398490566037736,
+     29.66075471698113
+    ],
+    [
+     30.49377358490566,
+     30.657924528301887
+    ],
+    [
+     30.72301886792453,
+     30.898490566037736
+    ],
+    [
+     30.920188679245285,
+     31.292830188679247
+    ],
+    [
+     32.125849056603776,
+     32.3333962264151
+    ],
+    [
+     32.38811320754717,
+     32.52018867924529
+    ],
+    [
+     32.585283018867926,
+     32.70603773584906
+    ],
+    [
+     32.76075471698113,
+     32.858867924528305
+    ],
+    [
+     32.90320754716981,
+     33.253207547169815
+    ],
+    [
+     33.297547169811324,
+     33.58245283018868
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 6,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "O gece mutfak zemininde titredim. Defne gidip yorganını getirdi.",
+   "start": 34.50245283018867,
+   "end": 39.38735849056603,
+   "display_words": [
+    "O",
+    "gece",
+    "mutfak",
+    "zemininde",
+    "titredim.",
+    "Defne",
+    "gidip",
+    "yorganını",
+    "getirdi."
+   ],
+   "word_spans": [
+    [
+     34.50245283018867,
+     34.63358490566037
+    ],
+    [
+     34.7543396226415,
+     34.97320754716981
+    ],
+    [
+     35.02792452830188,
+     35.35716981132075
+    ],
+    [
+     35.42226415094339,
+     35.871320754716976
+    ],
+    [
+     35.915660377358485,
+     36.353396226415086
+    ],
+    [
+     37.61283018867924,
+     37.996792452830185
+    ],
+    [
+     38.05150943396226,
+     38.3354716981132
+    ],
+    [
+     38.40150943396226,
+     38.850566037735845
+    ],
+    [
+     38.90528301886792,
+     39.38735849056603
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 7,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Ertesi gün bu adamı düzeltmeye başladım. Bahis hesaplarını sildim. Tıraş oldum. Defne'nin aylardır kopuk duran bisiklet zincirini taktım. Bu eller motordan anlıyordu. En azından bir işe yarıyorlardı.",
+   "start": 40.10735849056603,
+   "end": 55.988490566037726,
+   "display_words": [
+    "Ertesi",
+    "gün",
+    "bu",
+    "adamı",
+    "düzeltmeye",
+    "başladım.",
+    "Bahis",
+    "hesaplarını",
+    "sildim.",
+    "Tıraş",
+    "oldum.",
+    "Defne'nin",
+    "aylardır",
+    "kopuk",
+    "duran",
+    "bisiklet",
+    "zincirini",
+    "taktım.",
+    "Bu",
+    "eller",
+    "motordan",
+    "anlıyordu.",
+    "En",
+    "azından",
+    "bir",
+    "işe",
+    "yarıyorlardı."
+   ],
+   "word_spans": [
+    [
+     40.10735849056603,
+     40.54509433962263
+    ],
+    [
+     40.58943396226414,
+     40.72056603773584
+    ],
+    [
+     40.77528301886792,
+     40.85169811320754
+    ],
+    [
+     40.907358490566025,
+     41.14792452830188
+    ],
+    [
+     41.16962264150943,
+     41.61867924528301
+    ],
+    [
+     41.66301886792452,
+     42.10075471698112
+    ],
+    [
+     43.152641509433955,
+     43.41490566037735
+    ],
+    [
+     43.4366037735849,
+     44.02811320754716
+    ],
+    [
+     44.08283018867924,
+     44.43377358490565
+    ],
+    [
+     45.364905660377346,
+     45.693207547169806
+    ],
+    [
+     45.802641509433954,
+     46.032830188679235
+    ],
+    [
+     47.11679245283018,
+     47.59886792452829
+    ],
+    [
+     47.70830188679244,
+     48.33283018867924
+    ],
+    [
+     48.52999999999999,
+     48.8366037735849
+    ],
+    [
+     48.86962264150942,
+     49.09981132075471
+    ],
+    [
+     49.154528301886785,
+     49.51584905660376
+    ],
+    [
+     49.55924528301886,
+     49.97622641509433
+    ],
+    [
+     50.01962264150942,
+     50.37056603773584
+    ],
+    [
+     51.300754716981125,
+     51.48754716981131
+    ],
+    [
+     51.552641509433954,
+     51.91490566037735
+    ],
+    [
+     52.05641509433961,
+     52.571509433962255
+    ],
+    [
+     52.63754716981131,
+     53.18471698113207
+    ],
+    [
+     54.02811320754716,
+     54.14886792452829
+    ],
+    [
+     54.21490566037735,
+     54.696037735849046
+    ],
+    [
+     54.926226415094334,
+     55.09037735849056
+    ],
+    [
+     55.11301886792452,
+     55.28754716981131
+    ],
+    [
+     55.33188679245282,
+     55.988490566037726
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 8,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "İlk kez güldü.",
+   "start": 56.708490566037725,
+   "end": 57.68301886792452,
+   "display_words": [
+    "İlk",
+    "kez",
+    "güldü."
+   ],
+   "word_spans": [
+    [
+     56.708490566037725,
+     56.97169811320754
+    ],
+    [
+     56.993396226415086,
+     57.190566037735834
+    ],
+    [
+     57.27830188679244,
+     57.68301886792452
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 9,
+   "who": "ZEYNEP",
+   "role": "zeynep",
+   "text": "On yıldır bu evde bir çivi çakmadın. Sen kimsin?",
+   "start": 58.403018867924516,
+   "end": 60.64830188679244,
+   "display_words": [
+    "On",
+    "yıldır",
+    "bu",
+    "evde",
+    "bir",
+    "çivi",
+    "çakmadın.",
+    "Sen",
+    "kimsin?"
+   ],
+   "word_spans": [
+    [
+     58.403018867924516,
+     58.567169811320746
+    ],
+    [
+     58.611509433962254,
+     58.8520754716981
+    ],
+    [
+     58.906792452830175,
+     58.97283018867923
+    ],
+    [
+     59.00584905660376,
+     59.16999999999999
+    ],
+    [
+     59.213396226415085,
+     59.322830188679234
+    ],
+    [
+     59.36716981132074,
+     59.51999999999999
+    ],
+    [
+     59.5643396226415,
+     60.0020754716981
+    ],
+    [
+     60.089811320754706,
+     60.28698113207546
+    ],
+    [
+     60.319999999999986,
+     60.64830188679244
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "g8f0cja80b2A5Qs9FNMI",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 10,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Bir an her şeyi anlatacaktım.",
+   "start": 61.00830188679244,
+   "end": 62.46490566037734,
+   "display_words": [
+    "Bir",
+    "an",
+    "her",
+    "şeyi",
+    "anlatacaktım."
+   ],
+   "word_spans": [
+    [
+     61.00830188679244,
+     61.22716981132074
+    ],
+    [
+     61.27150943396225,
+     61.3809433962264
+    ],
+    [
+     61.45735849056602,
+     61.58849056603772
+    ],
+    [
+     61.65452830188678,
+     61.81867924528301
+    ],
+    [
+     61.85169811320753,
+     62.46490566037734
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  },
+  {
+   "i": 11,
+   "who": "SPİKER",
+   "role": "spiker",
+   "text": "Kazada yaralanan Komiser Kerem Yaman komadan uyandı.",
+   "start": 63.46490566037734,
+   "end": 66.63471698113206,
+   "display_words": [
+    "Kazada",
+    "yaralanan",
+    "Komiser",
+    "Kerem",
+    "Yaman",
+    "komadan",
+    "uyandı."
+   ],
+   "word_spans": [
+    [
+     63.46490566037734,
+     63.968679245283
+    ],
+    [
+     64.0120754716981,
+     64.45075471698111
+    ],
+    [
+     64.51679245283017,
+     64.98754716981131
+    ],
+    [
+     65.06396226415093,
+     65.3375471698113
+    ],
+    [
+     65.40358490566035,
+     65.65547169811319
+    ],
+    [
+     65.72150943396224,
+     66.10452830188677
+    ],
+    [
+     66.1375471698113,
+     66.62999999999998
+    ]
+   ],
+   "fx": "phone",
+   "hook": false,
+   "cliff": false,
+   "voice_note": null,
+   "voice_id": "Q2IX97JeHBY3vNGzgM5s",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.96,
+   "attempt": 0
+  },
+  {
+   "i": 12,
+   "who": "ANLATICI",
+   "role": "kerem",
+   "text": "Ben buradaydım. Peki benim bedenimde uyanan... kimdi?",
+   "start": 67.25471698113206,
+   "end": 72.65471698113207,
+   "display_words": [
+    "Ben",
+    "buradaydım.",
+    "Peki",
+    "benim",
+    "bedenimde",
+    "uyanan...",
+    "kimdi?"
+   ],
+   "word_spans": [
+    [
+     67.25471698113206,
+     67.49528301886791
+    ],
+    [
+     67.56132075471697,
+     68.13113207547168
+    ],
+    [
+     69.32452830188677,
+     69.66415094339621
+    ],
+    [
+     69.73018867924527,
+     69.97075471698112
+    ],
+    [
+     70.0254716981132,
+     70.5188679245283
+    ],
+    [
+     70.57358490566037,
+     71.0443396226415
+    ],
+    [
+     72.16132075471697,
+     72.65471698113207
+    ]
+   ],
+   "fx": null,
+   "hook": false,
+   "cliff": true,
+   "voice_note": null,
+   "voice_id": "Zpbxhg6LG47cY8y5BJrf",
+   "model": "eleven_multilingual_v2",
+   "speed": 0.95,
+   "attempt": 0
+  }
+ ],
+ "notes": [
+  {
+   "t": 0.0,
+   "text": "İlk 2 saniye — Karanlık mutfak. Titreyen elde açık bir şişe. Kapı aralığında pijamalı küçük bir kız."
+  },
+  {
+   "t": 8.522641509433962,
+   "text": "Kerem, Defne'nin gözü önünde şişeyi lavaboya boşaltır."
+  },
+  {
+   "t": 18.053962264150943,
+   "text": "Soluk renkli geri dönüş: küçük bir çocuk yatağında. Kapı hızla açılır; eşikte sarhoş bir adamın gölgesi."
+  },
+  {
+   "t": 33.58245283018868,
+   "text": "Şimdi: Kerem mutfak zemininde titrer. Defne gidip yorganını getirir, omzuna örter."
+  },
+  {
+   "t": 39.38735849056603,
+   "text": "Montaj, GÜN 4: bahis hesapları tek tek siliniyor; tıraş; sabah koşusu; kopuk bisiklet zinciri yerine takılıyor."
+  },
+  {
+   "t": 55.988490566037726,
+   "text": "Defne bisiklete biner ve ilk kez gülümser."
+  },
+  {
+   "t": 57.68301886792452,
+   "text": "Kapı eşiğinde Zeynep, kolları kavuşturulmuş."
+  },
+  {
+   "t": 62.46490566037734,
+   "text": "Telefon titrer: SON DAKİKA bildirimi."
+  },
+  {
+   "t": 66.63471698113206,
+   "text": "Son 3 saniye — Kerem ekrana bakakalır."
+  }
+ ],
+ "sfx": [
+  {
+   "gain": 0.8,
+   "type": "glass",
+   "t": 0.0
+  },
+  {
+   "gain": 0.5,
+   "type": "braam",
+   "t": 0.0
+  },
+  {
+   "type": "pour",
+   "dur": 2.0,
+   "gain": 0.6,
+   "t": 8.522641509433962
+  },
+  {
+   "type": "doorbang",
+   "gain": 0.8,
+   "t": 18.053962264150943
+  },
+  {
+   "type": "knock2",
+   "word": "çaldım",
+   "gain": 0.5,
+   "t": 25.148490566037736
+  },
+  {
+   "type": "whoosh",
+   "gain": 0.5,
+   "t": 39.38735849056603
+  },
+  {
+   "type": "chain",
+   "word": "zincirini",
+   "gain": 0.6,
+   "t": 49.55924528301886
+  },
+  {
+   "type": "bell",
+   "gain": 0.6,
+   "t": 55.988490566037726
+  },
+  {
+   "type": "vibrate",
+   "t": 62.46490566037734
+  },
+  {
+   "type": "newsting",
+   "at": 0.3,
+   "t": 62.76490566037734
+  }
+ ],
+ "duration": 75.255,
+ "end_sfx": true,
+ "report": {
+  "n": 6,
+  "title": "Söz",
+  "tag": "47s-b06",
+  "youtube_title": "Elimde bir şişe. Karşımda sekiz yaşında bir kız | 47 Saniye #6",
+  "duration": 75.255,
+  "lines": 13,
+  "hook": {
+   "text": "Elimde bir şişe. Karşımda sekiz yaşında bir kız.",
+   "start": 0.1,
+   "first_sentence_end": 1.06,
+   "end": 3.65,
+   "speed": 0.988,
+   "ok": true
+  },
+  "chars": 875,
+  "qa": {
+   "1": {
+    "wer": 0.0,
+    "heard": "Elimde bir şişe. Karşımda sekiz yaşında bir kız.",
+    "bad": false,
+    "attempt": 0
+   },
+   "2": {
+    "wer": 0.0,
+    "heard": "Başka bir adamın bedenindeyim ve bu beden içmek istiyordu.",
+    "bad": false,
+    "attempt": 0
+   },
+   "3": {
+    "wer": 0.0,
+    "heard": "Bir daha yok.",
+    "bad": false,
+    "attempt": 0
+   },
+   "4": {
+    "wer": 0.0,
+    "heard": "Hep öyle diyorsun. Sonra yine içiyorsun.",
+    "bad": false,
+    "attempt": 0
+   },
+   "5": {
+    "wer": 0.0,
+    "heard": "Bu cümleyi tanıyordum. Ben de babama söylemiştim.",
+    "bad": false,
+    "attempt": 0
+   },
+   "6": {
+    "wer": 0.0,
+    "heard": "Babam da içerdi. Odama hiç kapıyı çalmadan girerdi. O yüzden ben ömrüm boyunca her kapıyı çaldım. Bir gün baba olursam asla onun gibi olmayacağıma yemin ettim. Hiç baba olmadım. Ta ki üç gün öncesine kadar.",
+    "bad": false,
+    "attempt": 0
+   },
+   "7": {
+    "wer": 0.0,
+    "heard": "O gece mutfak zemininde titredim. Defne gidip yorganını getirdi.",
+    "bad": false,
+    "attempt": 0
+   },
+   "8": {
+    "wer": 0.0,
+    "heard": "Ertesi gün bu adamı düzeltmeye başladım. Bahis hesaplarını sildim. Tıraş oldum. Defne'nin aylardır kopuk duran bisiklet zincirini taktım. Bu eller motordan anlıyordu. En azından bir işe yarıyorlardı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "9": {
+    "wer": 0.0,
+    "heard": "İlk kez güldü.",
+    "bad": false,
+    "attempt": 0
+   },
+   "10": {
+    "wer": 0.0,
+    "heard": "On yıldır bu evde bir çivi çakmadın. Sen kimsin?",
+    "bad": false,
+    "attempt": 0
+   },
+   "11": {
+    "wer": 0.0,
+    "heard": "Bir an her şeyi anlatacaktım.",
+    "bad": false,
+    "attempt": 0
+   },
+   "12": {
+    "wer": 0.0,
+    "heard": "Kazada yaralanan Komiser Kerem Yaman komadan uyandı.",
+    "bad": false,
+    "attempt": 0
+   },
+   "13": {
+    "wer": 0.0,
+    "heard": "Ben buradaydım. Peki benim bedenimde uyanan kimdi?",
+    "bad": false,
+    "attempt": 0
+   }
+  },
+  "wer_mean": 0.0,
+  "roles": [
+   "defne",
+   "kerem",
+   "murat",
+   "spiker",
+   "zeynep"
+  ]
+ }
+}

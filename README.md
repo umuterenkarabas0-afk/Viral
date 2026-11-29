@@ -41,6 +41,30 @@ python -m viral voices                                                       # E
 Ses seçimi: senaryoda `voice: { engine: elevenlabs, name: <voice_id veya ad>, speaking_rate: 1.0, settings: {stability, style} }`
 ya da ortam değişkeni `ELEVENLABS_VOICE_ID` (varsayılan: hazır "Brian" anlatıcı sesi). Model: `ELEVENLABS_MODEL`.
 
+## Çok sesli seslendirme (hikâye Shorts'ları — ör. *47 Saniye*)
+
+Görselleri ayrıca (yapay zekâ / oyuncu) üretilen hikâye dizileri için yalnızca **ses + altyazı + kurgu** üretir.
+Senaryo: [`content/series/47-saniye/`](content/series/47-saniye) (`series.yaml` roller, `e01..e15.yaml` bölümler).
+
+- **Karakter sesleri**: her rol (anlatıcı Kerem, Murat, Zeynep, Defne, Rüstem, Ayla…) ElevenLabs ses kütüphanesindeki
+  anadili Türkçe sesler arasından otomatik seçilir, hesaba eklenir ve `voices.lock.json` ile sabitlenir.
+  Bölüm dosyasındaki `voices: { KEREM: murat }` eşlemesi beden değişimi kuralını uygular (ağızdan çıkan ses bedenin sahibinin).
+- **İlk 2 saniye**: kanca cümlesi 0,10 sn'de başlar; ilk karede motif efekti + sinematik vuruş; ilk cümle 2. saniyeyi
+  geçerse satır otomatik hızlandırılıp yeniden üretilir. Kanca cümlesi ilk karede ekranda da yazılıdır.
+- **Miks**: ses (EQ/kompresör) + gerilim müziği (sese göre kısılır) + kodla sentezlenen efektler/atmosfer → −14 LUFS.
+- **Çıktılar** (bölüm başına): `-miks.mp3` (hazır), `-ses.mp3` (yalnız ses), `-fon.mp3` (müzik+efekt), `-altyazi.srt`,
+  `-kurgu.txt/.csv` (her satır ve görüntü yönergesinin saniyesi), `-onizleme.mp4` (9:16 altyazılı), `-paylasim.txt`.
+- **Kalite kontrolü**: ElevenLabs Speech-to-Text ile geri dinlenir; farklı duyulan satır başka seed ile yeniden üretilir.
+
+```bash
+python -m viral.voiceover run content/series/47-saniye                      # hepsi (ELEVENLABS_API_KEY)
+python -m viral.voiceover run content/series/47-saniye --episodes 1,2      # seçili bölümler
+python -m viral.voiceover run content/series/47-saniye --engine piper --episodes 1   # ücretsiz yerel deneme
+```
+
+GitHub Actions: **Actions → "Çok sesli seslendirme" → Run workflow** (ya da `content/series/<dizi>/seslendir.yaml`
+dosyasını değiştirip bir `claude/**` dalına push edin). Çıktılar `<dizi>-seslendirme` adlı Release'e yüklenir.
+
 ### Sahne YAML'ı (özet)
 
 ```yaml

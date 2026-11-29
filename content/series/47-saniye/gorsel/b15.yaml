@@ -1,0 +1,107 @@
+# Bölüm 15: çekim listesi + 3D yönetmen planı (d: kısa sahne dili, bkz. viral/drama3d.py parse_d)
+shots:
+- at: 0
+  loc: kerem_daire
+  chars:
+  - kerem
+  move: hook
+  p: Close-up of a steam-fogged bathroom mirror; a hand wipes a clear streak and KEREM's own face looks back, calm, a mirror image of the very first scene.
+  d: kerem@mirror:stand:calm | close kerem yaw=0 distK=0.92
+- at: L2
+  loc: kerem_daire
+  chars:
+  - kerem
+  move: drift
+  p: KEREM in his tidy apartment, morning light, standing by the window.
+  d: kerem@window:stand:calm | medium kerem
+- at: N2
+  loc: kerem_daire
+  chars:
+  - kerem
+  wear:
+    kerem: shirt unbuttoned, a healed scar on his chest
+  move: push_in
+  p: KEREM touches a healed scar on his chest, thoughtful.
+  d: kerem/shirt_open@center:touch_face:sad | close kerem
+- at: L4
+  chars:
+  - murat
+  wear:
+    murat: clean-shaven, wearing a plain grey prison uniform
+  move: drift
+  p: MURAT, clean-shaven and upright in a grey prison uniform, sits on a cell bunk, sober and calm.
+  d: murat_tiras/prison@inmate:sit:calm | medium murat_tiras
+  loc: cezaevi_gorus
+- at: L5:Rüstem'in
+  move: push_in
+  p: A judge's desk with the black notebook as evidence, officers carrying out boxes of files.
+  d: '| insert notebook dist=0.5'
+  loc: kerem_daire
+- at: N3
+  loc: cezaevi_gorus
+  chars:
+  - defne
+  - zeynep
+  move: drift
+  p: 'Prison visiting booth: DEFNE and ZEYNEP sit on one side of a thick glass partition.'
+  d: defne@visitor:sit:neutral + zeynep@visitor2:sit:sad | two defne,zeynep
+- at: N4
+  loc: cezaevi_gorus
+  chars:
+  - murat_tiras
+  wear:
+    murat_tiras: grey prison uniform
+  move: push_in
+  p: MURAT on the other side of the glass gently knocks twice on it with his knuckles before lifting the phone.
+  d: murat_tiras/prison@inmate:knock:soft_smile | medium murat_tiras
+- at: L8
+  loc: cezaevi_gorus
+  chars:
+  - defne
+  move: push_in
+  p: DEFNE freezes, eyes wide, then a slow smile begins.
+  d: defne@visitor:sit:shock | close defne
+- at: N5
+  loc: cezaevi_gorus
+  chars:
+  - defne
+  move: push_in
+  focus:
+  - 0.5
+  - 0.55
+  p: DEFNE smiles and knocks twice on the glass with her small knuckles.
+  d: defne@visitor:knock:smile | close defne
+- at: N6
+  loc: cezaevi_cikis
+  chars:
+  - defne
+  - kerem
+  move: drift
+  p: Outside the prison gate on a clear afternoon DEFNE walks holding KEREM's hand.
+  d: defne@center:carry_child_hand:soft_smile + kerem@mid:carry_child_hand:soft_smile | two defne,kerem
+- at: L11
+  loc: cezaevi_cikis
+  chars:
+  - defne
+  move: push_in
+  p: DEFNE looks up and speaks, a small knowing smile.
+  d: defne@center:stand:soft_smile | close defne
+- at: L12
+  loc: cezaevi_cikis
+  chars:
+  - kerem
+  move: push_in
+  p: KEREM looks down at her, moved.
+  d: kerem@mid:stand:soft_smile | close kerem
+- at: N7
+  loc: cezaevi_cikis
+  chars:
+  - defne
+  move: pull_out
+  p: DEFNE turns to look back at the prison walls, hopeful.
+  d: defne@center:stand:soft_smile turn=1.2 | medium defne
+- at: N8
+  loc: ev_kapi
+  move: push_in
+  p: 'Almost black frame: a warm thin line of light under a closed door in darkness, a hand raised to knock.'
+  d: '| insert door dist=1.0'
