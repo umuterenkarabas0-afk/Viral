@@ -190,6 +190,18 @@ def apply_fx(a: np.ndarray, fx: str | None, model: str) -> np.ndarray:
     raise KeyError(f"bilinmeyen ses filtresi: {fx}")
 
 
+def pitch_shift(a: np.ndarray, semitones: float) -> np.ndarray:
+    """Süreyi değiştirmeden perde kaydırma (ffmpeg rubberband; formant da kayar → daha genç tını)."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "pipe:0",
+                        "-af", f"rubberband=pitch={2 ** (semitones / 12):.5f}:transients=smooth:formant=shifted",
+                        "-f", "f32le", "-ar", str(SR), "-ac", "1", "pipe:1"], input=a.astype(np.float32).tobytes(), capture_output=True)
+    if r.returncode != 0 or not r.stdout:
+        log(f"  perde kaydırma yapılamadı (rubberband yok?): {r.stderr.decode()[:160]}")
+        return a
+    y = np.frombuffer(r.stdout, np.float32).astype(np.float64)
+    return y[: len(a)] if len(y) >= len(a) else np.concatenate([y, np.zeros(len(a) - len(y))])
+
+
 # ----------------------------------------------------------------- satır üretimi
 def make_clip(engine: Engine, series: dict, ep: dict, idx: int, attempt: int = 0, speed_override: float | None = None) -> Clip:
     lines = spoken_lines(ep)
@@ -231,6 +243,9 @@ def make_clip(engine: Engine, series: dict, ep: dict, idx: int, attempt: int = 0
         clip[:fade] *= np.linspace(0, 1, fade)
         clip[-fade:] *= np.linspace(1, 0, fade)
     spans = [(max(0.0, x - a0), max(0.0, y - a0)) for x, y in spans]
+    st = float((series["roles"].get(role) or {}).get("pitch") or 0)
+    if st and engine.kind == "elevenlabs":
+        clip = pitch_shift(clip, st)
     clip = apply_fx(clip, ln.get("fx"), model)
     return Clip(clip, spans, e - a0, engine.voice_id(role), model, speed, attempt, len(text))
 

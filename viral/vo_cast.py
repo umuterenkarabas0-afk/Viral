@@ -62,9 +62,8 @@ def _text(v: dict) -> str:
 
 
 def is_native(v: dict, lang: str = "tr") -> bool:
-    if (v.get("language") or "").lower().startswith(lang) or (v.get("locale") or "").lower().startswith(lang):
-        return True
-    return any((x.get("language") or "").lower().startswith(lang) for x in (v.get("verified_languages") or []))
+    """Sesin ANA dili `lang` mı? (verified_languages'ta Türkçe olması yetmez: yabancı sesler de Türkçe konuşabiliyor.)"""
+    return (v.get("language") or "").lower().startswith(lang) or (v.get("locale") or "").lower().startswith(lang)
 
 
 def score(spec: dict, v: dict, lang: str = "tr") -> float:
@@ -145,11 +144,15 @@ def cast(series: dict, lock_path: Path, *, recast: list[str] | None = None, lang
                     continue
                 except Exception as e:
                     print(f"[cast]   yeniden eklenemedi: {str(e)[:160]}")
-        used.discard(lock.get(role, {}).get("voice_id"))
+        old = lock.get(role) or {}
+        used.discard(old.get("voice_id"))
         gender = spec.get("gender", "male")
         pool = library_pool(gender, lang, spec.get("search"), spec.get("age"))
         ranked = sorted(pool, key=lambda v: score(spec, v, lang), reverse=True)
         ranked = [v for v in ranked if score(spec, v, lang) > -1e8 and v["voice_id"] not in used]
+        native = [v for v in ranked if is_native(v, lang)]
+        if native and not spec.get("allow_foreign"):
+            ranked = native          # anadili Türkçe olmayan sesler (aksan) elenir
         print(f"[cast] {role:8s} ({spec.get('label', '')}) — {len(pool)} aday, en iyi 6:")
         for v in ranked[:6]:
             print(f"         {score(spec, v, lang):7.1f}  {_describe(v)}")
@@ -161,13 +164,15 @@ def cast(series: dict, lock_path: Path, *, recast: list[str] | None = None, lang
             if existing:
                 chosen = {"voice_id": existing["voice_id"], "name": v.get("name"), "account_name": name, "source": "library",
                           "library_voice_id": v["voice_id"], "public_owner_id": v.get("public_owner_id"), "preview_url": v.get("preview_url"),
-                          "age": v.get("age"), "accent": v.get("accent"), "description": (v.get("description") or "")[:200]}
+                          "age": v.get("age"), "accent": v.get("accent"), "language": v.get("language"),
+                          "description": (v.get("description") or "")[:200]}
                 break
             try:
                 r = _el_request("POST", f"/v1/voices/add/{v['public_owner_id']}/{v['voice_id']}", {"new_name": name}, retries=2)
                 chosen = {"voice_id": r.get("voice_id") or v["voice_id"], "name": v.get("name"), "account_name": name, "source": "library",
                           "library_voice_id": v["voice_id"], "public_owner_id": v.get("public_owner_id"), "preview_url": v.get("preview_url"),
-                          "age": v.get("age"), "accent": v.get("accent"), "description": (v.get("description") or "")[:200]}
+                          "age": v.get("age"), "accent": v.get("accent"), "language": v.get("language"),
+                          "description": (v.get("description") or "")[:200]}
                 print(f"[cast]   eklendi: {name} → {chosen['voice_id']}")
                 break
             except Exception as e:
@@ -178,5 +183,13 @@ def cast(series: dict, lock_path: Path, *, recast: list[str] | None = None, lang
             print(f"[cast]   kütüphaneden ses alınamadı; hazır ses kullanılacak: {vid}")
         lock[role] = chosen
         used.add(chosen["voice_id"])
+        # yeniden seçimde, bu aracın eklediği eski sesi hesaptan kaldır (ses yuvası boşalsın)
+        if old and old.get("voice_id") != chosen["voice_id"] and str(old.get("account_name", "")).startswith("47S ") \
+                and old.get("voice_id") not in used:
+            try:
+                _el_request("DELETE", f"/v1/voices/{old['voice_id']}", retries=1)
+                print(f"[cast]   eski ses hesaptan kaldırıldı: {old.get('account_name')}")
+            except Exception as e:
+                print(f"[cast]   eski ses kaldırılamadı ({old.get('account_name')}): {str(e)[:120]}")
     lock_path.write_text(json.dumps(lock, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return lock

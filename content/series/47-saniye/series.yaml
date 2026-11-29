@@ -78,10 +78,12 @@ roles:
     label: "Defne Demir (8) — korkan, her şeyi fark eden kız"
     gender: female
     age: [young]
-    search: [child, kid, girl, çocuk, little]
-    want: [child, kid, girl, little, çocuk, young, cute, soft, sweet, innocent, high]
-    avoid: [seductive, asmr, mature, old, deep, news, advert]
+    search: [çocuk, kız, child, girl, cute]
+    want: [child, kid, girl, kız, çocuk, little, young, genç, cute, sweet, innocent, high, soft, childlike, playful]
+    avoid: [seductive, asmr, mature, old, deep, news, advert, professional, corporate, documentary]
     settings: { stability: 0.5, similarity_boost: 0.8, style: 0.35 }
+    speed: 1.0
+    pitch: 1.5           # yarım ton: kütüphanede Türkçe çocuk sesi yok; genç kadın sesi bir tık inceltilir
   hemsire:
     label: "Hemşire"
     gender: female
