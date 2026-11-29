@@ -1,0 +1,87 @@
+name: 3D animasyonlu mini dizi (paralel render)
+
+# Seslendirilmiş bir dizinin bölümlerini 3D animasyon olarak render eder (renderer/src/drama/*, viral/drama3d.py).
+# Her bölüm ayrı bir makinede çizilir ve bitince "<dizi>-3d" Release'ine yüklenir. Kredi harcamaz.
+on:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - "content/series/*/gorsel/3d-istek.yaml"
+  workflow_dispatch:
+    inputs:
+      series:
+        description: "Dizi klasörü"
+        default: "47-saniye"
+      episodes:
+        description: "Bölümler, virgülle (boş = hepsi)"
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+      series: ${{ steps.m.outputs.series }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: m
+        env:
+          EV: ${{ github.event_name }}
+          IN_SERIES: ${{ github.event.inputs.series }}
+          IN_EPS: ${{ github.event.inputs.episodes }}
+        run: |
+          if [ "$EV" = "workflow_dispatch" ]; then S="$IN_SERIES"; E="$IN_EPS"; else
+            F=$(git diff --name-only HEAD~1 HEAD -- 'content/series/*/gorsel/3d-istek.yaml' | head -n1)
+            [ -n "$F" ] || F=$(ls content/series/*/gorsel/3d-istek.yaml | head -n1)
+            S=$(basename "$(dirname "$(dirname "$F")")")
+            E=$(python3 -c "import yaml; d=yaml.safe_load(open('$F', encoding='utf-8')) or {}; print(d.get('bolumler') or '')")
+          fi
+          if [ -z "$E" ]; then E=$(ls content/series/$S/gorsel/b*.yaml | sed -E 's/.*b0?([0-9]+)\.yaml/\1/' | sort -n | paste -sd, -); fi
+          echo "series=$S" >> "$GITHUB_OUTPUT"
+          echo "matrix=$(python3 -c "import json,sys; print(json.dumps({'ep':[int(x) for x in '$E'.split(',') if x.strip()]}))")" >> "$GITHUB_OUTPUT"
+          echo "dizi=$S bölümler=$E"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22", cache: npm }
+      - name: Bağımlılıklar
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install numpy scipy PyYAML fonttools brotli opencv-python-headless
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Seslendirmeyi indir
+        run: |
+          mkdir -p audio
+          N=$(printf '%02d' ${{ matrix.ep }})
+          gh release download "${{ needs.plan.outputs.series }}-seslendirme" --pattern "47s-b${N}-miks.mp3" --dir audio --clobber
+      - name: 3D render + kurgu
+        run: |
+          python -m viral.drama3d run "content/series/${{ needs.plan.outputs.series }}" --episodes "${{ matrix.ep }}" \
+            --audio-dir audio --out output/3d --workers 4 --scale 0.75 --publish "${{ needs.plan.outputs.series }}-3d"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: 3d-b${{ matrix.ep }}
+          path: |
+            output/3d/b*/*.mp4
+            output/3d/b*/*.jpg
+          if-no-files-found: ignore
+          retention-days: 30

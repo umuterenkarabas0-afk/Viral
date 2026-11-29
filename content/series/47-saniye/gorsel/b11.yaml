@@ -1,17 +1,129 @@
-# Bölüm 11 — Seçim
+# Bölüm 11: çekim listesi + 3D yönetmen planı (d: kısa sahne dili, bkz. viral/drama3d.py parse_d)
 shots:
-  - { at: 0, loc: ev_salon, chars: [zeynep, kerem, murat_tiras], wear: { kerem: "a dark coat over hospital clothes" }, move: hook, p: "ZEYNEP stands between two men, KEREM on one side and MURAT on the other, her eyes full of tears." }
-  - { at: L2, loc: ev_salon, chars: [zeynep], move: push_in, p: "Close-up of ZEYNEP, torn, unable to choose." }
-  - { at: N2, loc: ev_salon, chars: [defne, kerem], wear: { kerem: "a dark coat over hospital clothes" }, move: drift, p: "DEFNE walks slowly down the hallway past KEREM without looking at him." }
-  - { at: L3, loc: ev_salon, chars: [defne, murat_tiras], move: push_in, focus: [0.5, 0.6], p: "DEFNE takes MURAT's hand in her small hand." }
-  - { at: N3, loc: ev_salon, chars: [kerem], wear: { kerem: "a dark coat over hospital clothes" }, move: push_in, p: "Close-up: a single tear rolls down KEREM's cheek." }
-  - { at: N4, loc: ev_mutfak, chars: [murat_tiras, zeynep, kerem], wear: { kerem: "a dark coat over hospital clothes" }, move: drift, p: "At the small kitchen table at night MURAT talks earnestly while ZEYNEP and KEREM listen in silence under a single bulb." }
-  - { at: "L5:Bu", loc: ev_mutfak, chars: [murat_tiras], move: push_in, p: "Close-up of MURAT explaining, honest and tired." }
-  - { at: L6, loc: ev_mutfak, chars: [zeynep], move: push_in, p: "ZEYNEP asks quietly, hurt and confused." }
-  - { at: N5, loc: ev_mutfak, move: push_in, focus: [0.5, 0.45], p: "Close-up of the fridge: next to the old drawing with the scribbled-out father, a new crayon drawing of a girl on a pink bicycle and a smiling father." }
-  - { at: L9, loc: ev_mutfak, chars: [kerem], wear: { kerem: "a dark coat over hospital clothes" }, move: push_in, p: "KEREM looks at the new drawing, his voice breaking." }
-  - { at: N6, loc: ev_mutfak, chars: [kerem], wear: { kerem: "a dark coat over hospital clothes" }, move: push_in, p: "KEREM turns to the camera, jaw set, fearless for the first time." }
-  - { at: N7, loc: park_yolu, chars: [defne, murat_tiras], move: drift, p: "Autumn morning in the park: DEFNE rides ahead on her pink bicycle, MURAT walks twenty meters behind." }
-  - { at: "L11:Defne", loc: park_yolu, chars: [defne], move: pan_right, p: "DEFNE rides her pink bicycle around the bend of the path and disappears behind the trees." }
-  - { at: N8, loc: park_yolu, move: push_in, p: "At the corner of the path a pink bicycle lies on its side on the fallen leaves, front wheel still spinning; a white minivan speeds away in the distance." }
-  - { at: N9, loc: park_yolu, move: push_in, focus: [0.5, 0.55], p: "Close-up of the spinning front wheel of the fallen pink bicycle, leaves trembling around it." }
+- at: 0
+  loc: ev_salon
+  chars:
+  - zeynep
+  - kerem
+  - murat_tiras
+  wear:
+    kerem: a dark coat over hospital clothes
+  move: hook
+  p: ZEYNEP stands between two men, KEREM on one side and MURAT on the other, her eyes full of tears.
+  d: zeynep@center:stand:cry + kerem/coat_gown@mid:stand:plead + murat_tiras@mid2:stand:sad | two zeynep,kerem,murat_tiras distK=1.2
+- at: L2
+  loc: ev_salon
+  chars:
+  - zeynep
+  move: push_in
+  p: Close-up of ZEYNEP, torn, unable to choose.
+  d: zeynep@center:stand:sad | close zeynep
+- at: N2
+  loc: ev_salon
+  chars:
+  - defne
+  - kerem
+  wear:
+    kerem: a dark coat over hospital clothes
+  move: drift
+  p: DEFNE walks slowly down the hallway past KEREM without looking at him.
+  d: defne@foot:walk:neutral + kerem/coat_gown@mid:stand:sad | two defne,kerem
+- at: L3
+  loc: ev_salon
+  chars:
+  - defne
+  - murat_tiras
+  move: push_in
+  focus:
+  - 0.5
+  - 0.6
+  p: DEFNE takes MURAT's hand in her small hand.
+  d: defne@mid2:carry_child_hand:soft_smile dx=-0.35 + murat_tiras@mid2:carry_child_hand:sad | insert murat_tiras:handR dist=0.5
+- at: N3
+  loc: ev_salon
+  chars:
+  - kerem
+  wear:
+    kerem: a dark coat over hospital clothes
+  move: push_in
+  p: 'Close-up: a single tear rolls down KEREM''s cheek.'
+  d: kerem/coat_gown@mid:stand:cry | close kerem
+- at: N4
+  loc: ev_mutfak
+  chars:
+  - murat_tiras
+  - zeynep
+  - kerem
+  wear:
+    kerem: a dark coat over hospital clothes
+  move: drift
+  p: At the small kitchen table at night MURAT talks earnestly while ZEYNEP and KEREM listen in silence under a single bulb.
+  d: murat_tiras@center:lean_table:sad + zeynep@mid:stand:sad + kerem/coat_gown@mid2:stand:guilty | two murat_tiras,zeynep,kerem
+- at: L5:Bu
+  loc: ev_mutfak
+  chars:
+  - murat_tiras
+  move: push_in
+  p: Close-up of MURAT explaining, honest and tired.
+  d: murat_tiras@center:plead:sad | close murat_tiras
+- at: L6
+  loc: ev_mutfak
+  chars:
+  - zeynep
+  move: push_in
+  p: ZEYNEP asks quietly, hurt and confused.
+  d: zeynep@mid:stand:sad | close zeynep
+- at: N5
+  loc: ev_mutfak
+  move: push_in
+  focus:
+  - 0.5
+  - 0.45
+  p: 'Close-up of the fridge: next to the old drawing with the scribbled-out father, a new crayon drawing of a girl on a pink bicycle and a smiling father.'
+  d: '| insert drawing dist=0.5 newdrawing=1'
+- at: L9
+  loc: ev_mutfak
+  chars:
+  - kerem
+  wear:
+    kerem: a dark coat over hospital clothes
+  move: push_in
+  p: KEREM looks at the new drawing, his voice breaking.
+  d: kerem/coat_gown@door_in:stand:cry | close kerem
+- at: N6
+  loc: ev_mutfak
+  chars:
+  - kerem
+  wear:
+    kerem: a dark coat over hospital clothes
+  move: push_in
+  p: KEREM turns to the camera, jaw set, fearless for the first time.
+  d: kerem/coat_gown@door_in:stand:determined | close kerem yaw=0.1
+- at: N7
+  loc: park_yolu
+  chars:
+  - defne
+  - murat_tiras
+  move: drift
+  p: 'Autumn morning in the park: DEFNE rides ahead on her pink bicycle, MURAT walks twenty meters behind.'
+  d: defne@path:walk:smile + murat_tiras@center:walk:soft_smile | two defne,murat_tiras distK=1.4
+- at: L11:Defne
+  loc: park_yolu
+  chars:
+  - defne
+  move: pan_right
+  p: DEFNE rides her pink bicycle around the bend of the path and disappears behind the trees.
+  d: defne@far:walk:smile | wide defne
+- at: N8
+  loc: park_yolu
+  move: push_in
+  p: At the corner of the path a pink bicycle lies on its side on the fallen leaves, front wheel still spinning; a white minivan speeds away in the distance.
+  d: '| insert bike dist=1.1'
+- at: N9
+  loc: park_yolu
+  move: push_in
+  focus:
+  - 0.5
+  - 0.55
+  p: Close-up of the spinning front wheel of the fallen pink bicycle, leaves trembling around it.
+  d: '| insert bike dist=0.6'

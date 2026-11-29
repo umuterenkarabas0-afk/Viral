@@ -1,4 +1,14 @@
-# 2. sezon kancası
+# Bölüm 16: çekim listesi + 3D yönetmen planı (d: kısa sahne dili, bkz. viral/drama3d.py parse_d)
 shots:
-  - { at: 0, loc: kerem_daire, chars: [kerem], move: hook, p: "Night: KEREM's phone lights up on the table with an incoming call, his face turning toward it in the dark." }
-  - { at: "L1:acilde", loc: acil, move: push_in, p: "In a dark emergency room a man in a hospital bed suddenly opens his eyes wide, terrified, not knowing who he is." }
+- at: 0
+  loc: kerem_daire
+  chars:
+  - kerem
+  move: hook
+  p: 'Night: KEREM''s phone lights up on the table with an incoming call, his face turning toward it in the dark.'
+  d: kerem@desk:phone:confused:phone | close kerem
+- at: L1:acilde
+  loc: acil
+  move: push_in
+  p: In a dark emergency room a man in a hospital bed suddenly opens his eyes wide, terrified, not knowing who he is.
+  d: officer/gown@lie1:lie:terror | close officer h=0.5 yaw=0.6

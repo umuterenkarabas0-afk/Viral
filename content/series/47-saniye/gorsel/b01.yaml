@@ -1,118 +1,157 @@
 # Bölüm 1 — Yabancı: çekim listesi. at: N<k> = k. görüntü yönergesi, L<k> = k. konuşma satırının başı,
-# L<k>:kelime = o kelimenin anı. chars = ekrandaki bedenler (karakter referans çizimleri verilir).
+# L<k>:kelime = o kelimenin anı. chars = ekrandaki bedenler. d3 = 3D yönetmen planı (oyuncu yerleri, poz, ifade, kamera).
 shots:
   - at: 0
     loc: hastane_banyo
     chars: [murat]
     wear: { murat: wearing a pale hospital gown }
     move: hook
-    p: >-
-      Close-up of a steam-fogged hospital bathroom mirror; a hand has just wiped a clear streak through the fog and in that
-      streak the reflection of a stranger stares back in shock: MURAT, disheveled, messy beard, dark circles. Faint green
-      glow of a heart monitor behind him.
+    p: Fogged mirror, a hand has wiped a streak; the reflection of a disheveled stranger stares back in shock.
+    d3:
+      cast: [ { id: murat, wear: gown, spot: mirror, pose: stand, expr: shock } ]
+      cam: { type: close, target: murat, yaw: 0.0, distK: 0.92 }
   - at: N2
     loc: hastane_banyo
     chars: [murat]
-    wear: { murat: wearing a pale hospital gown }
     move: push_in
-    p: >-
-      Medium shot in front of the mirror: MURAT touches his own cheek with trembling fingers and his reflection does the
-      same, eyes wide with disbelief.
+    p: He touches his own cheek with trembling fingers, eyes wide with disbelief.
+    d3:
+      cast: [ { id: murat, wear: gown, spot: mirror, pose: touch_face, expr: shock } ]
+      cam: { type: close, target: murat, yaw: 0.28 }
   - at: L2
     loc: hastane_banyo
     chars: [murat]
-    move: pan_down
-    focus: [0.5, 0.55]
-    p: >-
-      Extreme close-up of MURAT's left hand held up under the cold light: a gold wedding ring on the ring finger,
-      fingertips yellowed by cigarettes, the hand trembling slightly.
+    move: push_in
+    p: Close-up of his left hand, a gold wedding ring, nicotine-stained fingers.
+    d3:
+      cast: [ { id: murat, wear: gown, spot: mirror, pose: look_hand, expr: confused } ]
+      cam: { type: insert, anchor: "murat:handL", dist: 0.42, yaw: 0.35, elev: 0.2, fov: 30 }
+  - at: "L2:Ben"
+    loc: hastane_banyo
+    chars: [murat]
+    move: drift
+    p: Over the shoulder into the mirror, he stares at the ring and at a stranger's face.
+    d3:
+      cast: [ { id: murat, wear: gown, spot: mirror, pose: look_hand, expr: sad } ]
+      cam: { type: medium, target: murat, yaw: -0.45 }
   - at: N3
     loc: hastane_oda
     chars: [murat]
-    wear: { murat: "wearing a pale hospital gown, sitting on the bed" }
     move: drift
-    p: >-
-      Wide shot of the hospital room: the door opens a crack and a kind young female nurse in light-blue scrubs leans
-      her head in; in the foreground MURAT sits on the edge of the bed in a hospital gown, turning toward her.
+    p: Wide hospital room; a nurse leans in at the door; he sits on the edge of the bed in a gown.
+    d3:
+      cast:
+        - { id: murat, wear: gown, spot: bed_edge, pose: sit, expr: confused, lookAt: nurse, dy: 0.2 }
+        - { id: nurse, spot: door, pose: stand, expr: soft_smile, lookAt: murat }
+      cam: { type: free, pos: [0.8, 1.6, 2.05], at: [-0.1, 1.08, -0.45], fov: 42 }
+  - at: L3
+    loc: hastane_oda
+    chars: [murat]
+    move: push_in
+    p: The nurse speaks kindly from the door.
+    d3:
+      cast:
+        - { id: murat, wear: gown, spot: bed_edge, pose: sit, expr: confused, lookAt: nurse, dy: 0.2 }
+        - { id: nurse, spot: door, pose: stand, expr: soft_smile, lookAt: murat }
+      cam: { type: ots, over: murat, target: nurse, side: 1 }
   - at: L4
     loc: hastane_oda
     chars: [murat]
-    wear: { murat: wearing a pale hospital gown }
     move: push_in
-    p: >-
-      Close-up of MURAT's face: confused, frightened eyes, as if he has just heard a name that is not his.
+    p: Close-up of his face, confused, hearing a name that is not his.
+    d3:
+      cast: [ { id: murat, wear: gown, spot: bed_edge, pose: sit, expr: confused, dy: 0.2, turn: 0.35 } ]
+      cam: { type: close, target: murat, yaw: 0.2 }
   - at: "L4:Son"
     loc: kavsak_gece
     move: crash_in
-    p: >-
-      Memory flashback at night: the blinding headlights of a yellow taxi that has run the red light rush straight at the
-      viewer, rain streaks, motion blur, red traffic light glowing, a feeling of impact about to happen.
+    p: Memory flashback at night, a yellow taxi runs the red light, headlights rush at the viewer.
+    d3:
+      cast: []
+      cam: { type: free, pos: [0.6, 0.95, 4.5], at: [-0.2, 0.9, -6.5], fov: 42 }
+      whip: true
   - at: N4
     loc: hastane_oda
     chars: [zeynep, defne]
     move: drift
-    p: >-
-      ZEYNEP, a tired woman in a flour-stained bakery apron, walks into the hospital room; DEFNE, a small girl in a
-      yellow raincoat, clings to her mother's skirt, half hidden behind her.
+    p: Zeynep in her apron enters, Defne in a yellow raincoat clinging to her skirt.
+    d3:
+      cast:
+        - { id: zeynep, spot: door_in, pose: stand, expr: cold, lookAt: murat }
+        - { id: defne, spot: door_in, dx: 0.32, dz: -0.18, pose: stand, expr: fear, lookAt: murat }
+        - { id: murat, wear: gown, spot: bed_edge, pose: sit, dy: 0.2, expr: confused, lookAt: zeynep }
+      cam: { type: two, ids: [zeynep, defne], from: door_in, yaw: 0.25, distK: 0.85 }
   - at: N5
     loc: hastane_oda
     chars: [defne]
     move: push_in
-    focus: [0.5, 0.45]
-    p: >-
-      Close-up at child height: DEFNE hides behind her mother's skirt, gripping the fabric so tightly her knuckles are
-      white, only one frightened eye peeking out at the man on the bed.
+    p: Defne hides behind her mother's skirt, one frightened eye peeking out.
+    d3:
+      cast:
+        - { id: zeynep, spot: door_in, pose: stand, expr: cold }
+        - { id: defne, spot: door_in, dx: 0.3, dz: -0.24, pose: stand, expr: fear, lookAt: murat }
+        - { id: murat, wear: gown, spot: bed_edge, pose: sit, dy: 0.2, expr: confused, hidden: true }
+      cam: { type: close, target: defne, yaw: 0.65, h: -0.05 }
   - at: "L6:Benden"
     loc: hastane_oda
     chars: [murat]
-    wear: { murat: wearing a pale hospital gown }
     move: drift
-    p: >-
-      MURAT on the hospital bed looks at the hiding little girl with a pained, guilty expression, his hand half raised
-      toward her and then stopping.
+    p: He looks at the hiding girl with a pained, guilty expression.
+    d3:
+      cast:
+        - { id: murat, wear: gown, spot: bed_edge, pose: plead, expr: guilty, dy: 0.2, lookAt: defne }
+        - { id: defne, spot: door_in, dx: 0.3, dz: -0.24, pose: stand, expr: fear, hidden: true }
+      cam: { type: close, target: murat, yaw: 0.45 }
   - at: L7
     loc: hastane_oda
     chars: [zeynep]
     move: pull_out
-    p: >-
-      ZEYNEP stands at the foot of the hospital bed with her arms crossed, a cold, disappointed, exhausted stare.
+    p: Zeynep at the foot of the bed, arms crossed, cold and exhausted.
+    d3:
+      cast:
+        - { id: zeynep, spot: foot, pose: arms_crossed, expr: cold, lookAt: murat }
+        - { id: murat, wear: gown, spot: bed_edge, pose: sit, dy: 0.2, expr: guilty, lookAt: zeynep }
+      cam: { type: ots, over: murat, target: zeynep, side: -1 }
   - at: L8
-    reuse: b01-s06
+    reuse: b01-s08
     move: push_in
   - at: L9
     loc: hastane_oda
     chars: [murat]
-    wear: { murat: wearing a pale hospital gown }
     move: push_in
-    p: >-
-      MURAT on the hospital bed opens his mouth to speak and freezes, one hand on his throat, shocked by the sound of
-      his own voice.
+    p: He opens his mouth and freezes, hand on his throat, shocked by his own voice.
+    d3:
+      cast: [ { id: murat, wear: gown, spot: bed_edge, pose: hand_throat, expr: shock, dy: 0.2, turn: 0.3 } ]
+      cam: { type: close, target: murat, yaw: 0.3 }
   - at: L11
     loc: hastane_oda
     chars: [zeynep]
     move: drift
-    p: >-
-      ZEYNEP turns away toward the door, bitter, eyes glistening, her face half in shadow.
+    p: Zeynep turns toward the door, bitter, eyes glistening.
+    d3:
+      cast: [ { id: zeynep, spot: mid2, pose: stand, expr: cry, rot: 2.6, turn: -0.5 } ]
+      cam: { type: close, target: zeynep, yaw: -0.4 }
   - at: N6
     loc: hastane_koridor
     chars: [murat, kerem]
-    wear: { murat: "wearing a pale hospital gown, seen from behind", kerem: "only as a smiling portrait photo on the TV screen" }
     move: pan_up
-    p: >-
-      In the hospital corridor MURAT in a hospital gown stands under a TV mounted high on the wall; the news broadcast on
-      the screen shows a smiling portrait photo of KEREM, the police commissioner, with a police badge.
+    p: In the corridor he stands in a gown under a TV showing Kerem's smiling photo.
+    d3:
+      cast: [ { id: murat, wear: gown, spot: under_tv_back, pose: stand, expr: shock, turn: 0.2 } ]
+      cam: { type: free, pos: [-0.95, 1.25, 2.4], at: [0.9, 1.75, -1.1], fov: 46 }
   - at: L13
     loc: hastane_koridor
     chars: [kerem]
-    wear: { kerem: only as a smiling portrait photo on the TV screen }
     move: push_in
-    p: >-
-      Close-up of the corridor TV screen: a news broadcast showing KEREM's smiling portrait photo with his police badge,
-      blurry broadcast graphics, glowing screen in the dark corridor.
+    p: Close-up of the TV screen showing Kerem's smiling portrait on the news.
+    d3:
+      cast: [ { id: murat, wear: gown, spot: under_tv_back, pose: stand, expr: shock, hidden: true } ]
+      cam: { type: insert, anchor: tv, dist: 1.05, yaw: 0.28, elev: -0.12, fov: 34 }
   - at: N7
     loc: hastane_koridor
     chars: [murat]
     move: push_in
-    focus: [0.5, 0.45]
-    p: >-
-      Extreme close-up of MURAT's face lit by the cold blue glow of the TV, pure terror in his eyes, a single bead of sweat.
+    p: Extreme close-up of his face lit by the cold blue TV glow, pure terror.
+    d3:
+      cast: [ { id: murat, wear: gown, spot: under_tv, pose: stand, expr: terror, tilt: -0.12 } ]
+      cam: { type: xclose, target: murat, yaw: 0.15, h: -0.02 }

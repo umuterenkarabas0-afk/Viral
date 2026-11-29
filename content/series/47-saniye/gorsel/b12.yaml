@@ -1,17 +1,123 @@
-# Bölüm 12 — Ayna
+# Bölüm 12: çekim listesi + 3D yönetmen planı (d: kısa sahne dili, bkz. viral/drama3d.py parse_d)
 shots:
-  - { at: 0, loc: kerem_daire, chars: [murat_tiras], move: hook, p: "Night: MURAT's hand takes a spare key out of an electricity meter box in a dark stairwell; behind him a dark apartment door." }
-  - { at: L2, loc: kerem_daire, chars: [murat_tiras], move: drift, p: "MURAT slips into a dark, tidy apartment like a burglar, a flashlight beam crossing police files on a desk." }
-  - { at: N2, chars: [defne, rustem], wear: { rustem: "only as a video call on a phone screen" }, move: push_in, p: "A phone screen showing a video call: in a dark room DEFNE sits frightened and silent; RÜSTEM's hand with amber prayer beads in the corner of the frame." }
-  - { at: "L3:Polisi", loc: kerem_daire, chars: [rustem], wear: { rustem: "seen on a phone screen in a dark room" }, move: push_in, p: "Close-up of RÜSTEM's calm face on a phone screen, speaking softly." }
-  - { at: L4, loc: kerem_daire, chars: [zeynep], move: push_in, p: "ZEYNEP crying silently, hand over her mouth, in the dark apartment." }
-  - { at: N3, loc: kerem_daire, chars: [murat_tiras], move: pan_down, p: "In the bathroom MURAT pulls the large mirror off the wall; a black notebook is taped to its back." }
-  - { at: "L5:Rüstem'in", loc: kerem_daire, move: push_in, focus: [0.5, 0.55], p: "Close-up of the open black notebook full of handwritten notes, names and arrows, under a flashlight (writing not readable)." }
-  - { at: N4, loc: kerem_daire, chars: [murat_tiras], move: push_in, p: "MURAT looks into the bathroom mirror of the apartment; the reflection of a stranger looks back." }
-  - { at: N5, loc: ayla_araba, chars: [murat_tiras, ayla], move: drift, p: "Inside AYLA's car at night: MURAT photographs each notebook page with a phone while AYLA attaches a tiny microphone to the notebook's spine." }
-  - { at: L8, loc: ayla_araba, chars: [ayla], move: push_in, p: "AYLA in the driver's seat, worried and serious, rain on the windshield behind her." }
-  - { at: L10, loc: ayla_araba, chars: [kerem], wear: { kerem: "navy-blue jacket, normal clothes" }, move: push_in, p: "KEREM leans in from the back seat, determined." }
-  - { at: N6, loc: tersane, chars: [murat_tiras, kerem, tayfun], wear: { kerem: "navy-blue jacket" }, move: drift, p: "Midnight in the foggy abandoned shipyard: MURAT and KEREM walk side by side while TAYFUN waits ahead under a sodium lamp." }
-  - { at: "L11:Üstümüzü", loc: tersane, chars: [tayfun, murat_tiras], move: push_in, p: "TAYFUN pats down MURAT for weapons, ignoring the notebook in his hand." }
-  - { at: N7, loc: tersane, chars: [rustem, tayfun, defne], move: drift, p: "RÜSTEM leafs through the black notebook; behind him TAYFUN holds a frightened, silent DEFNE by the shoulder." }
-  - { at: N8, loc: tersane, chars: [rustem], move: push_in, p: "RÜSTEM holds out a pistol grip-first toward the camera, nodding coldly toward someone off-screen." }
+- at: 0
+  loc: apartman_merdiven
+  chars:
+  - murat_tiras
+  move: hook
+  p: 'Night: MURAT''s hand takes a spare key out of an electricity meter box in a dark stairwell; behind him a dark apartment door.'
+  d: murat_tiras@door_in:hold_out:determined:key | insert meter dist=0.6
+- at: L2
+  loc: kerem_daire
+  chars:
+  - murat_tiras
+  move: drift
+  p: MURAT slips into a dark, tidy apartment like a burglar, a flashlight beam crossing police files on a desk.
+  d: murat_tiras@door_in:walk:determined | medium murat_tiras
+- at: N2
+  chars:
+  - defne
+  - rustem
+  wear:
+    rustem: only as a video call on a phone screen
+  move: push_in
+  p: 'A phone screen showing a video call: in a dark room DEFNE sits frightened and silent; RÜSTEM''s hand with amber prayer beads in the corner of the frame.'
+  d: rustem@center:stand:cold:beads + defne@mid2:cower:fear | two rustem,defne
+  loc: tersane
+- at: L3:Polisi
+  loc: tersane
+  chars:
+  - rustem
+  wear:
+    rustem: seen on a phone screen in a dark room
+  move: push_in
+  p: Close-up of RÜSTEM's calm face on a phone screen, speaking softly.
+  d: rustem@center:stand:cold:beads | close rustem
+- at: L4
+  loc: kerem_daire
+  chars:
+  - zeynep
+  move: push_in
+  p: ZEYNEP crying silently, hand over her mouth, in the dark apartment.
+  d: zeynep@mid2:hand_mouth:cry | close zeynep
+- at: N3
+  loc: kerem_daire
+  chars:
+  - murat_tiras
+  move: pan_down
+  p: In the bathroom MURAT pulls the large mirror off the wall; a black notebook is taped to its back.
+  d: murat_tiras@mirror:grab:determined | medium murat_tiras yaw=0.6
+- at: L5:Rüstem'in
+  loc: kerem_daire
+  move: push_in
+  focus:
+  - 0.5
+  - 0.55
+  p: Close-up of the open black notebook full of handwritten notes, names and arrows, under a flashlight (writing not readable).
+  d: '| insert notebook dist=0.4'
+- at: N4
+  loc: kerem_daire
+  chars:
+  - murat_tiras
+  move: push_in
+  p: MURAT looks into the bathroom mirror of the apartment; the reflection of a stranger looks back.
+  d: murat_tiras@mirror:stand:sad | mirror murat_tiras
+- at: N5
+  loc: ayla_araba
+  chars:
+  - murat_tiras
+  - ayla
+  move: drift
+  p: 'Inside AYLA''s car at night: MURAT photographs each notebook page with a phone while AYLA attaches a tiny microphone to the notebook''s spine.'
+  d: murat_tiras@front_r:sit:determined:phone + ayla@front_l:sit:cold:notebook | two murat_tiras,ayla
+- at: L8
+  loc: ayla_araba
+  chars:
+  - ayla
+  move: push_in
+  p: AYLA in the driver's seat, worried and serious, rain on the windshield behind her.
+  d: ayla@front_l:sit:sad | close ayla
+- at: L10
+  loc: ayla_araba
+  chars:
+  - kerem
+  wear:
+    kerem: navy-blue jacket, normal clothes
+  move: push_in
+  p: KEREM leans in from the back seat, determined.
+  d: kerem@rear_m:sit:determined | close kerem yaw=0.9
+- at: N6
+  loc: tersane
+  chars:
+  - murat_tiras
+  - kerem
+  - tayfun
+  wear:
+    kerem: navy-blue jacket
+  move: drift
+  p: 'Midnight in the foggy abandoned shipyard: MURAT and KEREM walk side by side while TAYFUN waits ahead under a sodium lamp.'
+  d: murat_tiras@murat:walk:determined + kerem@kerem:walk:determined + tayfun@tayfun:stand:cold | two murat_tiras,kerem distK=1.3
+- at: L11:Üstümüzü
+  loc: tersane
+  chars:
+  - tayfun
+  - murat_tiras
+  move: push_in
+  p: TAYFUN pats down MURAT for weapons, ignoring the notebook in his hand.
+  d: tayfun@mid2:grab:cold + murat_tiras@mid:stand:determined:notebook | two tayfun,murat_tiras
+- at: N7
+  loc: tersane
+  chars:
+  - rustem
+  - tayfun
+  - defne
+  move: drift
+  p: RÜSTEM leafs through the black notebook; behind him TAYFUN holds a frightened, silent DEFNE by the shoulder.
+  d: rustem@rustem:hold_out:cold:notebook + tayfun@tayfun:grab:cold + defne@defne:stand:fear | two rustem,defne distK=1.2
+- at: N8
+  loc: tersane
+  chars:
+  - rustem
+  move: push_in
+  p: RÜSTEM holds out a pistol grip-first toward the camera, nodding coldly toward someone off-screen.
+  d: rustem@rustem:hold_out:cold:pistol | medium rustem

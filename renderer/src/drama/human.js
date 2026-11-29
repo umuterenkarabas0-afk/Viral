@@ -523,7 +523,7 @@ export class Human {
         const mask = sm(limit - 0.04, limit + 0.06, uy);
         let k = lerp(0.965, scale, mask);
         if (noise > 0 && mask > 0) {
-          const n = Math.sin(ux * 13.1 + uz * 7.3) * Math.sin(uy * 11.7 + ux * 5.1) * 0.5 + Math.sin(uz * 21 + uy * 17) * 0.25;
+          const n = Math.sin(ux * 7.1 + uz * 4.3) * Math.sin(uy * 6.7 + ux * 3.1) * 0.6 + Math.sin(uz * 11 + uy * 9) * 0.25;
           k += noise * n * mask * sm(limit, limit + 0.4, uy);
         }
         pa.setXYZ(i, v.x * k, v.y * (k > 1 ? lerp(1, k, 0.8) : k), v.z * k);
@@ -537,7 +537,7 @@ export class Human {
       head.add(m);
       return m;
     };
-    if (st === 'messy') mk(1.07, 0.42, -0.25, 0.12, 0.05);
+    if (st === 'messy') mk(1.065, 0.42, -0.25, 0.045, 0.05);
     else if (st === 'neat') mk(1.05, 0.5, -0.3, 0.025, 0.1);
     else if (st === 'slick') { const h = mk(1.045, 0.62, -0.35, 0.0, 0.12); h.scale.set(1.0, 0.98, 1.02); }
     else if (st === 'bob') { mk(1.11, 0.22, -0.82, 0.0, -0.78); }
@@ -707,7 +707,7 @@ export class Human {
       case 'sit_slump':
         P.hipsY = -0.46; P.hipL = -1.52; P.knL = 1.52; P.hipR = -1.52; P.knR = 1.52; P.shL = [-0.3, 0, 0.05]; P.shR = [-0.3, 0, 0.05]; P.elL = -0.7; P.elR = -0.7; P.spine = [0.35, 0, 0]; P.head = [0.3, 0, 0]; break;
       case 'lie':
-        P.hipsX = -Math.PI / 2; P.head = [-0.15, 0.2, 0]; P.shL = [0.2, 0, 0.15]; P.shR = [0.2, 0, 0.15]; break;
+        P.hipsX = -Math.PI / 2; P.hipsY = -0.86; P.head = [-0.15, 0.2, 0]; P.shL = [0.2, 0, 0.15]; P.shR = [0.2, 0, 0.15]; break;
       case 'cower':
         P.hipsY = -0.2; P.knL = 0.6; P.knR = 0.6; P.hipL = -0.4; P.hipR = -0.4; P.spine = [0.35, 0, 0];
         P.shL = [-1.3, 0, -0.3]; P.shR = [-1.3, 0, -0.3]; P.elL = -1.8; P.elR = -1.8; P.head = [0.25, 0, 0]; break;

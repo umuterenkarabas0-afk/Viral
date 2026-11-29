@@ -1,0 +1,4 @@
+# Bu dosya değişip push'lanınca .github/workflows/drama3d.yml çalışır ve bölümler 3D olarak çizilir.
+# bolumler: "" → hepsi; "2,3" → yalnız o bölümler. Videolar "47-saniye-3d" Release'ine yüklenir.
+istek: 1
+bolumler: ""

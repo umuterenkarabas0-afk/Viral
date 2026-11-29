@@ -1,14 +1,99 @@
-# Bölüm 8 — İhbar
+# Bölüm 8: çekim listesi + 3D yönetmen planı (d: kısa sahne dili, bkz. viral/drama3d.py parse_d)
 shots:
-  - { at: 0, loc: hastane_merdiven, chars: [tayfun, murat_tiras], move: hook, p: "On the narrow stairs TAYFUN lunges with a syringe and MURAT catches his wrist in midair, a frozen moment of struggle." }
-  - { at: L2, loc: hastane_merdiven, chars: [kerem], wear: { kerem: "wearing a hospital gown" }, move: drift, p: "KEREM in a hospital gown cowers against the stairwell wall, terrified." }
-  - { at: N2, loc: hastane_merdiven, chars: [tayfun, murat_tiras], move: push_in, p: "TAYFUN pins MURAT against the wall with one arm, MURAT gasping for breath." }
-  - { at: N3, loc: hastane_merdiven, chars: [murat_tiras, tayfun], move: crash_in, p: "MURAT twists and uses TAYFUN's weight against him; the syringe flies from TAYFUN's hand and tumbles down the steps." }
-  - { at: N4, loc: hastane_merdiven, chars: [tayfun], move: pan_down, p: "TAYFUN flees down the stairwell, red alarm light flashing on the walls." }
-  - { at: "L5:Ciğerlerim", loc: hastane_merdiven, chars: [murat_tiras], move: push_in, p: "MURAT doubled over on the steps, out of breath, knees shaking." }
-  - { at: N5, loc: hastane_merdiven, move: push_in, p: "A young uniformed police officer runs down the stairs, drawing his pistol and shouting." }
-  - { at: N6, loc: hastane_merdiven, chars: [kerem, murat_tiras], wear: { kerem: "wearing a hospital gown" }, move: drift, p: "KEREM in a hospital gown leans against the wall trembling; MURAT looks at him, waiting for one word." }
-  - { at: N7, loc: hastane_merdiven, chars: [kerem], wear: { kerem: "wearing a hospital gown" }, move: push_in, p: "KEREM raises a trembling finger and points straight at the camera." }
-  - { at: "L10:Polis", loc: hastane_merdiven, chars: [kerem], wear: { kerem: "wearing a hospital gown" }, move: push_in, p: "Close-up of KEREM's eyes: fear mixed with jealousy." }
-  - { at: N8, loc: hastane_merdiven, chars: [murat_tiras], move: push_in, p: "MURAT's cheek pressed against the cold stairwell floor as handcuffs click around his wrists." }
-  - { at: N9, loc: hastane_merdiven, chars: [murat_tiras, kerem], wear: { kerem: "wearing a hospital gown, standing at the top of the stairs" }, move: pan_up, p: "Low angle from the floor: MURAT's eye in the foreground looks up at KEREM standing at the top of the stairs." }
+- at: 0
+  loc: hastane_merdiven
+  chars:
+  - tayfun
+  - murat_tiras
+  move: hook
+  p: On the narrow stairs TAYFUN lunges with a syringe and MURAT catches his wrist in midair, a frozen moment of struggle.
+  d: tayfun@mid2:grab:angry:syringe + murat_tiras@mid:grab:determined | two tayfun,murat_tiras
+- at: L2
+  loc: hastane_merdiven
+  chars:
+  - kerem
+  wear:
+    kerem: wearing a hospital gown
+  move: drift
+  p: KEREM in a hospital gown cowers against the stairwell wall, terrified.
+  d: kerem/gown@wall:cower:terror | medium kerem
+- at: N2
+  loc: hastane_merdiven
+  chars:
+  - tayfun
+  - murat_tiras
+  move: push_in
+  p: TAYFUN pins MURAT against the wall with one arm, MURAT gasping for breath.
+  d: tayfun@mid2:grab:angry + murat_tiras@wall:cower:exhausted | ots tayfun>murat_tiras
+- at: N3
+  loc: hastane_merdiven
+  chars:
+  - murat_tiras
+  - tayfun
+  move: crash_in
+  p: MURAT twists and uses TAYFUN's weight against him; the syringe flies from TAYFUN's hand and tumbles down the steps.
+  d: murat_tiras@mid:grab:angry + tayfun@mid2:fall:shock | two murat_tiras,tayfun
+- at: N4
+  loc: hastane_merdiven
+  chars:
+  - tayfun
+  move: pan_down
+  p: TAYFUN flees down the stairwell, red alarm light flashing on the walls.
+  d: tayfun@step_low:run:fear | medium tayfun
+- at: L5:Ciğerlerim
+  loc: hastane_merdiven
+  chars:
+  - murat_tiras
+  move: push_in
+  p: MURAT doubled over on the steps, out of breath, knees shaking.
+  d: murat_tiras@landing:lean_table:exhausted | medium murat_tiras
+- at: N5
+  loc: hastane_merdiven
+  move: push_in
+  p: A young uniformed police officer runs down the stairs, drawing his pistol and shouting.
+  d: officer@step_low:two_hand_gun:angry:pistol | medium officer
+- at: N6
+  loc: hastane_merdiven
+  chars:
+  - kerem
+  - murat_tiras
+  wear:
+    kerem: wearing a hospital gown
+  move: drift
+  p: KEREM in a hospital gown leans against the wall trembling; MURAT looks at him, waiting for one word.
+  d: kerem/gown@wall:stand:fear + murat_tiras@mid:stand:sad | two kerem,murat_tiras
+- at: N7
+  loc: hastane_merdiven
+  chars:
+  - kerem
+  wear:
+    kerem: wearing a hospital gown
+  move: push_in
+  p: KEREM raises a trembling finger and points straight at the camera.
+  d: kerem/gown@wall:point:fear | medium kerem yaw=0.1
+- at: L10:Polis
+  loc: hastane_merdiven
+  chars:
+  - kerem
+  wear:
+    kerem: wearing a hospital gown
+  move: push_in
+  p: 'Close-up of KEREM''s eyes: fear mixed with jealousy.'
+  d: kerem/gown@wall:stand:cold | xclose kerem
+- at: N8
+  loc: hastane_merdiven
+  chars:
+  - murat_tiras
+  move: push_in
+  p: MURAT's cheek pressed against the cold stairwell floor as handcuffs click around his wrists.
+  d: murat_tiras@floor:fall:exhausted | low murat_tiras
+- at: N9
+  loc: hastane_merdiven
+  chars:
+  - murat_tiras
+  - kerem
+  wear:
+    kerem: wearing a hospital gown, standing at the top of the stairs
+  move: pan_up
+  p: 'Low angle from the floor: MURAT''s eye in the foreground looks up at KEREM standing at the top of the stairs.'
+  d: murat_tiras@floor:fall:sad + kerem/gown@landing:stand:cold | low kerem h=-0.8

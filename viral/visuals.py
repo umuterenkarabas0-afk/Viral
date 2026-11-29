@@ -512,9 +512,15 @@ def produce(sdir: Path, n: int, gal: Gallery, audio_dir: Path, out_root: Path, f
 def publish(tag: str, files: list[Path], title: str):
     if not os.environ.get("GH_TOKEN"):
         return
-    if subprocess.run(["gh", "release", "view", tag], capture_output=True).returncode != 0:
-        subprocess.run(["gh", "release", "create", tag, "--title", title, "--notes", "Çizimli mini dizi videoları (9:16)."], check=False)
-    subprocess.run(["gh", "release", "upload", tag, *map(str, files), "--clobber"], check=False)
+    # paralel işler aynı Release'i aynı anda açmaya çalışabilir → birkaç deneme
+    for k in range(5):
+        if subprocess.run(["gh", "release", "view", tag], capture_output=True).returncode != 0:
+            subprocess.run(["gh", "release", "create", tag, "--title", title, "--notes", "Çizimli mini dizi videoları (9:16)."], check=False)
+        if subprocess.run(["gh", "release", "upload", tag, *map(str, files), "--clobber"]).returncode == 0:
+            print(f"[yayın] {tag}: " + ", ".join(Path(f).name for f in files), flush=True)
+            return
+        time.sleep(5 + 7 * k)
+    raise SystemExit(f"Release yüklemesi başarısız: {tag}")
 
 
 def main(argv=None):

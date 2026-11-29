@@ -1,17 +1,113 @@
-# Bölüm 14 — 47 Saniye
+# Bölüm 14: çekim listesi + 3D yönetmen planı (d: kısa sahne dili, bkz. viral/drama3d.py parse_d)
 shots:
-  - { at: 0, loc: tersane, chars: [murat_tiras, defne], move: hook, p: "In the blinding headlights MURAT leaps toward a small girl, DEFNE, to push her out of the way." }
-  - { at: L2, loc: tersane, chars: [murat_tiras], move: push_in, p: "MURAT mid-leap in the headlights, arms outstretched, face fierce." }
-  - { at: N2, loc: tersane, move: crash_in, p: "Impact: shattered glass sparkling in the headlights, the black car slamming into a rusty shipping container." }
-  - { at: N3, loc: tersane, chars: [ayla, rustem], move: drift, p: "AYLA and police officers pull RÜSTEM from the wrecked car and force him to the ground." }
-  - { at: L3, loc: tersane, chars: [ayla], move: push_in, p: "AYLA kneels and snaps handcuffs onto RÜSTEM's wrists, a hard smile." }
-  - { at: L4, loc: tersane, chars: [rustem], move: push_in, p: "RÜSTEM on the wet asphalt, confused and contemptuous, looking up." }
-  - { at: L6, loc: tersane, move: push_in, focus: [0.5, 0.6], p: "Close-up of amber prayer beads scattering across the wet asphalt, the broken string lying among them." }
-  - { at: N4, loc: acil, chars: [murat_tiras, kerem], wear: { kerem: "lying unconscious on a stretcher", murat_tiras: "lying unconscious on a stretcher" }, move: drift, p: "Emergency room: two stretchers side by side under harsh lights, MURAT on one, KEREM on the other, doctors rushing around." }
-  - { at: "L7:İki", loc: acil, move: push_in, focus: [0.5, 0.5], p: "Close-up: between the two stretchers, two hands reach out and hold each other." }
-  - { at: N5, loc: acil, move: push_in, p: "Two heart monitors side by side both showing a flat line." }
-  - { at: L8, loc: acil, move: drift, p: "Doctors in scrubs shout and work frantically over two stretchers, motion blur." }
-  - { at: N6, loc: beyaz_koridor, move: push_in, p: "An endless glowing white corridor, dreamlike and silent." }
-  - { at: N7, loc: beyaz_koridor, chars: [murat_tiras, kerem], wear: { kerem: "simple white clothes", murat_tiras: "simple white clothes" }, move: drift, p: "In the white corridor MURAT and KEREM stand face to face, calm." }
-  - { at: N8, loc: beyaz_koridor, chars: [murat_tiras, kerem], wear: { kerem: "simple white clothes", murat_tiras: "simple white clothes" }, move: pull_out, p: "MURAT and KEREM walk past each other, each walking away in his own direction into the light." }
-  - { at: N9, loc: acil, move: push_in, p: "Two heart monitors side by side: one shows a beating heartbeat line, the other still flat." }
+- at: 0
+  loc: tersane
+  chars:
+  - murat_tiras
+  - defne
+  move: hook
+  p: In the blinding headlights MURAT leaps toward a small girl, DEFNE, to push her out of the way.
+  d: murat_tiras@mid:run:determined + defne@mid2:cower:terror | two murat_tiras,defne
+- at: L2
+  loc: tersane
+  chars:
+  - murat_tiras
+  move: push_in
+  p: MURAT mid-leap in the headlights, arms outstretched, face fierce.
+  d: murat_tiras@mid:shield:determined | close murat_tiras
+- at: N2
+  loc: tersane
+  move: crash_in
+  p: 'Impact: shattered glass sparkling in the headlights, the black car slamming into a rusty shipping container.'
+  d: '| free 0.5,0.9,4>-3,0.8,-6 fov=42'
+- at: N3
+  loc: tersane
+  chars:
+  - ayla
+  - rustem
+  move: drift
+  p: AYLA and police officers pull RÜSTEM from the wrecked car and force him to the ground.
+  d: ayla@mid:grab:angry + rustem@ground:kneel:shock | two ayla,rustem
+- at: L3
+  loc: tersane
+  chars:
+  - ayla
+  move: push_in
+  p: AYLA kneels and snaps handcuffs onto RÜSTEM's wrists, a hard smile.
+  d: ayla@mid:grab:cold | close ayla
+- at: L4
+  loc: tersane
+  chars:
+  - rustem
+  move: push_in
+  p: RÜSTEM on the wet asphalt, confused and contemptuous, looking up.
+  d: rustem@ground:kneel:confused | close rustem
+- at: L6
+  loc: tersane
+  move: push_in
+  focus:
+  - 0.5
+  - 0.6
+  p: Close-up of amber prayer beads scattering across the wet asphalt, the broken string lying among them.
+  d: '| free 0.6,0.3,1.6>0,0.05,0.5 fov=35'
+- at: N4
+  loc: acil
+  chars:
+  - murat_tiras
+  - kerem
+  wear:
+    kerem: lying unconscious on a stretcher
+    murat_tiras: lying unconscious on a stretcher
+  move: drift
+  p: 'Emergency room: two stretchers side by side under harsh lights, MURAT on one, KEREM on the other, doctors rushing around.'
+  d: murat_tiras/gown@lie1:lie:exhausted + kerem/gown@lie2:lie:exhausted + doctor@doc1:stand:shock | free 0,2.5,1.9>0,0.85,-0.85 fov=55
+- at: L7:İki
+  loc: acil
+  move: push_in
+  focus:
+  - 0.5
+  - 0.5
+  p: 'Close-up: between the two stretchers, two hands reach out and hold each other.'
+  d: '| insert hands dist=0.6'
+- at: N5
+  loc: acil
+  move: push_in
+  p: Two heart monitors side by side both showing a flat line.
+  d: '| insert monitors dist=1.0 flatline=1'
+- at: L8
+  loc: acil
+  move: drift
+  p: Doctors in scrubs shout and work frantically over two stretchers, motion blur.
+  d: doctor@doc1:plead:shock + nurse@doc2:stand:fear | two doctor,nurse
+- at: N6
+  loc: beyaz_koridor
+  move: push_in
+  p: An endless glowing white corridor, dreamlike and silent.
+  d: '| free 0,1.6,4>0,1.5,-8 fov=40'
+- at: N7
+  loc: beyaz_koridor
+  chars:
+  - murat_tiras
+  - kerem
+  wear:
+    kerem: simple white clothes
+    murat_tiras: simple white clothes
+  move: drift
+  p: In the white corridor MURAT and KEREM stand face to face, calm.
+  d: murat_tiras/white@a:stand:calm + kerem/white@b:stand:calm | two murat_tiras,kerem dir=0
+- at: N8
+  loc: beyaz_koridor
+  chars:
+  - murat_tiras
+  - kerem
+  wear:
+    kerem: simple white clothes
+    murat_tiras: simple white clothes
+  move: pull_out
+  p: MURAT and KEREM walk past each other, each walking away in his own direction into the light.
+  d: murat_tiras/white@a:walk:calm + kerem/white@b:walk:calm | two murat_tiras,kerem dir=0
+- at: N9
+  loc: acil
+  move: push_in
+  p: 'Two heart monitors side by side: one shows a beating heartbeat line, the other still flat.'
+  d: '| insert monitors dist=1.0 flatline2=1'

@@ -1,13 +1,89 @@
-# Bölüm 4 — Şüpheli
+# Bölüm 4: çekim listesi + 3D yönetmen planı (d: kısa sahne dili, bkz. viral/drama3d.py parse_d)
 shots:
-  - { at: 0, loc: sorgu_odasi, chars: [ayla, kerem], wear: { kerem: "only in a photo, lying unconscious in a hospital intensive care bed" }, move: hook, p: "AYLA slams a case file onto the metal table of the interrogation room; a hospital photo of KEREM lying unconscious slides out toward the camera." }
-  - { at: L2, loc: sorgu_odasi, chars: [murat, ayla], move: drift, p: "Wide shot of the interrogation room: MURAT sits at the metal table under a harsh lamp, AYLA stands across from him like a judge." }
-  - { at: L3, loc: sorgu_odasi, chars: [ayla], move: push_in, p: "AYLA leans on the table with both hands, intense, interrogating, her badge glinting on her belt." }
-  - { at: "L3:Sen", loc: sorgu_odasi, chars: [ayla, rustem], wear: { rustem: "only in a surveillance photo on the table" }, move: drift, p: "AYLA taps a surveillance photo of RÜSTEM lying on the metal table." }
-  - { at: L4, loc: sorgu_odasi, chars: [murat], move: push_in, p: "Close-up of MURAT, torn, wanting to speak but swallowing the words." }
-  - { at: L5, loc: sorgu_odasi, chars: [murat], move: drift, p: "MURAT looks down at his hands on the table, avoiding her eyes, lying." }
-  - { at: N2, loc: sorgu_odasi, chars: [ayla], move: pan_down, focus: [0.5, 0.6], p: "AYLA leans over the table; close-up of her right hand resting on the table, trembling slightly." }
-  - { at: L8, loc: sorgu_odasi, chars: [ayla], move: push_in, p: "Close-up of AYLA's face: eyes wet but furious, holding back tears." }
-  - { at: N3, loc: emniyet_onu, chars: [murat], move: drift, p: "MURAT walks out of the police station into daylight; across the street a black luxury car waits on the opposite sidewalk." }
-  - { at: L10, loc: emniyet_onu, chars: [murat], move: push_in, p: "Close-up of the phone in MURAT's hand showing a message (unreadable), the black car blurred across the street behind it." }
-  - { at: N4, loc: emniyet_onu, chars: [murat], move: push_in, p: "MURAT's face in the foreground filled with dread; behind him a long, crowded avenue stretches into the distance." }
+- at: 0
+  loc: sorgu_odasi
+  chars:
+  - ayla
+  - kerem
+  wear:
+    kerem: only in a photo, lying unconscious in a hospital intensive care bed
+  move: hook
+  p: AYLA slams a case file onto the metal table of the interrogation room; a hospital photo of KEREM lying unconscious slides out toward the camera.
+  d: ayla@stand_i:lean_table:angry:file + murat@suspect:sit:fear | ots murat>ayla
+- at: L2
+  loc: sorgu_odasi
+  chars:
+  - murat
+  - ayla
+  move: drift
+  p: 'Wide shot of the interrogation room: MURAT sits at the metal table under a harsh lamp, AYLA stands across from him like a judge.'
+  d: murat@suspect:sit:fear + ayla@stand_i:stand:cold | two murat,ayla dir=1.57
+- at: L3
+  loc: sorgu_odasi
+  chars:
+  - ayla
+  move: push_in
+  p: AYLA leans on the table with both hands, intense, interrogating, her badge glinting on her belt.
+  d: ayla@stand_i:lean_table:angry | close ayla
+- at: L3:Sen
+  loc: sorgu_odasi
+  chars:
+  - ayla
+  - rustem
+  wear:
+    rustem: only in a surveillance photo on the table
+  move: drift
+  p: AYLA taps a surveillance photo of RÜSTEM lying on the metal table.
+  d: ayla@stand_i:lean_table:angry:file | insert file dist=0.5
+- at: L4
+  loc: sorgu_odasi
+  chars:
+  - murat
+  move: push_in
+  p: Close-up of MURAT, torn, wanting to speak but swallowing the words.
+  d: murat@suspect:sit:guilty | close murat
+- at: L5
+  loc: sorgu_odasi
+  chars:
+  - murat
+  move: drift
+  p: MURAT looks down at his hands on the table, avoiding her eyes, lying.
+  d: murat@suspect:sit_slump:guilty | close murat yaw=0.5
+- at: N2
+  loc: sorgu_odasi
+  chars:
+  - ayla
+  move: pan_down
+  focus:
+  - 0.5
+  - 0.6
+  p: AYLA leans over the table; close-up of her right hand resting on the table, trembling slightly.
+  d: ayla@stand_i:lean_table:sad | insert ayla:handR dist=0.35
+- at: L8
+  loc: sorgu_odasi
+  chars:
+  - ayla
+  move: push_in
+  p: 'Close-up of AYLA''s face: eyes wet but furious, holding back tears.'
+  d: ayla@stand_i:stand:cry | close ayla
+- at: N3
+  loc: emniyet_onu
+  chars:
+  - murat
+  move: drift
+  p: MURAT walks out of the police station into daylight; across the street a black luxury car waits on the opposite sidewalk.
+  d: murat@center:walk:fear | medium murat yaw=0.5
+- at: L10
+  loc: emniyet_onu
+  chars:
+  - murat
+  move: push_in
+  p: Close-up of the phone in MURAT's hand showing a message (unreadable), the black car blurred across the street behind it.
+  d: murat@center:phone:fear:phone | close murat
+- at: N4
+  loc: emniyet_onu
+  chars:
+  - murat
+  move: push_in
+  p: MURAT's face in the foreground filled with dread; behind him a long, crowded avenue stretches into the distance.
+  d: murat@center:stand:terror | close murat yaw=-0.2
